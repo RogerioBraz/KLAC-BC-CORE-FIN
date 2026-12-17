@@ -1,0 +1,56 @@
+page 62201 "FMSBR Contract Card"
+{
+    Caption = 'Contract Card';
+    PageType = Card;
+    ApplicationArea = All;
+    UsageCategory = Documents;
+    SourceTable = "FMSBR Contract";
+
+    layout
+    {
+        area(Content)
+        {
+            group(General)
+            {
+                Caption = 'General';
+
+                field("No."; Rec."No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the contract number.';
+                }
+                field(Description; Rec.Description)
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the description of the contract.';
+                }
+                field("Customer No."; Rec."Customer No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the customer related to the contract.';
+                }
+                field("Customer Name"; Rec."Customer Name")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the name of the customer, brought from the customer record.';
+                }
+            }
+
+            group(Dates)
+            {
+                Caption = 'Dates';
+
+                field("Start Date"; Rec."Start Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the date the contract starts.';
+                }
+                field("End Date"; Rec."End Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the date the contract ends.';
+                }
+            }
+        }
+    }
+}

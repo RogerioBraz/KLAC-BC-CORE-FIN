@@ -669,6 +669,150 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Total Loss/Salvado - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 387549046 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract</source>
+          <target>Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - NamedType 3305465141" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The End Date (%2) cannot be earlier than the Start Date (%1).</source>
+          <target>A Data Final (%2) não pode ser anterior à Data Inicial (%1).</target>
+          <note from="Developer" annotates="general" priority="2">%1 = start date, %2 = end date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - NamedType EndDateBeforeStartDateErr</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 1171137197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Name</source>
+          <target>Nome do Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Customer Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target>Nº do Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target>Descrição</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 2649176925 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Date</source>
+          <target>Data Final</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target>Nº</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 474480784 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Start Date</source>
+          <target>Data Inicial</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Card</source>
+          <target>Cartão de Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 1826403361 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Dates</source>
+          <target>Datas</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Dates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 2649176925 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the contract ends.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 474480784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the contract starts.</source>
+          <target>Especifica a data de início do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target>Geral</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 1171137197 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the customer, brought from the customer record.</source>
+          <target>Especifica o nome do cliente, trazido do cadastro do cliente.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Customer Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer related to the contract.</source>
+          <target>Especifica o cliente relacionado ao contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the contract.</source>
+          <target>Especifica a descrição do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract number.</source>
+          <target>Especifica o número do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <target>Contratos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 1171137197 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the name of the customer related to the contract.</source>
+          <target>Especifica o nome do cliente relacionado ao contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Customer Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer related to the contract.</source>
+          <target>Especifica o cliente relacionado ao contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the contract.</source>
+          <target>Especifica a descrição do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 2649176925 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the contract ends.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract number.</source>
+          <target>Especifica o número do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 474480784 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the contract starts.</source>
+          <target>Especifica a data de início do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Start Date - Property ToolTip</note>
+        </trans-unit>
       </group>
     </body>
   </file>
