@@ -1323,6 +1323,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Total Loss/Salvado - Property Caption</note>
         </trans-unit>
+        <trans-unit id="PermissionSet 102925600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FMSBR Core Admin</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet FMSBR Core Admin - Property Caption</note>
+        </trans-unit>
       </group>
     </body>
   </file>

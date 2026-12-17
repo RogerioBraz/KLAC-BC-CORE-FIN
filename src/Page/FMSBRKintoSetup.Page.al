@@ -5,6 +5,7 @@ page 62202 "FMSBR Kinto Setup"
     ApplicationArea = All;
     UsageCategory = Administration;
     SourceTable = "FMSBR Kinto Setup";
+    DeleteAllowed = false;
 
     layout
     {
