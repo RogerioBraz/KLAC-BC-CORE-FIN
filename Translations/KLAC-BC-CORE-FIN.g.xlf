@@ -1,0 +1,599 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="KLAC-BC-CORE-FIN">
+    <body>
+      <group id="body">
+        <trans-unit id="PageExtension 669590811 - Control 2990166704 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the fixed asset class code at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FA Class Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 1602339052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the fixed asset subclass code at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FA Subclass Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 657503018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the armored amount at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Amount Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 3991849550 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies if the fixed asset was armored at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 2693748789 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the chassi number of the fixed asset at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 2804299378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the date the vehicle was armored at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Date Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 2932467006 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the invoice number related to the fixed asset at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Invoice Number - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 2029893948 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the invoice number for the armored vehicle at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Invoice Number Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 4051136265 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the model of the fixed asset at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 3889953967 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the period of the vehicle at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Period - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 3194644128 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the license plate of the fixed asset at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 206891936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the status of the vehicle at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 83873475 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the user of the vehicle at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 829386056 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the number of years at the time of this movement.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FMSBR Years - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1594355545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Kinto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control Kinto - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 657503018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the armored amount.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Amount Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3991849550 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies if the fixed asset is armored.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2693748789 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the chassi number of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 4215385660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies comments related to the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Comments - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2315700659 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the end date of the contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2080384250 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the start date of the contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Contract Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2804299378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the date the vehicle was armored.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Date Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1592351499 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the date the vehicle was returned.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Devolution Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2932467006 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the invoice number related to the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Invoice Number - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2029893948 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the invoice number for the armored vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Invoice Number Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 4051136265 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the model of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3889953967 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the period of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Period - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3194644128 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the license plate of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 4215184606 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the profit or loss amount.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Profit/Loss - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1700987102 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the residual value of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Residual Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2672197119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the residual value provision.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR RV Provision - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3479009763 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the selling price of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Sold Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 206891936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the status of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 83873475 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the user of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 829386056 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the number of years.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Years - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 616544744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Kinto - Status Dates</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control Kinto Status Dates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1865343692 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Active.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Active Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3757377778 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Available Vehicles.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Available Vehicles Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 555258097 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Cancelled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Cancelled Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 2542127271 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Total Loss/Salvado.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Loss Salvado Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3534572612 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Sold.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Sold Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3763257341 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Stolen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Stolen Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1116001007 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the last date the vehicle status was Total Loss.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Total Loss Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 1113847126" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>%1 fixed asset(s) have been deleted.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of deleted fixed assets</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_AllDeletedMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 348208603" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>Do you want to delete all the fixed assets shown in the list?</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_DeleteAllQst</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 2583487671" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>%1 fixed asset(s) have been deleted. %2 could not be deleted, for example because they have ledger entries.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = number of deleted fixed assets, %2 = number of skipped fixed assets</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_PartiallyDeletedMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Action 1670738814 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Deletes all fixed assets currently shown in the list (respecting any filters applied).</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Action FMSBR_DeleteAllFixedAssets - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Action 1670738814 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Delete All Fixed Assets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Action FMSBR_DeleteAllFixedAssets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 1865343692 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Active.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Active Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 657503018 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the armored amount.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Amount Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3991849550 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies if the fixed asset is armored.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3757377778 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Available Vehicles.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Available Vehicles Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 555258097 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Cancelled.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Cancelled Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 2693748789 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the chassi number of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 4215385660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies comments related to the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Comments - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 2804299378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the date the vehicle was armored.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Date Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 2932467006 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the invoice number related to the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Invoice Number - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 2029893948 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the invoice number for the armored vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Invoice Number Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 2542127271 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Total Loss/Salvado.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Loss Salvado Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 4051136265 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the model of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3194644128 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the license plate of the fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3534572612 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Sold.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Sold Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3763257341 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Stolen.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Stolen Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 1116001007 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the last date the vehicle status was Total Loss.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Total Loss Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 206891936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the status of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 83873475 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the user of the vehicle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 657503018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Amount Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Amount Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 3991849550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 2693748789 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Chassi</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Chassi - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 2804299378 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Date Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Date Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 2932467006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Invoice Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Invoice Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 2029893948 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Invoice Number Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Invoice Number Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 4051136265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Model</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Model - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 3889953967 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 3194644128 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Plate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Plate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 206891936 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Vehicle Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Vehicle Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 83873475 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Vehicle User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Vehicle User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 829386056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Years</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR FA Ledger Entry - Field FMSBR Years - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Fixed Asset</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - NamedType 2227772851" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 507776138">
+          <source>Select the country before entering the license plate.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - NamedType CountryMissingErr</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - NamedType 4281413124" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 507776138">
+          <source>The plate %1 does not match the pattern for %2. Expected format: %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Plate, %2=Country, %3=Format</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - NamedType InvalidPlateErr</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - NamedType 361289145" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 507776138">
+          <source>The plate %1 exceeds the maximum length of %2 characters for %3.</source>
+          <note from="Developer" annotates="general" priority="2">%1=Plate, %2=MaxLength, %3=Country</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - NamedType PlateTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 1865343692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Active Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Active Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 657503018 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Amount Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Amount Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3991849550 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3757377778 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Available Vehicles Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Available Vehicles Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 555258097 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Cancelled Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Cancelled Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2693748789 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Chassi</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Chassi - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 4215385660 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Comments</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Comments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2315700659 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Contract End Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2080384250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Contract Start Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Contract Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2804299378 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Date Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Date Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 1592351499 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Devolution Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Devolution Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2932467006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Invoice Number</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Invoice Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2029893948 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Invoice Number Armored</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Invoice Number Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2542127271 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Total Loss/Salvado Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Loss Salvado Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 4051136265 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Model</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Model - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3889953967 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Period</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3194644128 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Plate</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Plate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 4215184606 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Profit/Loss</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Profit/Loss - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 1700987102 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Residual Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Residual Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 2672197119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>RV Provision</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR RV Provision - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3534572612 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Sold Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Sold Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3479009763 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Sold Price</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Sold Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3763257341 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Stolen Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Stolen Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 1116001007 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Total Loss Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Total Loss Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 206891936 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Vehicle Status</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Vehicle Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 83873475 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Vehicle User</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Vehicle User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 829386056 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Years</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Years - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 1371923692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue   - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 1090351696 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Active - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 614126382 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available Vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Available Vehicles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 4069904181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancelled</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Cancelled - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 3386911655 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>End Contract</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue End Contract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 110183432 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sold</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Sold - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 2610080953 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Stolen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Stolen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 3764914115 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Loss</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Total Loss - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 969696542 - EnumValue 62293040 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Loss/Salvado</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR Fixed Asset Status - EnumValue Total Loss/Salvado - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

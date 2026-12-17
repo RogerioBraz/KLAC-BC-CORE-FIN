@@ -1,0 +1,32 @@
+{
+  "id": "ccf03c49-f581-416d-b976-b2ff050f06f2",
+  "name": "KLAC-BC-CORE-FIN",
+  "publisher": "KintoBR",
+  "version": "1.0.0.0018",
+  "brief": "Core foundation for FMS global business entities, pages, validations, and shared integration components.",
+  "description": "FMS Core is the base application for the KINTO solution in Microsoft Dynamics 365 Business Central. It provides the global and reusable foundation of the project, including master data structures, core entities, pages, shared business rules, extensibility points, and integration baseline components. This app is intended to centralize common processes and data used across countries and business units, keeping country-specific requirements out of the Core layer and delegating them to Local Apps.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 62000,
+      "to": 63999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "17.0",
+  "features": [
+    "TranslationFile","GenerateCaptions","NoImplicitWith"
+  ]
+}
