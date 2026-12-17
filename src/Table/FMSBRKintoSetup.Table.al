@@ -1,0 +1,63 @@
+table 62201 "FMSBR Kinto Setup"
+{
+    Caption = 'Kinto Setup';
+    DataClassification = CustomerContent;
+
+    fields
+    {
+        field(1; "Primary Key"; Code[10])
+        {
+            Caption = 'Primary Key';
+            DataClassification = SystemMetadata;
+        }
+        field(10; "Contract Nos."; Code[20])
+        {
+            Caption = 'Contract Nos.';
+            DataClassification = CustomerContent;
+            TableRelation = "No. Series";
+        }
+        field(11; "Vehicle Nos."; Code[20])
+        {
+            Caption = 'Vehicle Nos.';
+            DataClassification = CustomerContent;
+            TableRelation = "No. Series";
+        }
+    }
+
+    keys
+    {
+        key(PK; "Primary Key")
+        {
+            Clustered = true;
+        }
+    }
+
+    trigger OnInsert()
+    begin
+        "Primary Key" := '';
+    end;
+
+    procedure GetNextContractNo(): Code[20]
+    var
+        NoSeries: Codeunit "No. Series";
+    begin
+        if "Contract Nos." = '' then
+            Error(ContractNosMissingErr);
+
+        exit(NoSeries.GetNextNo("Contract Nos.", WorkDate(), true));
+    end;
+
+    procedure GetNextVehicleNo(): Code[20]
+    var
+        NoSeries: Codeunit "No. Series";
+    begin
+        if "Vehicle Nos." = '' then
+            Error(VehicleNosMissingErr);
+
+        exit(NoSeries.GetNextNo("Vehicle Nos.", WorkDate(), true));
+    end;
+
+    var
+        ContractNosMissingErr: Label 'The Contract Nos. series is not configured in the Kinto Setup.';
+        VehicleNosMissingErr: Label 'The Vehicle Nos. series is not configured in the Kinto Setup.';
+}

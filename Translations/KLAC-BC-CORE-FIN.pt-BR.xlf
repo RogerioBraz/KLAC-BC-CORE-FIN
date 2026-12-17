@@ -723,12 +723,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 2087408434 - Control 1826403361 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Dates</source>
-          <target>Datas</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Dates - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Page 2087408434 - Control 2649176925 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the date the contract ends.</source>
           <target>Especifica a data de término do contrato.</target>
@@ -812,6 +806,786 @@
           <target>Especifica a data de início do contrato.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Setup</source>
+          <target>Configuração Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - NamedType 2209672523" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Contract Nos. series is not configured in the Kinto Setup.</source>
+          <target>A série de números de contrato não está configurada na Configuração Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - NamedType ContractNosMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - NamedType 11742925" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Vehicle Nos. series is not configured in the Kinto Setup.</source>
+          <target>A série de números de veículo não está configurada na Configuração Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - NamedType VehicleNosMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 2163916938 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Nos.</source>
+          <target>Séries do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Contract Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 1663593181 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Primary Key</source>
+          <target>Chave Primária</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Primary Key - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 827970248 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle Nos.</source>
+          <target>Séries do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Vehicle Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle</source>
+          <target>Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 2613481848" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This vehicle is already linked to fixed asset %1.</source>
+          <target>Este veículo já está vinculado ao ativo imobilizado %1.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType FixedAssetAlreadyLinkedErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 4063402908" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The fixed asset %1 does not exist.</source>
+          <target>O ativo imobilizado %1 não existe.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType FixedAssetNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 1494589773" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle %1 has no fixed asset linked. Use Create Fixed Asset first or enter the FA No.</source>
+          <target>O veículo %1 não tem ativo imobilizado vinculado. Use Criar Ativo Imobilizado primeiro ou informe o Nº do Ativo.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = vehicle no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType NoFixedAssetLinkedErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 950344170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Kinto Setup has not been configured.</source>
+          <target>A Configuração Kinto não foi configurada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType SetupMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 11742925" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Vehicle Nos. series is not configured in the Kinto Setup.</source>
+          <target>A série de números de veículo não está configurada na Configuração Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType VehicleNosMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1511770428 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active Date</source>
+          <target>Data de Ativação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Active Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2374455994 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount Armored</source>
+          <target>Valor da Blindagem</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Amount Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1872511326 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Armored</source>
+          <target>Blindado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 494327746 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available Vehicles Date</source>
+          <target>Data de Disponibilidade dos Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Available Vehicles Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2413816801 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancelled Date</source>
+          <target>Data de Cancelamento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Cancelled Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 738988037 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Chassi</source>
+          <target>Chassi</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Chassi - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 503024588 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Comments</source>
+          <target>Comentários</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Comments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2796685584 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Description</source>
+          <target>Descrição do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Contract Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2971546435 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract End Date</source>
+          <target>Data Final do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3609111399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract No.</source>
+          <target>Nº do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Contract No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 446829322 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Start Date</source>
+          <target>Data Inicial do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Contract Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2791785058 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date Armored</source>
+          <target>Data da Blindagem</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Date Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 953167643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Devolution Date</source>
+          <target>Data de Devolução</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Devolution Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1991001892 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA No.</source>
+          <target>Nº do Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field FA No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2687537902 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Number</source>
+          <target>Nº da Nota Fiscal</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Invoice Number - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 124248300 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Number Armored</source>
+          <target>Nº da Nota Fiscal da Blindagem</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Invoice Number Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2903908567 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Loss/Salvado Date</source>
+          <target>Data de Perda Total/Salvado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Loss Salvado Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1695122201 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Model</source>
+          <target>Modelo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Model - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target>Nº</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 912261439 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Period</source>
+          <target>Período</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3189127344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Plate</source>
+          <target>Placa</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Plate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3059333390 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Profit/Loss</source>
+          <target>Lucro/Prejuízo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Profit/Loss - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 147695438 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Residual Value</source>
+          <target>Valor Residual</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Residual Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2672913487 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>RV Provision</source>
+          <target>Provisão de VR</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field RV Provision - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1395216084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sold Date</source>
+          <target>Data da Venda</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Sold Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3169646611 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sold Price</source>
+          <target>Preço de Venda</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Sold Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 4250334253 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Stolen Date</source>
+          <target>Data do Roubo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Stolen Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 14522399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Loss Date</source>
+          <target>Data de Perda Total</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Total Loss Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1136923248 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle Status</source>
+          <target>Status do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Vehicle Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1406577555 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle User</source>
+          <target>Usuário do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Vehicle User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2448042552 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Years</source>
+          <target>Anos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Years - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1509625698 - NamedType 2227772851" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Select the country before entering the license plate.</source>
+          <target>Selecione o país antes de informar a placa.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR Vehicle Mgt - NamedType CountryMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1509625698 - NamedType 4281413124" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The plate %1 does not match the pattern for %2. Expected format: %3.</source>
+          <target>A placa %1 não corresponde ao padrão de %2. Formato esperado: %3.</target>
+          <note from="Developer" annotates="general" priority="2">%1=Plate, %2=Country, %3=Format</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR Vehicle Mgt - NamedType InvalidPlateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1509625698 - NamedType 361289145" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The plate %1 exceeds the maximum length of %2 characters for %3.</source>
+          <target>A placa %1 ultrapassa o comprimento máximo de %2 caracteres para %3.</target>
+          <note from="Developer" annotates="general" priority="2">%1=Plate, %2=MaxLength, %3=Country</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR Vehicle Mgt - NamedType PlateTooLongErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Setup</source>
+          <target>Configuração Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 1532816877 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Numbering</source>
+          <target>Numeração</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Control Numbering - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 2163916938 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number series used for contract numbers.</source>
+          <target>Especifica a série numérica usada para os números de contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Control Contract Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 827970248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number series used for vehicle numbers.</source>
+          <target>Especifica a série numérica usada para os números de veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Control Vehicle Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle Card</source>
+          <target>Cartão de Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - NamedType 1288593115" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed asset %1 has been created and linked to this vehicle.</source>
+          <target>O ativo imobilizado %1 foi criado e vinculado a este veículo.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - NamedType LinkedToNewFixedAssetMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - NamedType 2593457568" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The contract and the vehicle data have been sent to fixed asset %1.</source>
+          <target>Os dados do contrato e do veículo foram enviados para o ativo imobilizado %1.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - NamedType LoadedIntoFixedAssetMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3364262977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Armored Service</source>
+          <target>Serviço de Blindagem</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control ArmoredService - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2374455994 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the armored amount.</source>
+          <target>Especifica o valor da blindagem.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Amount Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1872511326 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies if the vehicle is armored.</source>
+          <target>Especifica se o veículo é blindado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2791785058 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the vehicle was armored.</source>
+          <target>Especifica a data em que o veículo foi blindado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Date Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 124248300 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the invoice number of the armored service.</source>
+          <target>Especifica o número da nota fiscal do serviço de blindagem.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Invoice Number Armored - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 389783846 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract</source>
+          <target>Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2971546435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the end date of the contract.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 446829322 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the start date of the contract.</source>
+          <target>Especifica a data de início do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 953167643 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date the vehicle was returned.</source>
+          <target>Especifica a data em que o veículo foi devolvido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Devolution Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 912261439 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the period of the vehicle.</source>
+          <target>Especifica o período do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Period - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2448042552 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of years.</source>
+          <target>Especifica o número de anos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Years - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target>Geral</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2796685584 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description of the contract, brought from the contract record.</source>
+          <target>Especifica a descrição do contrato, trazida do cadastro do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3609111399 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract the vehicle belongs to.</source>
+          <target>Especifica o contrato ao qual o veículo pertence.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1991001892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the fixed asset linked to the vehicle.</source>
+          <target>Especifica o ativo imobilizado vinculado ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control FA No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle number.</source>
+          <target>Especifica o número do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1136923248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status of the vehicle.</source>
+          <target>Especifica o status do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 4000315310 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Identification</source>
+          <target>Identificação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Identification - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 738988037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the chassi number of the vehicle.</source>
+          <target>Especifica o número do chassi do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 503024588 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies comments related to the vehicle.</source>
+          <target>Especifica comentários relacionados ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Comments - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2687537902 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the invoice number related to the vehicle.</source>
+          <target>Especifica o número da nota fiscal relacionada ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Invoice Number - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1695122201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the model of the vehicle.</source>
+          <target>Especifica o modelo do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3189127344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the license plate of the vehicle.</source>
+          <target>Especifica a placa do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1406577555 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user of the vehicle.</source>
+          <target>Especifica o usuário do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3155969405 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto - Status Dates</source>
+          <target>Kinto - Datas dos Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control StatusDates - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1511770428 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Active.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Ativo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Active Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 494327746 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Available Vehicles.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Veículos Disponíveis.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Available Vehicles Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2413816801 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Cancelled.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Cancelado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Cancelled Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2903908567 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Total Loss/Salvado.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Perda Total/Salvado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Loss Salvado Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1395216084 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Sold.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Vendido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Sold Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 4250334253 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Stolen.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Roubado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Stolen Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 14522399 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the last date the vehicle status was Total Loss.</source>
+          <target>Indica a data mais recente em que o status do veículo foi alterado para Perda Total.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Total Loss Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1034300564 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Values</source>
+          <target>Valores</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Values - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3059333390 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the profit or loss amount.</source>
+          <target>Especifica o valor de lucro ou prejuízo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Profit/Loss - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 147695438 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the residual value of the vehicle.</source>
+          <target>Especifica o valor residual do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Residual Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2672913487 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the residual value provision.</source>
+          <target>Especifica a provisão de valor residual.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control RV Provision - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3169646611 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the selling price of the vehicle.</source>
+          <target>Especifica o preço de venda do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Sold Price - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Action 796225586 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates a fixed asset from this vehicle and links it back to the vehicle.</source>
+          <target>Cria um ativo imobilizado a partir deste veículo e o vincula de volta ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Action LinkFixedAsset - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Action 796225586 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Fixed Asset</source>
+          <target>Criar Ativo Imobilizado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Action LinkFixedAsset - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Action 2139796232 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sends the contract and the vehicle data to the fixed asset linked to this vehicle.</source>
+          <target>Envia os dados do contrato e do veículo para o ativo imobilizado vinculado a este veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Action LoadIntoFixedAsset - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Action 2139796232 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Load into Fixed Asset</source>
+          <target>Carregar no Ativo Imobilizado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Action LoadIntoFixedAsset - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <target>Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 738988037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the chassi number of the vehicle.</source>
+          <target>Especifica o número do chassi do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 2971546435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the end date of the contract.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 446829322 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the start date of the contract.</source>
+          <target>Especifica a data de início do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Contract Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 1991001892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the fixed asset linked to the vehicle.</source>
+          <target>Especifica o ativo imobilizado vinculado ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control FA No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 1695122201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the model of the vehicle.</source>
+          <target>Especifica o modelo do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle number.</source>
+          <target>Especifica o número do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 3189127344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the license plate of the vehicle.</source>
+          <target>Especifica a placa do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 1136923248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status of the vehicle.</source>
+          <target>Especifica o status do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 970884295 - Control 1406577555 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user of the vehicle.</source>
+          <target>Especifica o usuário do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle ListPart - Control Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <target>Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 738988037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the chassi number of the vehicle.</source>
+          <target>Especifica o número do chassi do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 2971546435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the end date of the contract.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 3609111399 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract the vehicle belongs to.</source>
+          <target>Especifica o contrato ao qual o veículo pertence.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 446829322 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the start date of the contract.</source>
+          <target>Especifica a data de início do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Contract Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 1991001892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the fixed asset linked to the vehicle.</source>
+          <target>Especifica o ativo imobilizado vinculado ao veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control FA No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 1695122201 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the model of the vehicle.</source>
+          <target>Especifica o modelo do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle number.</source>
+          <target>Especifica o número do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 3189127344 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the license plate of the vehicle.</source>
+          <target>Especifica a placa do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 1136923248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status of the vehicle.</source>
+          <target>Especifica o status do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Vehicle Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 1406577555 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the user of the vehicle.</source>
+          <target>Especifica o usuário do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Vehicle User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 2990166704 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the fixed asset class code at the time of this movement.</source>
+          <target>Especifica o código da classe do ativo imobilizado no momento desta movimentação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FA Class Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 669590811 - Control 1602339052 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 377345500">
+          <source>Specifies the fixed asset subclass code at the time of this movement.</source>
+          <target>Especifica o código da subclasse do ativo imobilizado no momento desta movimentação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR FA Ledger Entries Ext - Control FA Subclass Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - NamedType 2324363280" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 1756884925">
+          <source>It was not possible to create the vehicle. Check that the fixed asset is saved and valid.</source>
+          <target>Não foi possível criar o veículo. Verifique se o ativo imobilizado está salvo e válido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - NamedType FMSBR_VehicleAlreadyOrInvalidMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - NamedType 1774865186" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 1756884925">
+          <source>Vehicle %1 has been created and linked to this fixed asset.</source>
+          <target>O veículo %1 foi criado e vinculado a este ativo imobilizado.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = vehicle no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - NamedType FMSBR_VehicleCreatedMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Action 869853405 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Creates a vehicle from this fixed asset and links the two records.</source>
+          <target>Cria um veículo a partir deste ativo imobilizado e vincula os dois registros.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Action FMSBR_CreateVehicle - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Action 869853405 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Create Vehicle</source>
+          <target>Criar Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Action FMSBR_CreateVehicle - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 3045903479 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the contract linked to this fixed asset.</source>
+          <target>Especifica o contrato vinculado a este ativo imobilizado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1756884925 - Control 1025741961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3133908286">
+          <source>Specifies the vehicle linked to this fixed asset.</source>
+          <target>Especifica o veículo vinculado a este ativo imobilizado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset Card Ext - Control FMSBR Vehicle No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 1113847126" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>%1 fixed asset(s) have been deleted.</source>
+          <target>%1 ativo(s) imobilizado(s) foram excluídos.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of deleted fixed assets</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_AllDeletedMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 348208603" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>Do you want to delete all the fixed assets shown in the list?</source>
+          <target>Deseja excluir todos os ativos imobilizados exibidos na lista?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_DeleteAllQst</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - NamedType 2583487671" size-unit="char" translate="yes" xml:space="preserve" al-object-target="PageExtension 3438850935">
+          <source>%1 fixed asset(s) have been deleted. %2 could not be deleted, for example because they have ledger entries.</source>
+          <target>%1 ativo(s) imobilizado(s) foram excluídos. %2 não puderam ser excluídos, por exemplo porque possuem lançamentos.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = number of deleted fixed assets, %2 = number of skipped fixed assets</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - NamedType FMSBR_PartiallyDeletedMsg</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Action 1670738814 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Deletes all fixed assets currently shown in the list (respecting any filters applied).</source>
+          <target>Exclui todos os ativos imobilizados exibidos na lista (respeitando os filtros aplicados).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Action FMSBR_DeleteAllFixedAssets - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Action 1670738814 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Delete All Fixed Assets</source>
+          <target>Excluir Todos os Ativos Imobilizados</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Action FMSBR_DeleteAllFixedAssets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 3045903479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Contract No.</source>
+          <target>Nº do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Contract No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 507776138 - Field 1025741961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 372951706">
+          <source>Vehicle No.</source>
+          <target>Nº do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Vehicle No. - Property Caption</note>
         </trans-unit>
       </group>
     </body>

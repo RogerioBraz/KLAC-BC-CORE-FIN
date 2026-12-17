@@ -65,6 +65,57 @@ table 62200 "FMSBR Contract"
         }
     }
 
+    trigger OnInsert()
+    begin
+        if "No." = '' then
+            "No." := Setup.GetNextContractNo();
+    end;
+
+    trigger OnModify()
+    begin
+        UpdateVehiclesContractDates();
+    end;
+
+    trigger OnRename()
+    var
+        Vehicle: Record "FMSBR Vehicle";
+    begin
+        // Contrato renomeado: o vínculo do veículo aponta para o No., então
+        // precisa acompanhar, senão o veículo fica órfão.
+        Vehicle.SetRange("Contract No.", xRec."No.");
+        Vehicle.SetLoadFields("Contract No.");
+        if Vehicle.FindSet() then
+            repeat
+                Vehicle.Validate("Contract No.", "No.");
+                Vehicle.Modify(true);
+            until Vehicle.Next() = 0;
+    end;
+
+    procedure UpdateVehiclesContractDates()
+    var
+        Vehicle: Record "FMSBR Vehicle";
+    begin
+        if (xRec."Start Date" = "Start Date") and (xRec."End Date" = "End Date") then
+            exit;
+
+        Vehicle.SetRange("Contract No.", "No.");
+        Vehicle.SetLoadFields("Contract Start Date", "Contract End Date");
+        if Vehicle.FindSet() then
+            repeat
+                Vehicle.Validate("Contract Start Date", "Start Date");
+                Vehicle.Validate("Contract End Date", "End Date");
+                Vehicle.Modify(true);
+            until Vehicle.Next() = 0;
+    end;
+
+    procedure GetVehicleCount(): Integer
+    var
+        Vehicle: Record "FMSBR Vehicle";
+    begin
+        Vehicle.SetRange("Contract No.", "No.");
+        exit(Vehicle.Count());
+    end;
+
     local procedure CheckDateInterval()
     begin
         if ("Start Date" = 0D) or ("End Date" = 0D) then
@@ -75,5 +126,6 @@ table 62200 "FMSBR Contract"
     end;
 
     var
+        Setup: Record "FMSBR Kinto Setup";
         EndDateBeforeStartDateErr: Label 'The End Date (%2) cannot be earlier than the Start Date (%1).', Comment = '%1 = start date, %2 = end date';
 }

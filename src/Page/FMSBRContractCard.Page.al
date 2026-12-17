@@ -34,12 +34,6 @@ page 62201 "FMSBR Contract Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the name of the customer, brought from the customer record.';
                 }
-            }
-
-            group(Dates)
-            {
-                Caption = 'Dates';
-
                 field("Start Date"; Rec."Start Date")
                 {
                     ApplicationArea = All;
@@ -50,6 +44,12 @@ page 62201 "FMSBR Contract Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date the contract ends.';
                 }
+            }
+
+            part(Vehicles; "FMSBR Vehicle ListPart")
+            {
+                ApplicationArea = All;
+                SubPageLink = "Contract No." = field("No.");
             }
         }
     }

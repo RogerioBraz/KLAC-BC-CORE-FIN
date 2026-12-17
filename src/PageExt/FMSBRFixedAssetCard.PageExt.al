@@ -108,6 +108,18 @@ pageextension 62000 "FMSBR Fixed Asset Card Ext" extends "Fixed Asset Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date the vehicle was returned.';
                 }
+                field("FMSBR Contract No."; Rec."FMSBR Contract No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the contract linked to this fixed asset.';
+                    Editable = false;
+                }
+                field("FMSBR Vehicle No."; Rec."FMSBR Vehicle No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the vehicle linked to this fixed asset.';
+                    Editable = false;
+                }
 
             }
             group("Kinto Status Dates")
@@ -158,4 +170,37 @@ pageextension 62000 "FMSBR Fixed Asset Card Ext" extends "Fixed Asset Card"
             }
         }
     }
+
+    actions
+    {
+        addlast(Processing)
+        {
+            action(FMSBR_CreateVehicle)
+            {
+                ApplicationArea = All;
+                Caption = 'Create Vehicle';
+                ToolTip = 'Creates a vehicle from this fixed asset and links the two records.';
+                Image = New;
+
+                trigger OnAction()
+                var
+                    Vehicle: Record "FMSBR Vehicle";
+                begin
+                    if not Vehicle.CreateFromFixedAsset(Rec."No.") then begin
+                        Message(FMSBR_VehicleAlreadyOrInvalidMsg);
+                        exit;
+                    end;
+
+                    Rec.Validate("FMSBR Vehicle No.", Vehicle."No.");
+                    Rec.Modify(true);
+                    CurrPage.Update(false);
+                    Message(FMSBR_VehicleCreatedMsg, Vehicle."No.");
+                end;
+            }
+        }
+    }
+
+    var
+        FMSBR_VehicleCreatedMsg: Label 'Vehicle %1 has been created and linked to this fixed asset.', Comment = '%1 = vehicle no.';
+        FMSBR_VehicleAlreadyOrInvalidMsg: Label 'It was not possible to create the vehicle. Check that the fixed asset is saved and valid.';
 }
