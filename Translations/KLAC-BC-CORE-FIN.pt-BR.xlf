@@ -2445,6 +2445,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Codeunit 3085557424 - NamedType 928958130" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The selected file is empty or could not be read.</source>
+          <target>O arquivo selecionado está vazio ou não pôde ser lido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3085557424 - NamedType 2779769893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No worksheet was found in the selected file.</source>
+          <target>Nenhuma planilha (aba) foi encontrada no arquivo selecionado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

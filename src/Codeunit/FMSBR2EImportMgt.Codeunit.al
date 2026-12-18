@@ -4,21 +4,44 @@ codeunit 62210 "FMSBR 2E Import Mgt"
     // de staging "FMSBR 2E Import Buffer". A populacao das tabelas
     // definitivas (FMSBR Contract / FMSBR Vehicle) e uma etapa separada.
 
-    /// Abre o dialogo de arquivo do navegador, importa e devolve o numero
-    /// do lote (0 = cancelado). Usa UploadIntoStream/OpenBookStream, que
-    /// funcionam em SaaS (UploadFile/OpenBook sao OnPrem).
+    /// Abre o dialogo de arquivo do navegador, importa e devolve o numero do
+    /// lote (0 = cancelado).
+    ///
+    /// Sequencia obrigatoria em SaaS:
+    ///   UploadIntoStream -> copia para o Temp Blob -> SelectSheetsNameStream
+    ///   (o InStream do upload e CONSUMIDO nessa leitura) -> novo InStream do
+    ///   blob -> OpenBookStream(InStream, nome da aba) -> ReadSheet().
+    ///
+    /// Dois cuidados que ja causaram erro em producao:
+    ///  1. OpenBookStream com nome de aba VAZIO e recusado pelo BC; o leitor
+    ///     DotNet fica sem instancia e o ReadSheet estoura
+    ///     "A DotNet variable has not been instantiated".
+    ///  2. Sem ReadSheet() o buffer fica vazio e a busca do cabecalho falha.
     procedure ImportInteractive(): Integer
     var
         ExcelBuffer: Record "Excel Buffer" temporary;
+        FileManagement: Codeunit "File Management";
+        TempBlob: Codeunit "Temp Blob";
         InStream: InStream;
         ClientFileName: Text;
+        SheetName: Text;
         ImportNo: Integer;
     begin
-        if not UploadIntoStream('Select the 2E spreadsheet', '', 'Excel Files (*.xlsx;*.xls)|*.xlsx;*.xls', ClientFileName, InStream) then
+        // BLOBImportWithFilter e cloud-safe e deixa o arquivo no Temp Blob,
+        // que pode ser lido quantas vezes for preciso (o InStream de um
+        // UploadIntoStream e consumido na primeira leitura).
+        FileManagement.BLOBImportWithFilter(TempBlob, 'Select the 2E spreadsheet', ClientFileName,
+                                            'Excel Files (*.xlsx;*.xls)|*.xlsx;*.xls', 'xlsx');
+        if not TempBlob.HasValue() then
             exit(0);
 
+        SheetName := ResolveSheetName(TempBlob);
+        if SheetName = '' then
+            Error(NoSheetErr);
+
         Clear(ExcelBuffer);
-        ExcelBuffer.OpenBookStream(InStream, '');
+        TempBlob.CreateInStream(InStream);
+        ExcelBuffer.OpenBookStream(InStream, SheetName);
         ExcelBuffer.ReadSheet();
 
         ImportNo := NextImportNo();
@@ -28,20 +51,36 @@ codeunit 62210 "FMSBR 2E Import Mgt"
         exit(ImportNo);
     end;
 
-    procedure ImportFromStream(InStream: InStream; ClientFileName: Text): Integer
+    /// Deixa o usuario escolher a aba; se ele nao escolher, usa a primeira.
+    local procedure ResolveSheetName(var TempBlob: Codeunit "Temp Blob"): Text
     var
         ExcelBuffer: Record "Excel Buffer" temporary;
-        ImportNo: Integer;
+        InStream: InStream;
+        SheetName: Text;
     begin
-        Clear(ExcelBuffer);
-        ExcelBuffer.OpenBookStream(InStream, '');
-        ExcelBuffer.ReadSheet();
+        TempBlob.CreateInStream(InStream);
+        SheetName := ExcelBuffer.SelectSheetsNameStream(InStream);
+        if SheetName <> '' then
+            exit(CopyStr(SheetName, 1, 250));
 
-        ImportNo := NextImportNo();
-        RemoveImport(ImportNo);
-        ImportRows(ExcelBuffer, ImportNo);
+        exit(FirstSheetName(TempBlob));
+    end;
 
-        exit(ImportNo);
+    local procedure FirstSheetName(var TempBlob: Codeunit "Temp Blob"): Text
+    var
+        ExcelBuffer: Record "Excel Buffer" temporary;
+        InStream: InStream;
+        NameValueBuffer: Record "Name/Value Buffer" temporary;
+    begin
+        TempBlob.CreateInStream(InStream);
+        if not ExcelBuffer.GetSheetsNameListFromStream(InStream, NameValueBuffer) then
+            exit('');
+
+        NameValueBuffer.SetRange(ID, 0);
+        if NameValueBuffer.FindFirst() then
+            exit(CopyStr(NameValueBuffer.Value, 1, 250));
+
+        exit('');
     end;
 
     local procedure RemoveImport(ImportNo: Integer)
@@ -255,7 +294,7 @@ codeunit 62210 "FMSBR 2E Import Mgt"
                 exit(13);
             'SEGMENTO':
                 exit(14);
-            'FREQUENCIADOREAJUSTE':
+            'FREQUENCIADEREAJUSTE':
                 exit(15);
             'ITEM':
                 exit(16);
@@ -277,7 +316,7 @@ codeunit 62210 "FMSBR 2E Import Mgt"
                 exit(32);
             'DATADEENTREGANOPATIO':
                 exit(33);
-            'DATADOPROXIMOREAJUSTE':
+            'DATADOPROXIMOREJUSTE':
                 exit(34);
             'DATADEDEVOLUCAO':
                 exit(35);
@@ -287,6 +326,8 @@ codeunit 62210 "FMSBR 2E Import Mgt"
                 exit(37);
             'DATADEFINALDOCONTRATOATUAL':
                 exit(38);
+            'DATADAALTERACAODOSTATUS':
+                exit(39);
             'CONDUTOR':
                 exit(45);
             'VIP':
@@ -299,26 +340,24 @@ codeunit 62210 "FMSBR 2E Import Mgt"
                 exit(51);
             'COR':
                 exit(52);
-            'GRUPODECLIENTE':
-                exit(60);
-            'CNPJPRINCIPAL':
-                exit(61);
-            'CANALDEVENDADAPROPOSTA':
-                exit(62);
             'RASTREADOR':
                 exit(53);
             'BLINDADO':
                 exit(54);
             'ESPECIFICACAODOSEGURO':
                 exit(55);
+            'UFEMPLACAMENTO':
+                exit(56);
+            'GRUPODECLIENTE':
+                exit(60);
+            'CNPJPRINCIPAL':
+                exit(61);
+            'CANALDEVENDADAPROPOSTA':
+                exit(62);
             'CNPJFILIAL':
                 exit(63);
             'FILIALDOVEICULO':
                 exit(64);
-            'UFEMPLACAMENTO':
-                exit(56);
-            'DATADAALTERACAODOSTATUS':
-                exit(39);
             'DOCUMENTOPROSPECT':
                 exit(65);
             'RENOVACAO':
@@ -417,7 +456,6 @@ codeunit 62210 "FMSBR 2E Import Mgt"
         Dec: Decimal;
         PosDot: Integer;
         PosComma: Integer;
-        LastPos: Integer;
         DigitsAfter: Integer;
     begin
         Value := CellText.Trim();
@@ -579,4 +617,6 @@ codeunit 62210 "FMSBR 2E Import Mgt"
     var
         HeaderNotFoundErr: Label 'Header row not found. The file returned %1 row(s) and %2 column(s). Content read: %3', Comment = '%1 = rows, %2 = columns, %3 = first rows';
         NoColumnsErr: Label 'No known column was found in the spreadsheet header.';
+        EmptyFileErr: Label 'The selected file is empty or could not be read.';
+        NoSheetErr: Label 'No worksheet was found in the selected file.';
 }

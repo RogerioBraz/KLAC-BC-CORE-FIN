@@ -10,6 +10,8 @@ permissionset 62200 "FMSBR Core Admin"
                   tabledata "FMSBR 2E Import Buffer" = RIMD,
                   tabledata Customer = RIMD,
                   tabledata "Sales & Receivables Setup" = R,
+                  codeunit "Temp Blob" = X,
+                  codeunit "File Management" = X,
                   tabledata "Fixed Asset" = RIMD,
                   tabledata "FA Ledger Entry" = R,
                   codeunit "FMSBR Vehicle Mgt" = X,
