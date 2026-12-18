@@ -177,6 +177,183 @@ table 62202 "FMSBR Vehicle"
             Caption = 'Comments';
             DataClassification = CustomerContent;
         }
+
+        // --- Dados de origem do sistema 2E (extrato Contrato Item Veiculo) ---
+        field(100; "2E Contract Code"; Integer)
+        {
+            Caption = '2E Contract Code';
+            DataClassification = CustomerContent;
+        }
+        field(101; "2E Item No."; Integer)
+        {
+            Caption = '2E Item';
+            DataClassification = CustomerContent;
+        }
+        field(102; "2E Plate"; Code[20])
+        {
+            Caption = '2E Plate';
+            DataClassification = CustomerContent;
+        }
+        field(103; "2E Chassi"; Code[30])
+        {
+            Caption = '2E Chassi';
+            DataClassification = CustomerContent;
+        }
+        field(104; "2E Renavam"; Code[20])
+        {
+            Caption = '2E Renavam';
+            DataClassification = CustomerContent;
+        }
+        field(105; "2E Monthly Value"; Decimal)
+        {
+            Caption = '2E Monthly Value';
+            DataClassification = CustomerContent;
+        }
+        field(106; "2E Status"; Text[30])
+        {
+            Caption = '2E Status';
+            DataClassification = CustomerContent;
+        }
+        field(107; "2E Make"; Text[50])
+        {
+            Caption = '2E Make';
+            DataClassification = CustomerContent;
+        }
+        field(108; "2E Model"; Text[100])
+        {
+            Caption = '2E Model';
+            DataClassification = CustomerContent;
+        }
+        field(109; "2E Color"; Text[50])
+        {
+            Caption = '2E Color';
+            DataClassification = CustomerContent;
+        }
+        field(110; "2E Driver"; Text[150])
+        {
+            Caption = '2E Driver';
+            DataClassification = CustomerContent;
+        }
+        field(111; "2E Driver Email"; Text[100])
+        {
+            Caption = '2E Driver Email';
+            DataClassification = CustomerContent;
+        }
+        field(112; "2E VIP"; Boolean)
+        {
+            Caption = '2E VIP';
+            DataClassification = CustomerContent;
+        }
+        field(113; "2E Tracker"; Boolean)
+        {
+            Caption = '2E Tracker';
+            DataClassification = CustomerContent;
+        }
+        field(114; "2E Armored"; Boolean)
+        {
+            Caption = '2E Armored';
+            DataClassification = CustomerContent;
+        }
+        field(115; "2E Insurance Spec"; Text[50])
+        {
+            Caption = '2E Insurance Spec';
+            DataClassification = CustomerContent;
+        }
+        field(116; "2E Registration State"; Code[10])
+        {
+            Caption = '2E Registration State';
+            DataClassification = CustomerContent;
+        }
+        field(117; "2E Vehicle Branch"; Text[100])
+        {
+            Caption = '2E Vehicle Branch';
+            DataClassification = CustomerContent;
+        }
+        field(118; "2E Segment"; Text[50])
+        {
+            Caption = '2E Segment';
+            DataClassification = CustomerContent;
+        }
+        field(119; "2E Adjustment Frequency"; Text[20])
+        {
+            Caption = '2E Adjustment Frequency';
+            DataClassification = CustomerContent;
+        }
+        field(120; "2E Sales Channel"; Text[50])
+        {
+            Caption = '2E Sales Channel';
+            DataClassification = CustomerContent;
+        }
+        field(121; "2E Renewal"; Boolean)
+        {
+            Caption = '2E Renewal';
+            DataClassification = CustomerContent;
+        }
+        field(122; "2E Termination Type"; Text[30])
+        {
+            Caption = '2E Termination Type';
+            DataClassification = CustomerContent;
+        }
+        field(123; "2E Return Checklist"; Text[10])
+        {
+            Caption = '2E Return Checklist';
+            DataClassification = CustomerContent;
+        }
+        field(124; "2E Pickup Date"; Date)
+        {
+            Caption = '2E Pickup Date';
+            DataClassification = CustomerContent;
+        }
+        field(125; "2E Yard Delivery Date"; Date)
+        {
+            Caption = '2E Yard Delivery Date';
+            DataClassification = CustomerContent;
+        }
+        field(126; "2E Next Adjustment Date"; Date)
+        {
+            Caption = '2E Next Adjustment Date';
+            DataClassification = CustomerContent;
+        }
+        field(127; "2E Return Date"; Date)
+        {
+            Caption = '2E Return Date';
+            DataClassification = CustomerContent;
+        }
+        field(128; "2E Status Change At"; DateTime)
+        {
+            Caption = '2E Status Change At';
+            DataClassification = CustomerContent;
+        }
+        field(129; "2E Previous Contract End Date"; Date)
+        {
+            Caption = '2E Previous Contract End Date';
+            DataClassification = CustomerContent;
+        }
+        field(130; "2E Current Contract End Date"; Date)
+        {
+            Caption = '2E Current Contract End Date';
+            DataClassification = CustomerContent;
+        }
+        field(131; "2E Customer Group"; Text[100])
+        {
+            Caption = '2E Customer Group';
+            DataClassification = CustomerContent;
+        }
+        field(132; "2E Main CNPJ"; Text[20])
+        {
+            Caption = '2E Main CNPJ';
+            DataClassification = CustomerContent;
+        }
+        field(133; "2E Branch CNPJ"; Text[20])
+        {
+            Caption = '2E Branch CNPJ';
+            DataClassification = CustomerContent;
+        }
+        field(134; "2E Prospect Document"; Text[20])
+        {
+            Caption = '2E Prospect Document';
+            DataClassification = CustomerContent;
+        }
     }
 
     keys
@@ -189,6 +366,12 @@ table 62202 "FMSBR Vehicle"
         {
         }
         key(Plate; "Plate")
+        {
+        }
+        key("2E Plate"; "2E Plate")
+        {
+        }
+        key("2E Contract Code"; "2E Contract Code")
         {
         }
     }

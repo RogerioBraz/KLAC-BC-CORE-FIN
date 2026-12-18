@@ -1593,6 +1593,750 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PermissionSet FMSBR Core Admin - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 3178330918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Import Buffer</source>
+          <target>Buffer de Importação 2E</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2287290433 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Aditivo</source>
+          <target>Aditivo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Aditivo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3101188504 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Frequência do Reajuste</source>
+          <target>Frequência do Reajuste</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Adjustment Frequency - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1938134535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blindado</source>
+          <target>Blindado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2829619096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CNPJ Filial</source>
+          <target>CNPJ Filial</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Branch CNPJ - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3676138360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Chassi</source>
+          <target>Chassi</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Chassi - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3716442414 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cor</source>
+          <target>Cor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Color - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1053613764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Código</source>
+          <target>Código</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Contract Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 282649810 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Final do Contrato</source>
+          <target>Data de Final do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2640763287 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Abertura do Contrato</source>
+          <target>Data de Abertura do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Contract Opening Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3525000894 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Cadastro</source>
+          <target>Data de Cadastro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Created At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3797743145 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Final do Contrato Atual</source>
+          <target>Data de Final do Contrato Atual</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Current Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3273765728 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grupo de Cliente</source>
+          <target>Grupo de Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Customer Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1900287144 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cliente</source>
+          <target>Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Customer Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 644503635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Condutor</source>
+          <target>Condutor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Driver - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1110792119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email do Condutor</source>
+          <target>E-mail do Condutor</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Driver Email - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3081981460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Especificação do Seguro</source>
+          <target>Especificação do Seguro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Insurance Spec - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3500816151 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item</source>
+          <target>Item</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3102422869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>CNPJ Principal</source>
+          <target>CNPJ Principal</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Main CNPJ - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2970188711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Montadora</source>
+          <target>Montadora</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Make - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2405009564 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modelo</source>
+          <target>Modelo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Model - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2960809611 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valor Mensal</source>
+          <target>Valor Mensal</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Monthly Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2446024837 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data do Próximo Reajuste</source>
+          <target>Data do Próximo Reajuste</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Next Adjustment Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3806037593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data da Retirada do Veículo pelo Cliente</source>
+          <target>Data da Retirada do Veículo pelo Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Pickup Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3680031013 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Placa</source>
+          <target>Placa</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Plate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3160328321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Final do Contrato Anterior</source>
+          <target>Data de Final do Contrato Anterior</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Previous Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1539886272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Documento Prospect</source>
+          <target>Documento Prospect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Prospect Document - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 4116992819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>UF Emplacamento</source>
+          <target>UF de Emplacamento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Registration State - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3823523775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renavam</source>
+          <target>Renavam</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Renavam - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2275639107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Renovação</source>
+          <target>Renovação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Renewal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 4105179811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Checklist de Devolução</source>
+          <target>Checklist de Devolução</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Return Checklist - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1283341699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Devolução</source>
+          <target>Data de Devolução</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Return Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3962961264 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Canal de Venda da Proposta</source>
+          <target>Canal de Venda da Proposta</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Sales Channel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1878331536 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Segmento</source>
+          <target>Segmento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Segment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3191048045 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Grupo de Segmento</source>
+          <target>Grupo de Segmento</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Segment Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 574143781 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target>Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3512026156 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data da Alteração do Status</source>
+          <target>Data da Alteração do Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Status Change At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2827578237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tipo de Terminação</source>
+          <target>Tipo de Terminação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Termination Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1447753761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Rastreador</source>
+          <target>Rastreador</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Tracker - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2213704421 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filial do Veículo</source>
+          <target>Filial do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Vehicle Branch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 268352692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VIP</source>
+          <target>VIP</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E VIP - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3299583235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Data de Entrega no Pátio</source>
+          <target>Data de Entrega no Pátio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field 2E Yard Delivery Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3609111399 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract No.</source>
+          <target>Nº do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Contract No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 2852966117 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Error Message</source>
+          <target>Mensagem de Erro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Error Message - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3411902486 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Excel Row No.</source>
+          <target>Linha do Excel</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Excel Row No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 4031874262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import No.</source>
+          <target>Nº da Importação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Import No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target>Nº da Linha</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 3208180638 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processed</source>
+          <target>Processado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Processed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target>Status</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3178330918 - Field 1535571897 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicle No.</source>
+          <target>Nº do Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR 2E Import Buffer - Field Vehicle No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 1053613764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Contract Code</source>
+          <target>Código do Contrato (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field 2E Contract Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3101188504 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Adjustment Frequency</source>
+          <target>Frequência do Reajuste (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Adjustment Frequency - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1938134535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Armored</source>
+          <target>Blindado (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2829619096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Branch CNPJ</source>
+          <target>CNPJ Filial (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Branch CNPJ - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3676138360 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Chassi</source>
+          <target>Chassi (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Chassi - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3716442414 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Color</source>
+          <target>Cor (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Color - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1053613764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Contract Code</source>
+          <target>Código do Contrato (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Contract Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3797743145 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Current Contract End Date</source>
+          <target>Data Final do Contrato Atual (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Current Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3273765728 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Customer Group</source>
+          <target>Grupo de Cliente (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Customer Group - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 644503635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Driver</source>
+          <target>Condutor (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Driver - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1110792119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Driver Email</source>
+          <target>E-mail do Condutor (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Driver Email - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3081981460 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Insurance Spec</source>
+          <target>Especificação do Seguro (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Insurance Spec - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3500816151 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Item</source>
+          <target>Item (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Item No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3102422869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Main CNPJ</source>
+          <target>CNPJ Principal (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Main CNPJ - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2970188711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Make</source>
+          <target>Montadora (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Make - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2405009564 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Model</source>
+          <target>Modelo (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Model - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2960809611 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Monthly Value</source>
+          <target>Valor Mensal (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Monthly Value - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2446024837 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Next Adjustment Date</source>
+          <target>Próximo Reajuste (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Next Adjustment Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3806037593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Pickup Date</source>
+          <target>Data de Retirada (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Pickup Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3680031013 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Plate</source>
+          <target>Placa (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Plate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3160328321 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Previous Contract End Date</source>
+          <target>Data Final do Contrato Anterior (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Previous Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1539886272 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Prospect Document</source>
+          <target>Documento Prospect (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Prospect Document - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 4116992819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Registration State</source>
+          <target>UF de Emplacamento (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Registration State - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3823523775 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Renavam</source>
+          <target>Renavam (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Renavam - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2275639107 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Renewal</source>
+          <target>Renovação (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Renewal - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 4105179811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Return Checklist</source>
+          <target>Checklist de Devolução (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Return Checklist - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1283341699 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Return Date</source>
+          <target>Data de Devolução (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Return Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3962961264 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Sales Channel</source>
+          <target>Canal de Venda (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Sales Channel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1878331536 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Segment</source>
+          <target>Segmento (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Segment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 574143781 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Status</source>
+          <target>Status (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3512026156 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Status Change At</source>
+          <target>Alteração do Status (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Status Change At - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2827578237 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Termination Type</source>
+          <target>Tipo de Terminação (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Termination Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 1447753761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Tracker</source>
+          <target>Rastreador (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Tracker - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2213704421 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Vehicle Branch</source>
+          <target>Filial do Veículo (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Vehicle Branch - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 268352692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E VIP</source>
+          <target>VIP (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E VIP - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3299583235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Yard Delivery Date</source>
+          <target>Data de Entrega no Pátio (2E)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field 2E Yard Delivery Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3085557424 - NamedType 3289377875" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Header row not found in the spreadsheet.</source>
+          <target>Linha de cabeçalho não encontrada na planilha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import Mgt - NamedType HeaderNotFoundErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3085557424 - NamedType 1400913651" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No known column was found in the spreadsheet header.</source>
+          <target>Nenhuma coluna conhecida foi encontrada no cabeçalho da planilha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import Mgt - NamedType NoColumnsErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 2596466703" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Duplicate of a more recent line for the same contract, item and plate.</source>
+          <target>Duplicidade de uma linha mais recente para o mesmo contrato, item e placa.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType DuplicateKeyErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 1213691594" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The 2E contract code is missing in the line.</source>
+          <target>O código do contrato 2E está vazio na linha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType MissingContractCodeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3721828455" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The plate is missing in the line.</source>
+          <target>A placa está vazia na linha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType MissingPlateErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3359697259" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import batch %1 has no lines to process.</source>
+          <target>O lote de importação %1 não tem linhas para processar.</target>
+          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType NoLinesErr</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Import Buffer</source>
+          <target>Buffer de Importação 2E</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3907048935" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import batch %1 created with %2 line(s).</source>
+          <target>Lote de importação %1 criado com %2 linha(s).</target>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = line count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ImportedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 2724188868" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This line has no error.</source>
+          <target>Esta linha não tem erro.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NoErrorMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3571059341" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import batch %1: %2 line(s) processed.</source>
+          <target>Lote de importação %1: %2 linha(s) processada(s).</target>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = processed count</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessedMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 2464300431" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create the contracts and vehicles from import batch %1?</source>
+          <target>Criar os contratos e veículos a partir do lote de importação %1?</target>
+          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessQst</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3676138360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the chassi from the 2E system.</source>
+          <target>Especifica o chassi do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 1053613764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract code from the 2E system.</source>
+          <target>Especifica o código do contrato do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Contract Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 282649810 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract end date.</source>
+          <target>Especifica a data de término do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 2640763287 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract opening date.</source>
+          <target>Especifica a data de abertura do contrato.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Contract Opening Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 1900287144 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer name from the 2E system.</source>
+          <target>Especifica o nome do cliente do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Customer Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3500816151 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item number from the 2E system.</source>
+          <target>Especifica o número do item do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 2405009564 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle model from the 2E system.</source>
+          <target>Especifica o modelo do veículo do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 2960809611 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the monthly value from the 2E system.</source>
+          <target>Especifica o valor mensal do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Monthly Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3680031013 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle plate from the 2E system.</source>
+          <target>Especifica a placa do veículo do sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 574143781 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract status in the 2E system.</source>
+          <target>Especifica o status do contrato no sistema 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control 2E Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3609111399 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract created from this line.</source>
+          <target>Especifica o contrato criado a partir desta linha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3411902486 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the row number in the Excel file.</source>
+          <target>Especifica o número da linha no arquivo Excel.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Excel Row No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 4031874262 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the import batch number.</source>
+          <target>Especifica o número do lote de importação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Import No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 3320823955 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the line number inside the batch.</source>
+          <target>Especifica o número da linha dentro do lote.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the import status of the line.</source>
+          <target>Especifica o status de importação da linha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 1535571897 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle created from this line.</source>
+          <target>Especifica o veículo criado a partir desta linha.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Vehicle No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 2197396733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Imports the spreadsheet exported from the 2E system into this buffer.</source>
+          <target>Importa a planilha exportada do sistema 2E para este buffer.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ImportFile - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 2197396733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import 2E File</source>
+          <target>Importar Arquivo 2E</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ImportFile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 341026978 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates the contracts and vehicles from the selected import batch.</source>
+          <target>Cria os contratos e veículos a partir do lote de importação selecionado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 341026978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Contracts and Vehicles</source>
+          <target>Criar Contratos e Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3993650900 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows the error message of the selected line.</source>
+          <target>Mostra a mensagem de erro da linha selecionada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ShowErrors - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3993650900 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Error</source>
+          <target>Mostrar Erro</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ShowErrors - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1280709794 - EnumValue 1371923692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source> </source>
+          <target> </target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue   - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1280709794 - EnumValue 1990146883 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invalid</source>
+          <target>Inválido</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue Invalid - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1280709794 - EnumValue 3481143665 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pending</source>
+          <target>Pendente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue Pending - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1280709794 - EnumValue 3208180638 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Processed</source>
+          <target>Processado</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue Processed - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 1280709794 - EnumValue 2035247194 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Valid</source>
+          <target>Válido</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue Valid - Property Caption</note>
+        </trans-unit>
       </group>
     </body>
   </file>

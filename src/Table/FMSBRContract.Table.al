@@ -42,6 +42,11 @@ table 62200 "FMSBR Contract"
                 CheckDateInterval();
             end;
         }
+        field(25; "2E Contract Code"; Integer)
+        {
+            Caption = '2E Contract Code';
+            DataClassification = CustomerContent;
+        }
         field(31; "End Date"; Date)
         {
             Caption = 'End Date';
@@ -61,6 +66,9 @@ table 62200 "FMSBR Contract"
             Clustered = true;
         }
         key(Customer; "Customer No.", "End Date")
+        {
+        }
+        key("2E Contract Code"; "2E Contract Code")
         {
         }
     }
