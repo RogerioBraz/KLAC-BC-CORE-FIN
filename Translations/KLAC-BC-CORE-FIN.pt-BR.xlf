@@ -2337,6 +2337,114 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum FMSBR 2E Import Status - EnumValue Valid - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3947283213" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Customer Nos. series is not set up in Sales &amp; Receivables Setup.</source>
+          <target>A série do campo Customer Nos. não está configurada em Sales &amp; Receivables Setup.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 933094631" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create the customers of import batch %1 that do not exist in Business Central?</source>
+          <target>Criar os clientes do lote de importação %1 que não existem no Business Central?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 1573765962" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 customer(s) created.</source>
+          <target>%1 cliente(s) criado(s).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 1163705228" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 fixed asset(s) linked to contracts.</source>
+          <target>%1 ativo(s) imobilizado(s) vinculado(s) a contratos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3919302738" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Find the fixed assets by plate or chassi and link them to the contracts of batch %1?</source>
+          <target>Localizar os ativos imobilizados pela placa ou chassi e vinculá-los aos contratos do lote %1?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 2065106392" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 vehicle(s) updated.</source>
+          <target>%1 veículo(s) atualizado(s).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3646957145" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update the contracts and vehicles with the data of import batch %1?</source>
+          <target>Atualizar os contratos e veículos com os dados do lote de importação %1?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 656149989 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates in Business Central the customers of the 2E that do not exist yet, using the standard customer number series.</source>
+          <target>Cria no Business Central os clientes do 2E que ainda não existem, usando a série numérica padrão de clientes.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 656149989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create Customers</source>
+          <target>Criar Clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Finds the fixed asset by plate or chassi and writes the contract and vehicle numbers on it.</source>
+          <target>Localiza o ativo imobilizado pela placa ou chassi e grava nele o número do contrato e do veículo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Link Fixed Assets</source>
+          <target>Vincular Ativos Imobilizados</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Refreshes the existing contracts and vehicles with the current data of the selected import batch.</source>
+          <target>Atualiza os contratos e veículos existentes com os dados atuais do lote de importação selecionado.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Update Contracts and Vehicles</source>
+          <target>Atualizar Contratos e Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 410940989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Posting Group</source>
+          <target>Grupo de Registro do Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 633819257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gen. Bus. Posting Group</source>
+          <target>Grupo de Registro Comercial</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 10940192 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Defaults</source>
+          <target>Padrões do Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 410940989 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the customer posting group applied to the customers created by the 2E import.</source>
+          <target>Especifica o grupo de registro do cliente aplicado aos clientes criados pela importação do 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 633819257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the general business posting group applied to the customers created by the 2E import.</source>
+          <target>Especifica o grupo de registro comercial aplicado aos clientes criados pela importação do 2E.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

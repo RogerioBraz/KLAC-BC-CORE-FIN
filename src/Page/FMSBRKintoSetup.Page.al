@@ -11,6 +11,22 @@ page 62202 "FMSBR Kinto Setup"
     {
         area(Content)
         {
+            group(CustomerDefaults)
+            {
+                Caption = 'Customer Defaults';
+
+                field("Customer Posting Group"; Rec."Customer Posting Group")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the customer posting group applied to the customers created by the 2E import.';
+                }
+                field("Gen. Bus. Posting Group"; Rec."Gen. Bus. Posting Group")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the general business posting group applied to the customers created by the 2E import.';
+                }
+            }
+
             group(Numbering)
             {
                 Caption = 'Numbering';

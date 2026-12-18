@@ -22,6 +22,18 @@ table 62201 "FMSBR Kinto Setup"
             DataClassification = CustomerContent;
             TableRelation = "No. Series";
         }
+        field(20; "Customer Posting Group"; Code[20])
+        {
+            Caption = 'Customer Posting Group';
+            DataClassification = CustomerContent;
+            TableRelation = "Customer Posting Group";
+        }
+        field(21; "Gen. Bus. Posting Group"; Code[20])
+        {
+            Caption = 'Gen. Bus. Posting Group';
+            DataClassification = CustomerContent;
+            TableRelation = "Gen. Business Posting Group";
+        }
     }
 
     keys

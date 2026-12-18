@@ -8,6 +8,8 @@ permissionset 62200 "FMSBR Core Admin"
                   tabledata "FMSBR Contract" = RIMD,
                   tabledata "FMSBR Vehicle" = RIMD,
                   tabledata "FMSBR 2E Import Buffer" = RIMD,
+                  tabledata Customer = RIMD,
+                  tabledata "Sales & Receivables Setup" = R,
                   tabledata "Fixed Asset" = RIMD,
                   tabledata "FA Ledger Entry" = R,
                   codeunit "FMSBR Vehicle Mgt" = X,

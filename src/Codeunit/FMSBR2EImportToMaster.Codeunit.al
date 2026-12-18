@@ -231,9 +231,220 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle.Modify(true);
     end;
 
+
+    // ================= Clientes =================
+
+    /// Cria no BC os clientes que aparecem no 2E e ainda nao existem,
+    /// usando a numeracao padrao de cliente do BC (o campo Customer Nos. do
+    /// Sales Receivables Setup), com o nome vindo do 2E. Casa pelo nome
+    /// exato antes de criar, para nao duplicar.
+    procedure CreateMissingCustomers(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        Customer: Record Customer;
+        CreatedCount: Integer;
+    begin
+        if not NoSeriesConfigured() then
+            Error(CustomerNoSeriesErr);
+
+        Buffer.SetRange("Import No.", ImportNo);
+        Buffer.SetLoadFields("2E Customer Name", "2E Main CNPJ");
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            if (Buffer."2E Customer Name" <> '') and
+               (not CustomerNameExists(Buffer."2E Customer Name")) then begin
+                Customer.Init();
+                AssignCustomerNo(Customer);
+                Customer.Name := CopyStr(Buffer."2E Customer Name", 1, 100);
+                AssignCustomerPostingGroups(Customer);
+                Customer.Insert(true);
+                CreatedCount += 1;
+            end;
+        until Buffer.Next() = 0;
+
+        exit(CreatedCount);
+    end;
+
+    local procedure NoSeriesConfigured(): Boolean
+    var
+        SalesSetup: Record "Sales & Receivables Setup";
+    begin
+        SalesSetup.Get();
+        exit(SalesSetup."Customer Nos." <> '');
+    end;
+
+    /// Usa o mesmo caminho do BC: preenche a serie no cliente e deixa o
+    /// OnInsert do Customer pegar o proximo numero.
+    local procedure AssignCustomerNo(var Customer: Record Customer)
+    var
+        SalesSetup: Record "Sales & Receivables Setup";
+        NoSeries: Codeunit "No. Series";
+    begin
+        SalesSetup.Get();
+        Customer."No. Series" := SalesSetup."Customer Nos.";
+        Customer."No." := NoSeries.GetNextNo(SalesSetup."Customer Nos.", WorkDate(), true);
+    end;
+
+    /// Sem os grupos de registro o cliente e criado mas nao consegue faturar.
+    local procedure AssignCustomerPostingGroups(var Customer: Record Customer)
+    var
+        Setup: Record "FMSBR Kinto Setup";
+    begin
+        if not Setup.Get() then
+            exit;
+
+        if Setup."Customer Posting Group" <> '' then
+            Customer.Validate("Customer Posting Group", Setup."Customer Posting Group");
+        if Setup."Gen. Bus. Posting Group" <> '' then
+            Customer.Validate("Gen. Bus. Posting Group", Setup."Gen. Bus. Posting Group");
+    end;
+
+    local procedure CustomerNameExists(CustomerName: Text): Boolean
+    var
+        Customer: Record Customer;
+    begin
+        Customer.SetRange(Name, CustomerName);
+        Customer.SetLoadFields("No.");
+        exit(not Customer.IsEmpty);
+    end;
+
+    /// Devolve o numero do cliente BC do nome vindo do 2E ('' se nao existir).
+    procedure FindCustomerByName(CustomerName: Text): Code[20]
+    var
+        Customer: Record Customer;
+    begin
+        if CustomerName = '' then
+            exit('');
+
+        Customer.SetRange(Name, CustomerName);
+        Customer.SetLoadFields("No.");
+        if Customer.FindFirst() then
+            exit(Customer."No.");
+
+        exit('');
+    end;
+
+    // ================= Contrato e Veiculo =================
+
+    /// Atualiza os registros ja criados de Contrato e Veiculo com os dados
+    /// atuais do staging: nome/cliente do contrato, e no veiculo o
+    /// contrato vigente, valor, status e datas.
+    procedure UpdateContractsAndVehicles(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        TempLine: Record "FMSBR 2E Import Buffer";
+        Contract: Record "FMSBR Contract";
+        Vehicle: Record "FMSBR Vehicle";
+        UpdatedCount: Integer;
+        CustomerNo: Code[20];
+    begin
+        Buffer.SetRange("Import No.", ImportNo);
+        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Created At",
+                             "2E Customer Name", "2E Status", "2E Monthly Value",
+                             "2E Return Date", "2E Status Change At", "2E Termination Type",
+                             "2E Pickup Date", "2E Contract Opening Date", "2E Contract End Date");
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            // So a linha vencedora de cada chave manda.
+            if IsLatestLineForKey(Buffer, TempLine) then
+                if ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
+                    if Contract.Get(Contract."No.") then begin
+                        if Buffer."2E Customer Name" <> '' then
+                            Contract.Description := CopyStr(Buffer."2E Customer Name", 1, 100);
+
+                        CustomerNo := FindCustomerByName(Buffer."2E Customer Name");
+                        if CustomerNo <> '' then
+                            Contract.Validate("Customer No.", CustomerNo);
+
+                        if Buffer."2E Contract Opening Date" <> 0D then
+                            Contract.Validate("Start Date", Buffer."2E Contract Opening Date");
+                        if Buffer."2E Contract End Date" <> 0D then
+                            Contract.Validate("End Date", Buffer."2E Contract End Date");
+                        Contract.Modify(true);
+
+                        if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
+                            if Vehicle.Get(Vehicle."No.") then begin
+                                UpdateVehicleFromLine(Buffer, Contract, Vehicle);
+                                UpdatedCount += 1;
+                            end;
+                    end;
+        until Buffer.Next() = 0;
+
+        exit(UpdatedCount);
+    end;
+
+    // ================= Ativo Fixo =================
+
+    /// Acha o Ativo Fixo pela Placa ou pelo Chassi e grava nele o numero do
+    /// contrato (e o numero do veiculo) do 2E.
+    procedure LinkFixedAssets(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        TempLine: Record "FMSBR 2E Import Buffer";
+        Contract: Record "FMSBR Contract";
+        Vehicle: Record "FMSBR Vehicle";
+        FixedAsset: Record "Fixed Asset";
+        LinkedCount: Integer;
+    begin
+        Buffer.SetRange("Import No.", ImportNo);
+        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Chassi", "2E Created At");
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            if IsLatestLineForKey(Buffer, TempLine) then
+                if FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
+                    if ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
+                        if Contract.Get(Contract."No.") then begin
+                            FixedAsset.Validate("FMSBR Contract No.", Contract."No.");
+
+                            if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
+                                if Vehicle.Get(Vehicle."No.") then begin
+                                    FixedAsset.Validate("FMSBR Vehicle No.", Vehicle."No.");
+                                    // Fecha o ciclo: o veiculo aponta para o Ativo.
+                                    if Vehicle."FA No." <> FixedAsset."No." then begin
+                                        Vehicle."FA No." := FixedAsset."No.";
+                                        Vehicle.Modify(true);
+                                    end;
+                                end;
+
+                            FixedAsset.Modify(true);
+                            LinkedCount += 1;
+                        end;
+        until Buffer.Next() = 0;
+
+        exit(LinkedCount);
+    end;
+
+    /// Procura o Ativo pela placa; se nao achar, pelo chassi.
+    local procedure FindFixedAsset(Plate: Code[20]; Chassi: Code[30]; var FixedAsset: Record "Fixed Asset"): Boolean
+    begin
+        if Plate <> '' then begin
+            FixedAsset.SetRange("FMSBR Plate", Plate);
+            FixedAsset.SetLoadFields("No.");
+            if FixedAsset.FindFirst() then
+                exit(true);
+        end;
+
+        FixedAsset.Reset();
+        if Chassi <> '' then begin
+            FixedAsset.SetRange("FMSBR Chassi", Chassi);
+            FixedAsset.SetLoadFields("No.");
+            if FixedAsset.FindFirst() then
+                exit(true);
+        end;
+
+        exit(false);
+    end;
+
     var
         NoLinesErr: Label 'Import batch %1 has no lines to process.', Comment = '%1 = import no.';
         MissingContractCodeErr: Label 'The 2E contract code is missing in the line.';
         MissingPlateErr: Label 'The plate is missing in the line.';
         DuplicateKeyErr: Label 'Duplicate of a more recent line for the same contract, item and plate.';
+        CustomerNoSeriesErr: Label 'The Customer Nos. series is not set up in Sales & Receivables Setup.';
 }
