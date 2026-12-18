@@ -699,8 +699,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Years - Property Caption</note>
         </trans-unit>
         <trans-unit id="Codeunit 3085557424 - NamedType 3289377875" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Header row not found in the spreadsheet.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
+          <source>Header row not found. The file returned %1 row(s) and %2 column(s). Content read: %3</source>
+          <note from="Developer" annotates="general" priority="2">%1 = rows, %2 = columns, %3 = first rows</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import Mgt - NamedType HeaderNotFoundErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 3085557424 - NamedType 1400913651" size-unit="char" translate="yes" xml:space="preserve">

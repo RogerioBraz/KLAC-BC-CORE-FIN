@@ -12,14 +12,14 @@ codeunit 62210 "FMSBR 2E Import Mgt"
         ExcelBuffer: Record "Excel Buffer" temporary;
         InStream: InStream;
         ClientFileName: Text;
-        ServerFileName: Text;
         ImportNo: Integer;
     begin
-        if not UploadIntoStream('Select the 2E spreadsheet', '', 'Excel Files (*.xlsx)|*.xlsx', ClientFileName, InStream) then
+        if not UploadIntoStream('Select the 2E spreadsheet', '', 'Excel Files (*.xlsx;*.xls)|*.xlsx;*.xls', ClientFileName, InStream) then
             exit(0);
 
         Clear(ExcelBuffer);
         ExcelBuffer.OpenBookStream(InStream, '');
+        ExcelBuffer.ReadSheet();
 
         ImportNo := NextImportNo();
         RemoveImport(ImportNo);
@@ -35,6 +35,7 @@ codeunit 62210 "FMSBR 2E Import Mgt"
     begin
         Clear(ExcelBuffer);
         ExcelBuffer.OpenBookStream(InStream, '');
+        ExcelBuffer.ReadSheet();
 
         ImportNo := NextImportNo();
         RemoveImport(ImportNo);
@@ -72,7 +73,7 @@ codeunit 62210 "FMSBR 2E Import Mgt"
     begin
         HeaderRowNo := FindHeaderRow(ExcelBuffer);
         if HeaderRowNo = 0 then
-            Error(HeaderNotFoundErr);
+            Error(HeaderNotFoundErr, BufferRowCount(ExcelBuffer), BufferColumnCount(ExcelBuffer), FirstRowsText(ExcelBuffer));
 
         BuildColumnMap(ExcelBuffer, HeaderRowNo, ColMap);
         if ColMap.Count() = 0 then
@@ -120,6 +121,58 @@ codeunit 62210 "FMSBR 2E Import Mgt"
             CopyRowValues(Buffer, RowValues);
             Buffer.Insert();
         end;
+    end;
+
+    /// Quantas linhas o ReadSheet trouxe (para diagnostico).
+    local procedure BufferRowCount(var ExcelBuffer: Record "Excel Buffer" temporary): Integer
+    var
+        Buffer: Record "Excel Buffer" temporary;
+    begin
+        Buffer.Copy(ExcelBuffer);
+        Buffer.Reset();
+        if Buffer.FindLast() then
+            exit(Buffer."Row No.");
+        exit(0);
+    end;
+
+    /// Quantas colunas o ReadSheet trouxe (para diagnostico).
+    local procedure BufferColumnCount(var ExcelBuffer: Record "Excel Buffer" temporary): Integer
+    var
+        Buffer: Record "Excel Buffer" temporary;
+    begin
+        Buffer.Copy(ExcelBuffer);
+        Buffer.Reset();
+        Buffer.SetCurrentKey("Column No.");
+        if Buffer.FindLast() then
+            exit(Buffer."Column No.");
+        exit(0);
+    end;
+
+    /// Mostra o conteudo das primeiras linhas, para saber o que veio do arquivo.
+    local procedure FirstRowsText(var ExcelBuffer: Record "Excel Buffer" temporary): Text
+    var
+        Buffer: Record "Excel Buffer" temporary;
+        Result: Text;
+        RowNo: Integer;
+    begin
+        Buffer.Copy(ExcelBuffer);
+        Buffer.Reset();
+        Buffer.SetRange("Row No.", 1, 5);
+        Buffer.SetRange("Column No.", 1, 4);
+        if not Buffer.FindSet() then
+            exit('');
+
+        repeat
+            if Buffer."Row No." <> RowNo then begin
+                RowNo := Buffer."Row No.";
+                Result := Result + ' | L' + Format(RowNo) + ': ';
+            end;
+            Result := Result + CopyStr(Buffer."Cell Value as Text", 1, 20) + ';';
+            if StrLen(Result) > 240 then
+                break;
+        until Buffer.Next() = 0;
+
+        exit(CopyStr(Result, 1, 250));
     end;
 
     local procedure IsEmptyRow(var RowValues: Dictionary of [Integer, Text]): Boolean
@@ -524,6 +577,6 @@ codeunit 62210 "FMSBR 2E Import Mgt"
     end;
 
     var
-        HeaderNotFoundErr: Label 'Header row not found in the spreadsheet.';
+        HeaderNotFoundErr: Label 'Header row not found. The file returned %1 row(s) and %2 column(s). Content read: %3', Comment = '%1 = rows, %2 = columns, %3 = first rows';
         NoColumnsErr: Label 'No known column was found in the spreadsheet header.';
 }
