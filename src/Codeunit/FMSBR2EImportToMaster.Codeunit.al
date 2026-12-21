@@ -1,5 +1,10 @@
 codeunit 62211 "FMSBR 2E Import to Master"
 {
+    // FA Ledger Entry e tabela PROTEGIDA: mesmo com SUPER, o usuario so tem
+    // permissao indireta. Escrever nela exige a propriedade Permissions
+    // declarando o acesso neste objeto. Sem isso todo Modify falha com
+    // 'permissions prevented the action' (era o que dava 10.150 erros).
+    Permissions = tabledata "FA Ledger Entry" = m;
     // Converte as linhas do staging (FMSBR 2E Import Buffer) nos registros
     // definitivos: um FMSBR Contract por 2E Contract Code e um FMSBR Vehicle
     // por veiculo (placa/chassi). A chave de deduplicacao da planilha e
@@ -702,6 +707,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         AssetsWithEntries: Integer;
         UpdatedCount: Integer;
         ErrorCount: Integer;
+        FirstErrorTxt: Text;
     begin
         Buffer.SetRange("Import No.", ImportNo);
         if not Buffer.FindSet() then
@@ -716,11 +722,18 @@ codeunit 62211 "FMSBR 2E Import to Master"
                     UpdatedCount += UpdatedEntries;
                 end;
             end
-            else
+            else begin
                 ErrorCount += 1;
+                // Guarda o primeiro erro real: sem isso o usuario so ve o
+                // contador e nao consegue me dizer o que falhou.
+                if FirstErrorTxt = '' then
+                    FirstErrorTxt := CopyStr(GetLastErrorText(), 1, 250);
+            end;
         until Buffer.Next() = 0;
 
         LastResultText := StrSubstNo(SyncEntriesTxt, ImportNo, AssetsWithEntries, UpdatedCount, ErrorCount);
+        if FirstErrorTxt <> '' then
+            LastResultText += ' ' + StrSubstNo(FirstErrorLabel, FirstErrorTxt);
         exit(UpdatedCount);
     end;
 
@@ -870,6 +883,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
         SyncResultTxt: Label 'Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.', Comment = '%1 = import no., %2 = created, %3 = updated, %4 = customers created, %5 = customers updated, %6 = fixed assets linked';
+        FirstErrorLabel: Label 'First error: %1', Comment = '%1 = error text';
         SyncEntriesTxt: Label 'Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed, %4 with error.', Comment = '%1 = import no., %2 = assets, %3 = entries, %4 = errors';
         LinkResultTxt: Label 'Batch %1: %2 fixed asset(s) linked, %3 with error.', Comment = '%1 = import no., %2 = linked, %3 = errors';
         UpdateResultTxt: Label 'Batch %1: %2 line(s) updated, %3 with error.', Comment = '%1 = import no., %2 = updated, %3 = errors';

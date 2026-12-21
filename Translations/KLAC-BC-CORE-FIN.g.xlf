@@ -818,6 +818,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType DuplicateKeyErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3534562480" size-unit="char" translate="yes" xml:space="preserve">
+          <source>First error: %1</source>
+          <note from="Developer" annotates="general" priority="2">%1 = error text</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType FirstErrorLabel</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 1223305203" size-unit="char" translate="yes" xml:space="preserve">
           <source>Batch %1: %2 fixed asset(s) linked, %3 with error.</source>
           <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = linked, %3 = errors</note>

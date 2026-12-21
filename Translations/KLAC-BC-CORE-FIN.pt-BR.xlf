@@ -3051,6 +3051,12 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3534562480" size-unit="char" translate="yes" xml:space="preserve">
+          <source>First error: %1</source>
+          <target>Primeiro erro: %1</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>
