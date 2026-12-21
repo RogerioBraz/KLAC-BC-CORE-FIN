@@ -47,33 +47,37 @@ table 62200 "FMSBR Contract"
             Caption = '2E Contract Code';
             DataClassification = CustomerContent;
         }
-        // --- Valor do ativo somado nos veiculos do contrato ---
-        // Somas em campo NORMAL, calculadas em CalcAssetValues. Nao podem ser
-        // FlowField: os campos de origem (do veiculo) sao calculados, e
-        // FlowField sobre FlowField estoura a pagina ao abrir.
+        // --- Valor do ativo: mesmo conceito do Inventory do Item ---
+        // FlowFilter filtra; os FlowFields somam a tabela de LANCAMENTO
+        // (FA Ledger Entry, campo Amount), somando por Contrato No. dos
+        // veiculos do contrato. A fonte e campo NORMAL gravado pelo BC, nao
+        // um FlowField meu, entao nao ha FlowField sobre FlowField.
         field(40; "Depreciation Book Filter"; Code[20])
         {
             Caption = 'Depreciation Book Filter';
             FieldClass = FlowFilter;
             TableRelation = "Depreciation Book";
-            ToolTip = 'Limits the asset values below to one depreciation book. Leave it empty to use the first book of each asset.';
+            ToolTip = 'Limits the asset values below to one depreciation book. Leave it empty to consider every book.';
         }
         field(41; "Asset Acquisition Cost"; Decimal)
         {
             Caption = 'Asset Acquisition Cost';
+            FieldClass = FlowField;
+            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "Document Type" = filter(0), "FA Posting Type" = filter(0..1)));
             AutoFormatType = 1;
-            DataClassification = CustomerContent;
         }
         field(42; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
+            FieldClass = FlowField;
+            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
             AutoFormatType = 1;
-            DataClassification = CustomerContent;
         }
         field(43; "Vehicle Count"; Integer)
         {
             Caption = 'Vehicles';
-            DataClassification = CustomerContent;
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Vehicle" where("Contract No." = field("No.")));
         }
         field(31; "End Date"; Date)
         {
@@ -135,31 +139,6 @@ table 62200 "FMSBR Contract"
             repeat
                 Vehicle.Validate("Contract No.", "No.");
                 Vehicle.Modify(true);
-            until Vehicle.Next() = 0;
-    end;
-
-    /// Soma o valor dos veiculos do contrato. O filtro de livro do contrato e
-    /// propagado para o filtro de cada veiculo antes de calcular.
-    procedure CalcAssetValues()
-    var
-        Vehicle: Record "FMSBR Vehicle";
-        BookFilter: Text;
-    begin
-        Clear("Asset Acquisition Cost");
-        Clear("Asset Book Value");
-        Clear("Vehicle Count");
-
-        BookFilter := GetFilter("Depreciation Book Filter");
-
-        Vehicle.SetRange("Contract No.", "No.");
-        if Vehicle.FindSet() then
-            repeat
-                if BookFilter <> '' then
-                    Vehicle.SetFilter("Depreciation Book Filter", BookFilter);
-                Vehicle.CalcAssetValue();
-                "Asset Acquisition Cost" += Vehicle."Asset Acquisition Cost";
-                "Asset Book Value" += Vehicle."Asset Book Value";
-                "Vehicle Count" += 1;
             until Vehicle.Next() = 0;
     end;
 

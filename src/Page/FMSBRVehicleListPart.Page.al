@@ -62,8 +62,4 @@ page 62205 "FMSBR Vehicle ListPart"
         }
     }
 
-    trigger OnAfterGetRecord()
-    begin
-        Rec.CalcAssetValue();
-    end;
 }

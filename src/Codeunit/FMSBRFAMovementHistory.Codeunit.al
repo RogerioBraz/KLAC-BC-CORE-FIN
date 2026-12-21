@@ -26,5 +26,10 @@ codeunit 62000 "FMSBR FA Movement History"
         FALedgerEntry."FMSBR Amount Armored" := FixedAsset."FMSBR Amount Armored";
         FALedgerEntry."FMSBR Date Armored" := FixedAsset."FMSBR Date Armored";
         FALedgerEntry."FMSBR Invoice Number Armored" := FixedAsset."FMSBR Invoice Number Armored";
+        // Contrato e veiculo do ativo vao para o lancamento: e por eles que o
+        // Contrato soma o valor do ativo, como o Inventory do Item soma
+        // Item Ledger Entry.
+        FALedgerEntry."FMSBR Contract No." := FixedAsset."FMSBR Contract No.";
+        FALedgerEntry."FMSBR Vehicle No." := FixedAsset."FMSBR Vehicle No.";
     end;
 }

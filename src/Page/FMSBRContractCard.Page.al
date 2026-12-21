@@ -10,6 +10,18 @@ page 62201 "FMSBR Contract Card"
     {
         area(Content)
         {
+            // Igual ao Item: filtro no topo, valores calculados abaixo.
+            group(Filters)
+            {
+                Caption = 'Filters';
+
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Limits the asset values of this contract to one depreciation book.';
+                }
+            }
+
             group(General)
             {
                 Caption = 'General';
@@ -50,11 +62,6 @@ page 62201 "FMSBR Contract Card"
             {
                 Caption = 'Asset Values';
 
-                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Limits the asset values of this contract to one depreciation book.';
-                }
                 field("Vehicle Count"; Rec."Vehicle Count")
                 {
                     ApplicationArea = All;
@@ -63,11 +70,13 @@ page 62201 "FMSBR Contract Card"
                 field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
                 {
                     ApplicationArea = All;
+                    DrillDown = true;
                     ToolTip = 'Specifies the total acquisition cost of the assets of this contract.';
                 }
                 field("Asset Book Value"; Rec."Asset Book Value")
                 {
                     ApplicationArea = All;
+                    DrillDown = true;
                     ToolTip = 'Specifies the total book value of the assets of this contract.';
                 }
             }
@@ -80,8 +89,4 @@ page 62201 "FMSBR Contract Card"
         }
     }
 
-    trigger OnAfterGetRecord()
-    begin
-        Rec.CalcAssetValues();
-    end;
 }

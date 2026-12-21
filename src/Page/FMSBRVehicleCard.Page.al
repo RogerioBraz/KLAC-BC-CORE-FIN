@@ -10,6 +10,18 @@ page 62204 "FMSBR Vehicle Card"
     {
         area(Content)
         {
+            // Igual ao Item: o filtro e campo de topo, sempre visivel.
+            group(Filters)
+            {
+                Caption = 'Filters';
+
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Limits the asset values to one depreciation book. Leave it empty to consider every book of the asset.';
+                }
+            }
+
             group(General)
             {
                 Caption = 'General';
@@ -34,30 +46,22 @@ page 62204 "FMSBR Vehicle Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
-                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Limits the asset value below to one depreciation book. Leave it empty to use the first book of the asset.';
-                }
                 field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Specifies the acquisition cost of the fixed asset, read from the depreciation book.';
+                    DrillDown = true;
+                    ToolTip = 'Specifies the acquisition cost of the fixed asset, summed from the FA ledger entries of the depreciation book.';
                 }
                 field("Asset Book Value"; Rec."Asset Book Value")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Specifies the book value of the fixed asset, read from the depreciation book.';
+                    DrillDown = true;
+                    ToolTip = 'Specifies the book value of the fixed asset, summed from the FA ledger entries of the depreciation book.';
                 }
                 field("Asset Value Date"; Rec."Asset Value Date")
                 {
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date of the last depreciation posted on this book, which dates the value above.';
-                }
-                field("Asset Value Source"; Rec."Asset Value Source")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Shows which fixed asset and book supplied the value above, or why no value was found.';
                 }
                 field("Vehicle Status"; Rec."Vehicle Status")
                 {
@@ -386,8 +390,4 @@ page 62204 "FMSBR Vehicle Card"
         LoadedIntoFixedAssetMsg: Label 'The contract and the vehicle data have been sent to fixed asset %1.', Comment = '%1 = fixed asset no.';
         LinkedToNewFixedAssetMsg: Label 'Fixed asset %1 has been created and linked to this vehicle.', Comment = '%1 = fixed asset no.';
 
-    trigger OnAfterGetRecord()
-    begin
-        Rec.CalcAssetValue();
-    end;
 }

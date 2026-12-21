@@ -38,6 +38,11 @@ page 62200 "FMSBR Contracts"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date the contract starts.';
                 }
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Limits the asset values to one depreciation book. Leave it empty to consider every book.';
+                }
                 field("Vehicle Count"; Rec."Vehicle Count")
                 {
                     ApplicationArea = All;
@@ -62,8 +67,4 @@ page 62200 "FMSBR Contracts"
         }
     }
 
-    trigger OnAfterGetRecord()
-    begin
-        Rec.CalcAssetValues();
-    end;
 }

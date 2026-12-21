@@ -2937,36 +2937,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
-        <trans-unit id="Table 1471240900 - NamedType 2853250261" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Book %1 is not set up for fixed asset %2.</source>
-          <target>O livro %1 não está configurado para o ativo %2.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Table 1471240900 - NamedType 3453167353" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No fixed asset found for this plate or chassi.</source>
-          <target>Nenhum ativo encontrado para esta placa ou chassi.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Table 1471240900 - NamedType 15572882" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Fixed asset %1 has no depreciation book.</source>
-          <target>O ativo %1 não tem livro de depreciação.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Table 1471240900 - NamedType 243549103" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Asset %1 / book %2</source>
-          <target>Ativo %1 / livro %2</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Table 1471240900 - Field 83270402 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Asset Value Source</source>
-          <target>Origem do Valor do Ativo</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
         <trans-unit id="Page 1238911139 - Control 174973422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the total acquisition cost of the assets of this contract.</source>
           <target>Especifica o custo de aquisição total dos ativos deste contrato.</target>
@@ -2985,15 +2955,45 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
-        <trans-unit id="Page 744766576 - Control 83270402 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows which fixed asset and book supplied the value above, or why no value was found.</source>
-          <target>Mostra qual ativo e livro forneceram o valor acima, ou por que nenhum valor foi encontrado.</target>
+        <trans-unit id="Table 1471240900 - Field 19463522 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Book Used</source>
+          <target>Livro Usado</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
-        <trans-unit id="Page 912584869 - Control 83270402 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Shows which fixed asset and book supplied the values, or why no value was found.</source>
-          <target>Mostra qual ativo e livro forneceram os valores, ou por que nenhum valor foi encontrado.</target>
+        <trans-unit id="Page 2087408434 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filters</source>
+          <target>Filtros</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
+          <target>Limita os valores a um livro de depreciação. Deixe vazio para considerar todos os livros.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filters</source>
+          <target>Filtros</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
+          <target>Limita os valores a um livro de depreciação. Deixe vazio para considerar todos os livros.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 3045903479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Contract No.</source>
+          <target>Nº do Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1807381938 - Field 1025741961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3084482754">
+          <source>Vehicle No.</source>
+          <target>Nº do Veículo</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>

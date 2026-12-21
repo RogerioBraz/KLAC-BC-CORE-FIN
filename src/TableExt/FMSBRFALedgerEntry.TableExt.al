@@ -61,6 +61,18 @@ tableextension 62101 "FMSBR FA Ledger Entry" extends "FA Ledger Entry"
             DataClassification = CustomerContent;
             Caption = 'Date Armored';
         }
+        field(62048; "FMSBR Contract No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+            Caption = 'Contract No.';
+            TableRelation = "FMSBR Contract";
+        }
+        field(62049; "FMSBR Vehicle No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+            Caption = 'Vehicle No.';
+            TableRelation = "FMSBR Vehicle";
+        }
         field(62032; "FMSBR Invoice Number Armored"; Code[35])
         {
             Caption = 'Invoice Number Armored';

@@ -53,6 +53,11 @@ page 62203 "FMSBR Vehicles"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Limits the asset values to one depreciation book. Leave it empty to consider every book.';
+                }
                 field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
                 {
                     ApplicationArea = All;
@@ -62,11 +67,6 @@ page 62203 "FMSBR Vehicles"
                 {
                     ApplicationArea = All;
                     ToolTip = 'Specifies the book value of the fixed asset, read from the depreciation book.';
-                }
-                field("Asset Value Source"; Rec."Asset Value Source")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Shows which fixed asset and book supplied the values, or why no value was found.';
                 }
                 field("Contract Start Date"; Rec."Contract Start Date")
                 {
@@ -82,8 +82,4 @@ page 62203 "FMSBR Vehicles"
         }
     }
 
-    trigger OnAfterGetRecord()
-    begin
-        Rec.CalcAssetValue();
-    end;
 }
