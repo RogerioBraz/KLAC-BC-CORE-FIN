@@ -134,107 +134,28 @@ page 62210 "FMSBR 2E Import Buffer"
                     CurrPage.Update(false);
                 end;
             }
-            action(ProcessImport)
+            action(Synchronize)
             {
                 ApplicationArea = All;
-                Caption = 'Create Contracts and Vehicles';
-                ToolTip = 'Creates the contracts and vehicles from the selected import batch.';
-                Image = Process;
-                Promoted = true;
-                PromotedCategory = Process;
-
-                trigger OnAction()
-                var
-                    ToMaster: Codeunit "FMSBR 2E Import to Master";
-                    ImportNo: Integer;
-                    Processed: Integer;
-                begin
-                    ImportNo := Rec."Import No.";
-                    if ImportNo = 0 then
-                        exit;
-
-                    if not Confirm(ProcessQst, false, ImportNo) then
-                        exit;
-
-                    Processed := ToMaster.ProcessImport(ImportNo);
-                    Message(ToMaster.GetLastResultText());
-                    if Processed = 0 then
-                        Message(NothingProcessedMsg);
-                    CurrPage.Update(false);
-                end;
-            }
-            action(CreateCustomers)
-            {
-                ApplicationArea = All;
-                Caption = 'Create Customers';
-                ToolTip = 'Creates in Business Central the customers of the 2E that do not exist yet, using the standard customer number series.';
-                Image = Customer;
-                Promoted = true;
-                PromotedCategory = Process;
-
-                trigger OnAction()
-                var
-                    ToMaster: Codeunit "FMSBR 2E Import to Master";
-                    Created: Integer;
-                begin
-                    if Rec."Import No." = 0 then
-                        exit;
-
-                    if not Confirm(CreateCustomersQst, false, Rec."Import No.") then
-                        exit;
-
-                    Created := ToMaster.CreateMissingCustomers(Rec."Import No.");
-                    Message(CustomersCreatedMsg, Created);
-                    CurrPage.Update(false);
-                end;
-            }
-            action(UpdateContractsVehicles)
-            {
-                ApplicationArea = All;
-                Caption = 'Update Contracts and Vehicles';
-                ToolTip = 'Refreshes the existing contracts and vehicles with the current data of the selected import batch.';
+                Caption = 'Create / Update Contracts and Vehicles';
+                ToolTip = 'Creates what is missing and updates what already exists: contracts, vehicles, customers and the link to the fixed assets. Safe to run more than once.';
                 Image = Refresh;
                 Promoted = true;
                 PromotedCategory = Process;
+                PromotedIsBig = true;
 
                 trigger OnAction()
                 var
                     ToMaster: Codeunit "FMSBR 2E Import to Master";
-                    Updated: Integer;
                 begin
                     if Rec."Import No." = 0 then
                         exit;
 
-                    if not Confirm(UpdateQst, false, Rec."Import No.") then
+                    if not Confirm(SyncQst, false, Rec."Import No.") then
                         exit;
 
-                    Updated := ToMaster.UpdateContractsAndVehicles(Rec."Import No.");
+                    ToMaster.Synchronize(Rec."Import No.");
                     Message(ToMaster.GetLastResultText());
-                    CurrPage.Update(false);
-                end;
-            }
-            action(LinkFixedAssets)
-            {
-                ApplicationArea = All;
-                Caption = 'Link Fixed Assets';
-                ToolTip = 'Finds the fixed asset by plate or chassi and writes the contract and vehicle numbers on it.';
-                Image = LinkAccount;
-                Promoted = true;
-                PromotedCategory = Process;
-
-                trigger OnAction()
-                var
-                    ToMaster: Codeunit "FMSBR 2E Import to Master";
-                    Linked: Integer;
-                begin
-                    if Rec."Import No." = 0 then
-                        exit;
-
-                    if not Confirm(LinkQst, false, Rec."Import No.") then
-                        exit;
-
-                    Linked := ToMaster.LinkFixedAssets(Rec."Import No.");
-                    Message(LinkedMsg, Linked);
                     CurrPage.Update(false);
                 end;
             }
@@ -259,13 +180,5 @@ page 62210 "FMSBR 2E Import Buffer"
     var
         ImportedMsg: Label 'Import batch %1 created with %2 line(s).', Comment = '%1 = import no., %2 = line count';
         NoErrorMsg: Label 'This line has no error.';
-        CreateCustomersQst: Label 'Create the customers of import batch %1 that do not exist in Business Central?', Comment = '%1 = import no.';
-        CustomersCreatedMsg: Label '%1 customer(s) created.', Comment = '%1 = created count';
-        UpdateQst: Label 'Update the contracts and vehicles with the data of import batch %1?', Comment = '%1 = import no.';
-        UpdatedMsg: Label '%1 vehicle(s) updated.', Comment = '%1 = updated count';
-        LinkQst: Label 'Find the fixed assets by plate or chassi and link them to the contracts of batch %1?', Comment = '%1 = import no.';
-        LinkedMsg: Label '%1 fixed asset(s) linked to contracts.', Comment = '%1 = linked count';
-        ProcessQst: Label 'Create the contracts and vehicles from import batch %1?', Comment = '%1 = import no.';
-        NothingProcessedMsg: Label 'No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.';
-        ProcessedMsg: Label 'Import batch %1: %2 line(s) processed.', Comment = '%1 = import no., %2 = processed count';
+        SyncQst: Label 'Create and update the contracts, vehicles, customers and fixed asset links of import batch %1?', Comment = '%1 = import no.';
 }

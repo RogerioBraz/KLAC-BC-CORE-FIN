@@ -743,6 +743,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType DuplicateKeyErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 1223305203" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 fixed asset(s) linked, %3 with error.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = linked, %3 = errors</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType LinkResultTxt</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 1213691594" size-unit="char" translate="yes" xml:space="preserve">
           <source>The 2E contract code is missing in the line.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -767,6 +772,11 @@
           <source>The Kinto Setup record does not exist. Open the Kinto Setup page, fill the fields and save it before processing.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SetupMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3291612378" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = created, %3 = updated, %4 = customers created, %5 = customers updated, %6 = fixed assets linked</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SyncResultTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 2150534652" size-unit="char" translate="yes" xml:space="preserve">
           <source>Batch %1: %2 line(s) updated, %3 with error.</source>
@@ -803,60 +813,20 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 933094631" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create the customers of import batch %1 that do not exist in Business Central?</source>
-          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType CreateCustomersQst</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 1573765962" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 customer(s) created.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = created count</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType CustomersCreatedMsg</note>
-        </trans-unit>
         <trans-unit id="Page 3178330918 - NamedType 3907048935" size-unit="char" translate="yes" xml:space="preserve">
           <source>Import batch %1 created with %2 line(s).</source>
           <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = line count</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ImportedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 1163705228" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 fixed asset(s) linked to contracts.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = linked count</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType LinkedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3919302738" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Find the fixed assets by plate or chassi and link them to the contracts of batch %1?</source>
-          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType LinkQst</note>
         </trans-unit>
         <trans-unit id="Page 3178330918 - NamedType 2724188868" size-unit="char" translate="yes" xml:space="preserve">
           <source>This line has no error.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NoErrorMsg</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3723460234" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NothingProcessedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3571059341" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Import batch %1: %2 line(s) processed.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = processed count</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 2464300431" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create the contracts and vehicles from import batch %1?</source>
+        <trans-unit id="Page 3178330918 - NamedType 1667635099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create and update the contracts, vehicles, customers and fixed asset links of import batch %1?</source>
           <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessQst</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 2065106392" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 vehicle(s) updated.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = updated count</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType UpdatedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3646957145" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Update the contracts and vehicles with the data of import batch %1?</source>
-          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType UpdateQst</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType SyncQst</note>
         </trans-unit>
         <trans-unit id="Page 3178330918 - Control 3676138360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the chassi from the 2E system.</source>
@@ -943,16 +913,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Vehicle No. - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 656149989 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates in Business Central the customers of the 2E that do not exist yet, using the standard customer number series.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action CreateCustomers - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 656149989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create Customers</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action CreateCustomers - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Page 3178330918 - Action 2197396733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Imports the spreadsheet exported from the 2E system into this buffer.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -962,26 +922,6 @@
           <source>Import 2E File</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ImportFile - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Finds the fixed asset by plate or chassi and writes the contract and vehicle numbers on it.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action LinkFixedAssets - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Link Fixed Assets</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action LinkFixedAssets - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 341026978 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates the contracts and vehicles from the selected import batch.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 341026978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create Contracts and Vehicles</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 3178330918 - Action 3993650900 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shows the error message of the selected line.</source>
@@ -993,15 +933,15 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ShowErrors - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Refreshes the existing contracts and vehicles with the current data of the selected import batch.</source>
+        <trans-unit id="Page 3178330918 - Action 4166145734 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates what is missing and updates what already exists: contracts, vehicles, customers and the link to the fixed assets. Safe to run more than once.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action UpdateContractsVehicles - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action Synchronize - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Update Contracts and Vehicles</source>
+        <trans-unit id="Page 3178330918 - Action 4166145734 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create / Update Contracts and Vehicles</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action UpdateContractsVehicles - Property Caption</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action Synchronize - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2087408434 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Contract Card</source>

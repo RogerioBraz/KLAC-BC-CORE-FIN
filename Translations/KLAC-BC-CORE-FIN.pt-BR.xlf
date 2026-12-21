@@ -2163,18 +2163,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NoErrorMsg</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3571059341" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Import batch %1: %2 line(s) processed.</source>
-          <target>Lote de importação %1: %2 linha(s) processada(s).</target>
-          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = processed count</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessedMsg</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 2464300431" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create the contracts and vehicles from import batch %1?</source>
-          <target>Criar os contratos e veículos a partir do lote de importação %1?</target>
-          <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType ProcessQst</note>
-        </trans-unit>
         <trans-unit id="Page 3178330918 - Control 3676138360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the chassi from the 2E system.</source>
           <target>Especifica o chassi do sistema 2E.</target>
@@ -2283,18 +2271,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ImportFile - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 341026978 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates the contracts and vehicles from the selected import batch.</source>
-          <target>Cria os contratos e veículos a partir do lote de importação selecionado.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 341026978 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create Contracts and Vehicles</source>
-          <target>Criar Contratos e Veículos</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Action ProcessImport - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Page 3178330918 - Action 3993650900 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Shows the error message of the selected line.</source>
           <target>Mostra a mensagem de erro da linha selecionada.</target>
@@ -2343,78 +2319,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 933094631" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create the customers of import batch %1 that do not exist in Business Central?</source>
-          <target>Criar os clientes do lote de importação %1 que não existem no Business Central?</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 1573765962" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 customer(s) created.</source>
-          <target>%1 cliente(s) criado(s).</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 1163705228" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 fixed asset(s) linked to contracts.</source>
-          <target>%1 ativo(s) imobilizado(s) vinculado(s) a contratos.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3919302738" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Find the fixed assets by plate or chassi and link them to the contracts of batch %1?</source>
-          <target>Localizar os ativos imobilizados pela placa ou chassi e vinculá-los aos contratos do lote %1?</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 2065106392" size-unit="char" translate="yes" xml:space="preserve">
-          <source>%1 vehicle(s) updated.</source>
-          <target>%1 veículo(s) atualizado(s).</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3646957145" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Update the contracts and vehicles with the data of import batch %1?</source>
-          <target>Atualizar os contratos e veículos com os dados do lote de importação %1?</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 656149989 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Creates in Business Central the customers of the 2E that do not exist yet, using the standard customer number series.</source>
-          <target>Cria no Business Central os clientes do 2E que ainda não existem, usando a série numérica padrão de clientes.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 656149989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Create Customers</source>
-          <target>Criar Clientes</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Finds the fixed asset by plate or chassi and writes the contract and vehicle numbers on it.</source>
-          <target>Localiza o ativo imobilizado pela placa ou chassi e grava nele o número do contrato e do veículo.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3475606079 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Link Fixed Assets</source>
-          <target>Vincular Ativos Imobilizados</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Refreshes the existing contracts and vehicles with the current data of the selected import batch.</source>
-          <target>Atualiza os contratos e veículos existentes com os dados atuais do lote de importação selecionado.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - Action 3803289389 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Update Contracts and Vehicles</source>
-          <target>Atualizar Contratos e Veículos</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
         <trans-unit id="Table 2444622356 - Field 410940989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer Posting Group</source>
           <target>Grupo de Registro do Cliente</target>
@@ -2454,18 +2358,6 @@
         <trans-unit id="Codeunit 3085557424 - NamedType 2779769893" size-unit="char" translate="yes" xml:space="preserve">
           <source>No worksheet was found in the selected file.</source>
           <target>Nenhuma planilha (aba) foi encontrada no arquivo selecionado.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Codeunit 1740063495 - NamedType 3772934211" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.</source>
-          <target>Lote %1: %2 linha(s) processada(s), %3 duplicada(s) ignorada(s), %4 com erro.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 3178330918 - NamedType 3723460234" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.</source>
-          <target>Nenhuma linha foi criada. Verifique a coluna Mensagem de Erro: use Mostrar Erro em uma linha com Status = Inválido para ler o motivo.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
@@ -2649,9 +2541,45 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 1223305203" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 fixed asset(s) linked, %3 with error.</source>
+          <target>Lote %1: %2 ativo(s) vinculado(s), %3 com erro.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3772934211" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.</source>
+          <target>Lote %1: %2 linha(s) processada(s), %3 duplicada(s) ignorada(s), %4 com erro.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3291612378" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.</source>
+          <target>Lote %1: %2 criado(s), %3 atualizado(s), %4 cliente(s) criado(s), %5 cliente(s) atualizado(s), %6 ativo(s) vinculado(s).</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 2150534652" size-unit="char" translate="yes" xml:space="preserve">
           <source>Batch %1: %2 line(s) updated, %3 with error.</source>
           <target>Lote %1: %2 linha(s) atualizada(s), %3 com erro.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 1667635099" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create and update the contracts, vehicles, customers and fixed asset links of import batch %1?</source>
+          <target>Criar e atualizar os contratos, veículos, clientes e vínculos com ativos do lote %1?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 4166145734 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Creates what is missing and updates what already exists: contracts, vehicles, customers and the link to the fixed assets. Safe to run more than once.</source>
+          <target>Cria o que falta e atualiza o que já existe: contratos, veículos, clientes e o vínculo com os ativos. Pode rodar mais de uma vez sem duplicar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Action 4166145734 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Create / Update Contracts and Vehicles</source>
+          <target>Criar / Atualizar Contratos e Veículos</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>

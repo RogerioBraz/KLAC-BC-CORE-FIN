@@ -63,6 +63,30 @@ codeunit 62211 "FMSBR 2E Import to Master"
         exit(ProcessedCount);
     end;
 
+    /// Botao unico: cria o que falta, atualiza o que existe, preenche os
+    /// campos nativos e vincula Ativo/Cliente. Cada etapa e idempotente,
+    /// entao rodar de novo nao duplica nada.
+    procedure Synchronize(ImportNo: Integer): Integer
+    var
+        Created: Integer;
+        Updated: Integer;
+        CustomersCreated: Integer;
+        CustomersUpdated: Integer;
+        Linked: Integer;
+    begin
+        CheckConfiguration();
+
+        Created := ProcessImport(ImportNo);
+        CustomersCreated := CreateMissingCustomers(ImportNo);
+        CustomersUpdated := UpdateCustomers(ImportNo);
+        Updated := UpdateContractsAndVehicles(ImportNo);
+        Linked := LinkFixedAssets(ImportNo);
+
+        LastResultText := StrSubstNo(SyncResultTxt,
+            ImportNo, Created, Updated, CustomersCreated, CustomersUpdated, Linked);
+        exit(Created + Updated);
+    end;
+
     /// Falha cedo e com mensagem util: sem o Setup e as series, cada linha
     /// estoura no OnInsert e o usuario so ve "nada foi criado".
     local procedure CheckConfiguration()
@@ -91,7 +115,6 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Contract: Record "FMSBR Contract";
         Vehicle: Record "FMSBR Vehicle";
         ContractNo: Code[20];
-        VehicleNo: Code[20];
     begin
         if not TryGetOrCreateContract(SourceBuffer, Contract) then
             exit(false);
@@ -417,6 +440,40 @@ codeunit 62211 "FMSBR 2E Import to Master"
         exit(CreatedCount);
     end;
 
+    /// Atualiza os clientes que ja existem: nome e grupos de registro que
+    /// estejam vazios. Nao sobrescreve grupo que o usuario ja preencheu.
+    procedure UpdateCustomers(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        Customer: Record Customer;
+        Setup: Record "FMSBR Kinto Setup";
+        UpdatedCount: Integer;
+        HasSetup: Boolean;
+    begin
+        HasSetup := Setup.Get();
+
+        Buffer.SetRange("Import No.", ImportNo);
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            if Buffer."2E Customer Name" = '' then
+                continue;
+
+            Customer.SetRange(Name, CopyStr(Buffer."2E Customer Name", 1, 100));
+            if Customer.FindFirst() then begin
+                if (HasSetup) and (Customer."Customer Posting Group" = '') and
+                   (Setup."Customer Posting Group" <> '') then begin
+                    Customer.Validate("Customer Posting Group", Setup."Customer Posting Group");
+                    Customer.Modify(true);
+                    UpdatedCount += 1;
+                end;
+            end;
+        until Buffer.Next() = 0;
+
+        exit(UpdatedCount);
+    end;
+
     local procedure NoSeriesConfigured(): Boolean
     var
         SalesSetup: Record "Sales & Receivables Setup";
@@ -564,47 +621,72 @@ codeunit 62211 "FMSBR 2E Import to Master"
     // ================= Ativo Fixo =================
 
     /// Acha o Ativo Fixo pela Placa ou pelo Chassi e grava nele o numero do
-    /// contrato (e o numero do veiculo) do 2E.
+    /// contrato (e o numero do veiculo) do 2E. Idempotente e isolada por
+    /// linha: um ativo com placa fora do padrao nao aborta o lote.
     procedure LinkFixedAssets(ImportNo: Integer): Integer
     var
         Buffer: Record "FMSBR 2E Import Buffer";
         TempLine: Record "FMSBR 2E Import Buffer";
-        Contract: Record "FMSBR Contract";
-        Vehicle: Record "FMSBR Vehicle";
-        FixedAsset: Record "Fixed Asset";
         LinkedCount: Integer;
+        ErrorCount: Integer;
     begin
         Buffer.SetRange("Import No.", ImportNo);
-        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Chassi", "2E Created At");
+        // Sem SetLoadFields: o laco escreve no Ativo e le placa/chassi/contrato.
         if not Buffer.FindSet() then
             exit(0);
 
         repeat
-            if IsLatestLineForKey(Buffer, TempLine) then
-                if FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
-                    if ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
-                        if Contract.Get(Contract."No.") then begin
-                            FixedAsset.Validate("FMSBR Contract No.", Contract."No.");
-
-                            if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
-                                if Vehicle.Get(Vehicle."No.") then begin
-                                    FixedAsset.Validate("FMSBR Vehicle No.", Vehicle."No.");
-                                    // Fecha o ciclo: o veiculo aponta para o Ativo.
-                                    if Vehicle."FA No." <> FixedAsset."No." then begin
-                                        Vehicle."FA No." := FixedAsset."No.";
-                                        Vehicle.Modify(true);
-                                    end;
-                                end;
-
-                            FixedAsset.Modify(true);
-                            LinkedCount += 1;
-                        end;
+            if TryLinkLine(Buffer, TempLine) then
+                LinkedCount += 1
+            else
+                ErrorCount += 1;
         until Buffer.Next() = 0;
 
+        LastResultText := StrSubstNo(LinkResultTxt, ImportNo, LinkedCount, ErrorCount);
         exit(LinkedCount);
     end;
 
-    /// Procura o Ativo pela placa; se nao achar, pelo chassi.
+    [TryFunction]
+    local procedure TryLinkLine(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer")
+    begin
+        LinkLine(Buffer, TempLine);
+    end;
+
+    local procedure LinkLine(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer")
+    var
+        Contract: Record "FMSBR Contract";
+        Vehicle: Record "FMSBR Vehicle";
+        FixedAsset: Record "Fixed Asset";
+    begin
+        if not IsLatestLineForKey(Buffer, TempLine) then
+            exit;
+
+        if not FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
+            exit;
+
+        if not ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
+            exit;
+        if not Contract.Get(Contract."No.") then
+            exit;
+
+        // Grava os vinculos direto: Validate aqui pode disparar o OnValidate
+        // do Ativo e falhar por placa fora do padrao, derrubando o lote todo.
+        if FixedAsset."FMSBR Contract No." <> Contract."No." then
+            FixedAsset."FMSBR Contract No." := Contract."No.";
+
+        if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
+            if Vehicle.Get(Vehicle."No.") then begin
+                FixedAsset."FMSBR Vehicle No." := Vehicle."No.";
+                // Fecha o ciclo: o veiculo aponta para o Ativo.
+                if Vehicle."FA No." <> FixedAsset."No." then begin
+                    Vehicle."FA No." := FixedAsset."No.";
+                    Vehicle.Modify(true);
+                end;
+            end;
+
+        FixedAsset.Modify(true);
+    end;
+
     local procedure FindFixedAsset(Plate: Code[20]; Chassi: Code[30]; var FixedAsset: Record "Fixed Asset"): Boolean
     begin
         if Plate <> '' then begin
@@ -635,6 +717,8 @@ codeunit 62211 "FMSBR 2E Import to Master"
         ContractSeriesNotFoundErr: Label 'The No. Series %1 (Contract Nos.) does not exist.', Comment = '%1 = no. series code';
         VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
+        SyncResultTxt: Label 'Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.', Comment = '%1 = import no., %2 = created, %3 = updated, %4 = customers created, %5 = customers updated, %6 = fixed assets linked';
+        LinkResultTxt: Label 'Batch %1: %2 fixed asset(s) linked, %3 with error.', Comment = '%1 = import no., %2 = linked, %3 = errors';
         UpdateResultTxt: Label 'Batch %1: %2 line(s) updated, %3 with error.', Comment = '%1 = import no., %2 = updated, %3 = errors';
         ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';
         LastResultText: Text;
