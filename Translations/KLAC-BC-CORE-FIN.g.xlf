@@ -1133,11 +1133,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Customer No. - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 1238911139 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Depreciation Book Filter - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 1238911139 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the description of the contract.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1792,11 +1787,6 @@
           <source>Specifies the start date of the contract.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Contract Start Date - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 912584869 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Depreciation Book Filter - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 912584869 - Control 1991001892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the fixed asset linked to the vehicle.</source>

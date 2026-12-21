@@ -53,11 +53,6 @@ page 62203 "FMSBR Vehicles"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
-                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Limits the asset values to one depreciation book. Leave it empty to consider every book.';
-                }
                 field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
                 {
                     ApplicationArea = All;

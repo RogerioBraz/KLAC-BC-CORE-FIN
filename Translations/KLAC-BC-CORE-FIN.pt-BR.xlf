@@ -2967,21 +2967,9 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
-        <trans-unit id="Page 1238911139 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
-          <target>Limita os valores a um livro de depreciação. Deixe vazio para considerar todos os livros.</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
         <trans-unit id="Page 744766576 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Filters</source>
           <target>Filtros</target>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3"></note>
-        </trans-unit>
-        <trans-unit id="Page 912584869 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book.</source>
-          <target>Limita os valores a um livro de depreciação. Deixe vazio para considerar todos os livros.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
