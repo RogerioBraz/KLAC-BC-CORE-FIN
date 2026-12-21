@@ -2457,6 +2457,48 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3772934211" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.</source>
+          <target>Lote %1: %2 linha(s) processada(s), %3 duplicada(s) ignorada(s), %4 com erro.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3723460234" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.</source>
+          <target>Nenhuma linha foi criada. Verifique a coluna Mensagem de Erro: use Mostrar Erro em uma linha com Status = Inválido para ler o motivo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3922555080" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Contract Nos. series is empty in the Kinto Setup page.</source>
+          <target>A série Séries do Contrato está vazia na página Configuração Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 2298199041" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The No. Series %1 (Contract Nos.) does not exist.</source>
+          <target>A série numérica %1 (Séries do Contrato) não existe.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 950344170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Kinto Setup record does not exist. Open the Kinto Setup page, fill the fields and save it before processing.</source>
+          <target>O registro da Configuração Kinto não existe. Abra a página Configuração Kinto, preencha os campos e grave antes de processar.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 233062666" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Vehicle Nos. series is empty in the Kinto Setup page.</source>
+          <target>A série Séries do Veículo está vazia na página Configuração Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 1135264575" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The No. Series %1 (Vehicle Nos.) does not exist.</source>
+          <target>A série numérica %1 (Séries do Veículo) não existe.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

@@ -150,7 +150,9 @@ page 62210 "FMSBR 2E Import Buffer"
                         exit;
 
                     Processed := ToMaster.ProcessImport(ImportNo);
-                    Message(ProcessedMsg, Processed, ImportNo);
+                    Message(ToMaster.GetLastResultText());
+                    if Processed = 0 then
+                        Message(NothingProcessedMsg);
                     CurrPage.Update(false);
                 end;
             }
@@ -257,5 +259,6 @@ page 62210 "FMSBR 2E Import Buffer"
         LinkQst: Label 'Find the fixed assets by plate or chassi and link them to the contracts of batch %1?', Comment = '%1 = import no.';
         LinkedMsg: Label '%1 fixed asset(s) linked to contracts.', Comment = '%1 = linked count';
         ProcessQst: Label 'Create the contracts and vehicles from import batch %1?', Comment = '%1 = import no.';
+        NothingProcessedMsg: Label 'No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.';
         ProcessedMsg: Label 'Import batch %1: %2 line(s) processed.', Comment = '%1 = import no., %2 = processed count';
 }

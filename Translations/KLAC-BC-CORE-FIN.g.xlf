@@ -718,6 +718,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import Mgt - NamedType NoSheetErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3922555080" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Contract Nos. series is empty in the Kinto Setup page.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType ContractSeriesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 2298199041" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The No. Series %1 (Contract Nos.) does not exist.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = no. series code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType ContractSeriesNotFoundErr</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 3947283213" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Customer Nos. series is not set up in Sales &amp; Receivables Setup.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -742,6 +752,26 @@
           <source>Import batch %1 has no lines to process.</source>
           <note from="Developer" annotates="general" priority="2">%1 = import no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType NoLinesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 3772934211" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = processed, %3 = duplicates, %4 = errors</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType ResultTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 950344170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Kinto Setup record does not exist. Open the Kinto Setup page, fill the fields and save it before processing.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SetupMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 233062666" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Vehicle Nos. series is empty in the Kinto Setup page.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType VehicleSeriesErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 1135264575" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The No. Series %1 (Vehicle Nos.) does not exist.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = no. series code</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType VehicleSeriesNotFoundErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1509625698 - NamedType 2227772851" size-unit="char" translate="yes" xml:space="preserve">
           <source>Select the country before entering the license plate.</source>
@@ -792,6 +822,11 @@
           <source>This line has no error.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NoErrorMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - NamedType 3723460234" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No line was created. Check the Error Message column: use Show Error on a line with Status = Invalid to read the reason.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - NamedType NothingProcessedMsg</note>
         </trans-unit>
         <trans-unit id="Page 3178330918 - NamedType 3571059341" size-unit="char" translate="yes" xml:space="preserve">
           <source>Import batch %1: %2 line(s) processed.</source>

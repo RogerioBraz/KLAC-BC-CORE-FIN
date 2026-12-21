@@ -6,74 +6,126 @@ codeunit 62211 "FMSBR 2E Import to Master"
     // Codigo + Item + Placa; quando a mesma chave vem repetida, vale a linha
     // com a maior Data de Cadastro.
 
+    /// Resultado do processamento de um lote (devolvido em texto e no
+    /// contador de linhas marcadas, para o usuario ver o que aconteceu).
     procedure ProcessImport(ImportNo: Integer): Integer
     var
         Buffer: Record "FMSBR 2E Import Buffer";
         TempLine: Record "FMSBR 2E Import Buffer";
         ProcessedCount: Integer;
+        DuplicateCount: Integer;
+        ErrorCount: Integer;
     begin
+        CheckConfiguration();
+
         Buffer.SetRange("Import No.", ImportNo);
         if Buffer.IsEmpty then
             Error(NoLinesErr, ImportNo);
 
         Buffer.SetLoadFields("Contract No.", "Vehicle No.", Status, Processed,
-                             "2E Contract Code", "2E Item No.", "2E Plate", "2E Created At");
+                             "2E Contract Code", "2E Item No.", "2E Plate", "2E Created At",
+                             "2E Customer Name", "2E Contract Opening Date", "2E Contract End Date");
         if not Buffer.FindSet() then
             exit(0);
 
         repeat
             if not Buffer.Processed then begin
-                // Linha superada por outra mais recente da mesma chave: sai do
-                // processo como duplicada, sem ser retentada (ja e definitivo).
+                // Linha superada por outra mais recente da mesma chave.
                 if not IsLatestLineForKey(Buffer, TempLine) then begin
                     Buffer.Status := Buffer.Status::Invalid;
                     Buffer.Processed := true;
                     Buffer."Error Message" := CopyStr(DuplicateKeyErr, 1, 250);
                     Buffer.Modify();
+                    DuplicateCount += 1;
                 end
-                else
-                    if TryProcessLine(Buffer) then begin
+                else begin
+                    // Toda a escrita acontece na procedure chamada, nunca
+                    // dentro de um TryFunction.
+                    if ProcessLine(Buffer) then begin
                         ProcessedCount += 1;
                         Buffer.Status := Buffer.Status::Processed;
                         Buffer.Processed := true;
                         Buffer."Error Message" := '';
-                        Buffer.Modify();
                     end
                     else begin
-                        // Erro de dado/configuracao: fica invalido e retentavel.
+                        ErrorCount += 1;
                         Buffer.Status := Buffer.Status::Invalid;
                         Buffer.Processed := false;
-                        Buffer.Modify();
+                        Buffer."Error Message" := CopyStr(LastErrorText(), 1, 250);
                     end;
+                    Buffer.Modify();
+                end;
             end;
         until Buffer.Next() = 0;
 
+        LastResultText := StrSubstNo(ResultTxt, ImportNo, ProcessedCount, DuplicateCount, ErrorCount);
         exit(ProcessedCount);
     end;
 
-    [TryFunction]
-    local procedure TryProcessLine(var SourceBuffer: Record "FMSBR 2E Import Buffer")
+    /// Falha cedo e com mensagem util: sem o Setup e as series, cada linha
+    /// estoura no OnInsert e o usuario so ve "nada foi criado".
+    local procedure CheckConfiguration()
+    var
+        Setup: Record "FMSBR Kinto Setup";
+        NoSeries: Record "No. Series";
+    begin
+        if not Setup.Get() then
+            Error(SetupMissingErr);
+
+        if Setup."Contract Nos." = '' then
+            Error(ContractSeriesErr);
+        if not NoSeries.Get(Setup."Contract Nos.") then
+            Error(ContractSeriesNotFoundErr, Setup."Contract Nos.");
+
+        if Setup."Vehicle Nos." = '' then
+            Error(VehicleSeriesErr);
+        if not NoSeries.Get(Setup."Vehicle Nos.") then
+            Error(VehicleSeriesNotFoundErr, Setup."Vehicle Nos.");
+    end;
+
+    /// Processa uma linha. Escrita permitida: NAO e TryFunction.
+    /// Devolve false quando houve erro (a mensagem fica em LastErrorText).
+    local procedure ProcessLine(var SourceBuffer: Record "FMSBR 2E Import Buffer"): Boolean
     var
         Contract: Record "FMSBR Contract";
         Vehicle: Record "FMSBR Vehicle";
         ContractNo: Code[20];
         VehicleNo: Code[20];
     begin
-        if SourceBuffer."2E Contract Code" = 0 then begin
-            SourceBuffer."Error Message" := CopyStr(MissingContractCodeErr, 1, 250);
-            exit;
-        end;
+        if not TryGetOrCreateContract(SourceBuffer, Contract) then
+            exit(false);
 
-        if SourceBuffer."2E Plate" = '' then begin
-            SourceBuffer."Error Message" := CopyStr(MissingPlateErr, 1, 250);
-            exit;
-        end;
+        if not TryGetOrCreateVehicle(SourceBuffer, Contract, Vehicle) then
+            exit(false);
 
-        ContractNo := GetOrCreateContract(SourceBuffer, Contract);
-        VehicleNo := GetOrCreateVehicle(SourceBuffer, Contract, Vehicle);
+        SourceBuffer."Contract No." := Contract."No.";
+        SourceBuffer."Vehicle No." := Vehicle."No.";
+        exit(true);
+    end;
 
-        SourceBuffer."Contract No." := ContractNo;
-        SourceBuffer."Vehicle No." := VehicleNo;
+    /// A parte que pode falhar, isolada em TryFunction SEM escrita propria:
+    /// quem grava e a procedure chamada, e o erro e capturado pelo chamador.
+    [TryFunction]
+    local procedure TryGetOrCreateContract(SourceBuffer: Record "FMSBR 2E Import Buffer"; var Contract: Record "FMSBR Contract")
+    begin
+        GetOrCreateContract(SourceBuffer, Contract);
+    end;
+
+    [TryFunction]
+    local procedure TryGetOrCreateVehicle(SourceBuffer: Record "FMSBR 2E Import Buffer"; var Contract: Record "FMSBR Contract"; var Vehicle: Record "FMSBR Vehicle")
+    begin
+        GetOrCreateVehicle(SourceBuffer, Contract, Vehicle);
+    end;
+
+    local procedure LastErrorText(): Text
+    begin
+        exit(GetLastErrorText());
+    end;
+
+    /// Texto do ultimo processamento, para a pagina exibir.
+    procedure GetLastResultText(): Text
+    begin
+        exit(LastResultText);
     end;
 
     /// Verdadeiro se esta linha e a mais recente para Codigo+Item+Placa.
@@ -446,5 +498,12 @@ codeunit 62211 "FMSBR 2E Import to Master"
         MissingContractCodeErr: Label 'The 2E contract code is missing in the line.';
         MissingPlateErr: Label 'The plate is missing in the line.';
         DuplicateKeyErr: Label 'Duplicate of a more recent line for the same contract, item and plate.';
+        SetupMissingErr: Label 'The Kinto Setup record does not exist. Open the Kinto Setup page, fill the fields and save it before processing.';
+        ContractSeriesErr: Label 'The Contract Nos. series is empty in the Kinto Setup page.';
+        ContractSeriesNotFoundErr: Label 'The No. Series %1 (Contract Nos.) does not exist.', Comment = '%1 = no. series code';
+        VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
+        VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
+        ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';
+        LastResultText: Text;
         CustomerNoSeriesErr: Label 'The Customer Nos. series is not set up in Sales & Receivables Setup.';
 }
