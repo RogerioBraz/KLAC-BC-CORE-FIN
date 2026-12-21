@@ -63,6 +63,11 @@ page 62203 "FMSBR Vehicles"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the book value of the fixed asset, read from the depreciation book.';
                 }
+                field("Asset Value Source"; Rec."Asset Value Source")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Shows which fixed asset and book supplied the values, or why no value was found.';
+                }
                 field("Contract Start Date"; Rec."Contract Start Date")
                 {
                     ApplicationArea = All;

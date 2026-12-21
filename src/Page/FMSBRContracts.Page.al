@@ -38,6 +38,21 @@ page 62200 "FMSBR Contracts"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date the contract starts.';
                 }
+                field("Vehicle Count"; Rec."Vehicle Count")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies how many vehicles belong to this contract.';
+                }
+                field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the total acquisition cost of the assets of this contract.';
+                }
+                field("Asset Book Value"; Rec."Asset Book Value")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the total book value of the assets of this contract.';
+                }
                 field("End Date"; Rec."End Date")
                 {
                     ApplicationArea = All;

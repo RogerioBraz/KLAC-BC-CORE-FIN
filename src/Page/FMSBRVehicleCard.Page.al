@@ -54,6 +54,11 @@ page 62204 "FMSBR Vehicle Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the date of the last depreciation posted on this book, which dates the value above.';
                 }
+                field("Asset Value Source"; Rec."Asset Value Source")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Shows which fixed asset and book supplied the value above, or why no value was found.';
+                }
                 field("Vehicle Status"; Rec."Vehicle Status")
                 {
                     ApplicationArea = All;

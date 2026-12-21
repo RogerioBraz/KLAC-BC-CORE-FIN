@@ -385,6 +385,12 @@ table 62202 "FMSBR Vehicle"
             Caption = 'Asset Value Date';
             DataClassification = CustomerContent;
         }
+        field(144; "Asset Value Source"; Text[100])
+        {
+            Caption = 'Asset Value Source';
+            DataClassification = CustomerContent;
+            Editable = false;
+        }
     }
 
     keys
@@ -433,29 +439,69 @@ table 62202 "FMSBR Vehicle"
     var
         FADeprBook: Record "FA Depreciation Book";
         BookCode: Code[20];
+        FANo: Code[20];
     begin
         Clear("Asset Acquisition Cost");
         Clear("Asset Book Value");
         Clear("Asset Value Date");
+        Clear("Asset Value Source");
 
-        if "FA No." = '' then
-            exit;
+        FANo := "FA No.";
+        if FANo = '' then
+            // Veiculo ainda sem vinculo: procura o ativo pela placa/chassi,
+            // senao o valor nunca aparece antes de rodar a vinculacao.
+            FANo := FindFixedAssetNoByPlateOrChassi();
 
-        BookCode := GetAssetBookCode();
-        if BookCode = '' then
+        if FANo = '' then begin
+            "Asset Value Source" := NoAssetFoundTxt;
             exit;
+        end;
 
-        if not FADeprBook.Get("FA No.", BookCode) then
+        BookCode := GetAssetBookCode(FANo);
+        if BookCode = '' then begin
+            "Asset Value Source" := StrSubstNo(NoBookFoundTxt, FANo);
             exit;
+        end;
+
+        if not FADeprBook.Get(FANo, BookCode) then begin
+            "Asset Value Source" := StrSubstNo(BookNotInAssetTxt, BookCode, FANo);
+            exit;
+        end;
 
         "Asset Acquisition Cost" := FADeprBook."Acquisition Cost";
         "Asset Book Value" := FADeprBook."Book Value";
         "Asset Value Date" := FADeprBook."Last Depreciation Date";
+        LastAssetBookCode := BookCode;
+        LastFixedAssetNo := FANo;
+        "Asset Value Source" := StrSubstNo(SourceTxt, FANo, BookCode);
+    end;
+
+    /// Ativo que casa com a placa ou o chassi deste veiculo.
+    local procedure FindFixedAssetNoByPlateOrChassi(): Code[20]
+    var
+        FixedAsset: Record "Fixed Asset";
+    begin
+        if "Plate" <> '' then begin
+            FixedAsset.SetRange("FMSBR Plate", "Plate");
+            FixedAsset.SetLoadFields("No.");
+            if FixedAsset.FindFirst() then
+                exit(FixedAsset."No.");
+        end;
+
+        FixedAsset.Reset();
+        if "Chassi" <> '' then begin
+            FixedAsset.SetRange("FMSBR Chassi", "Chassi");
+            FixedAsset.SetLoadFields("No.");
+            if FixedAsset.FindFirst() then
+                exit(FixedAsset."No.");
+        end;
+
+        exit('');
     end;
 
     /// Codigo do livro: o do filtro quando informado, senao o primeiro livro
     /// do ativo em ordem de codigo (deterministico).
-    procedure GetAssetBookCode(): Code[20]
+    procedure GetAssetBookCode(FANo: Code[20]): Code[20]
     var
         FADeprBook: Record "FA Depreciation Book";
         BookFilter: Text;
@@ -464,12 +510,22 @@ table 62202 "FMSBR Vehicle"
         if BookFilter <> '' then
             exit(CopyStr(BookFilter, 1, 20));
 
-        FADeprBook.SetRange("FA No.", "FA No.");
+        FADeprBook.SetRange("FA No.", FANo);
         FADeprBook.SetLoadFields("Depreciation Book Code");
         if FADeprBook.FindFirst() then
             exit(FADeprBook."Depreciation Book Code");
 
         exit('');
+    end;
+
+    procedure GetLastAssetBookCode(): Code[20]
+    begin
+        exit(LastAssetBookCode);
+    end;
+
+    procedure GetLastFixedAssetNo(): Code[20]
+    begin
+        exit(LastFixedAssetNo);
     end;
 
     procedure UpdateFromContract()
@@ -605,6 +661,12 @@ table 62202 "FMSBR Vehicle"
 
     var
         Setup: Record "FMSBR Kinto Setup";
+        NoAssetFoundTxt: Label 'No fixed asset found for this plate or chassi.';
+        NoBookFoundTxt: Label 'Fixed asset %1 has no depreciation book.', Comment = '%1 = fixed asset no.';
+        BookNotInAssetTxt: Label 'Book %1 is not set up for fixed asset %2.', Comment = '%1 = book code, %2 = fixed asset no.';
+        SourceTxt: Label 'Asset %1 / book %2', Comment = '%1 = fixed asset no., %2 = depreciation book';
+        LastAssetBookCode: Code[20];
+        LastFixedAssetNo: Code[20];
         VehicleMgt: Codeunit "FMSBR Vehicle Mgt";
         SetupMissingErr: Label 'The Kinto Setup has not been configured.';
         VehicleNosMissingErr: Label 'The Vehicle Nos. series is not configured in the Kinto Setup.';

@@ -393,6 +393,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 2853250261" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Book %1 is not set up for fixed asset %2.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = book code, %2 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType BookNotInAssetTxt</note>
+        </trans-unit>
         <trans-unit id="Table 1471240900 - NamedType 2613481848" size-unit="char" translate="yes" xml:space="preserve">
           <source>This vehicle is already linked to fixed asset %1.</source>
           <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
@@ -403,6 +408,16 @@
           <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType FixedAssetNotFoundErr</note>
         </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 3453167353" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No fixed asset found for this plate or chassi.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType NoAssetFoundTxt</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 15572882" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed asset %1 has no depreciation book.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType NoBookFoundTxt</note>
+        </trans-unit>
         <trans-unit id="Table 1471240900 - NamedType 1494589773" size-unit="char" translate="yes" xml:space="preserve">
           <source>Vehicle %1 has no fixed asset linked. Use Create Fixed Asset first or enter the FA No.</source>
           <note from="Developer" annotates="general" priority="2">%1 = vehicle no.</note>
@@ -412,6 +427,11 @@
           <source>The Kinto Setup has not been configured.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType SetupMissingErr</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - NamedType 243549103" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset %1 / book %2</source>
+          <note from="Developer" annotates="general" priority="2">%1 = fixed asset no., %2 = depreciation book</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - NamedType SourceTxt</note>
         </trans-unit>
         <trans-unit id="Table 1471240900 - NamedType 11742925" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Vehicle Nos. series is not configured in the Kinto Setup.</source>
@@ -622,6 +642,11 @@
           <source>Asset Value Date</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Asset Value Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 83270402 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Value Source</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Asset Value Source - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1471240900 - Field 494327746 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Available Vehicles Date</source>
@@ -1083,6 +1108,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 174973422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total acquisition cost of the assets of this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Asset Acquisition Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 3150050446 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total book value of the assets of this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Asset Book Value - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 1238911139 - Control 1171137197 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the name of the customer related to the contract.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1112,6 +1147,11 @@
           <source>Specifies the date the contract starts.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1238911139 - Control 2115058341 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many vehicles belong to this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Vehicle Count - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2586853832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kinto Activities</source>
@@ -1387,6 +1427,11 @@
           <source>Specifies the date of the last depreciation posted on this book, which dates the value above.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Asset Value Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 83270402 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows which fixed asset and book supplied the value above, or why no value was found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Asset Value Source - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 744766576 - Control 2796685584 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the description of the contract, brought from the contract record.</source>
@@ -1717,6 +1762,11 @@
           <source>Specifies the book value of the fixed asset, read from the depreciation book.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Asset Book Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 83270402 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shows which fixed asset and book supplied the values, or why no value was found.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicles - Control Asset Value Source - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 912584869 - Control 738988037 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the chassi number of the vehicle.</source>
