@@ -63,14 +63,16 @@ table 62200 "FMSBR Contract"
         {
             Caption = 'Asset Acquisition Cost';
             FieldClass = FlowField;
-            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "Document Type" = filter(0), "FA Posting Type" = filter(0..1)));
+            // Mesmo criterio do veiculo (formula do 'Acquisition Cost' do livro).
+            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "FA Posting Category" = const(" "), "FA Posting Type" = const("Acquisition Cost")));
             AutoFormatType = 1;
         }
         field(42; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
             FieldClass = FlowField;
-            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
+            // Mesmo criterio do veiculo (formula do 'Book Value' do livro).
+            CalcFormula = sum("FA Ledger Entry".Amount where("FMSBR Contract No." = field("No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "Part of Book Value" = const(true)));
             AutoFormatType = 1;
         }
         field(43; "Vehicle Count"; Integer)

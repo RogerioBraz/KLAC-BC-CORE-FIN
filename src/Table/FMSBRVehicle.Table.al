@@ -371,14 +371,22 @@ table 62202 "FMSBR Vehicle"
         {
             Caption = 'Asset Acquisition Cost';
             FieldClass = FlowField;
-            CalcFormula = lookup("FA Depreciation Book"."Acquisition Cost" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
+            // Soma o MOVIMENTO, nao o livro: 'Acquisition Cost' e 'Book Value'
+            // do FA Depreciation Book sao FlowFields (somam FA Ledger Entry).
+            // Ler aqueles com lookup da o erro 'A flow field is part of the
+            // query column list' ao abrir a pagina. Formula copiada do
+            // proprio 'Acquisition Cost' do FA Depreciation Book.
+            CalcFormula = sum("FA Ledger Entry".Amount where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "FA Posting Category" = const(" "), "FA Posting Type" = const("Acquisition Cost")));
             AutoFormatType = 1;
         }
         field(142; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
             FieldClass = FlowField;
-            CalcFormula = lookup("FA Depreciation Book"."Book Value" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
+            // Formula copiada do 'Book Value' do FA Depreciation Book:
+            // 'Part of Book Value' e o que o Base App usa para somar o valor
+            // contabil (inclui aquisicao e deprecacao, exclui o que nao entra).
+            CalcFormula = sum("FA Ledger Entry".Amount where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter"), "Part of Book Value" = const(true)));
             AutoFormatType = 1;
         }
         field(143; "Asset Value Date"; Date)
