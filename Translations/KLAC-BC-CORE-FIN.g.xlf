@@ -849,8 +849,8 @@
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SetupMissingErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 1471908383" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed.</source>
-          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = assets, %3 = entries</note>
+          <source>Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed, %4 with error.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = assets, %3 = entries, %4 = errors</note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SyncEntriesTxt</note>
         </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 3291612378" size-unit="char" translate="yes" xml:space="preserve">

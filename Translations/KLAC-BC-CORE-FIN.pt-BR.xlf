@@ -2998,8 +2998,8 @@
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 1471908383" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed.</source>
-          <target>Lote %1: %2 ativo(s) com movimento atualizado, %3 lançamento(s) alterado(s).</target>
+          <source>Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed, %4 with error.</source>
+          <target>Lote %1: %2 ativo(s) com movimento atualizado, %3 lançamento(s) alterado(s), %4 com erro.</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>

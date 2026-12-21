@@ -13,7 +13,7 @@ permissionset 62200 "FMSBR Core Admin"
                   codeunit "Temp Blob" = X,
                   codeunit "File Management" = X,
                   tabledata "Fixed Asset" = RIMD,
-                  tabledata "FA Ledger Entry" = R,
+                  tabledata "FA Ledger Entry" = RM,
                   codeunit "FMSBR Vehicle Mgt" = X,
                   codeunit "FMSBR Install" = X,
                   codeunit "FMSBR Upgrade" = X,

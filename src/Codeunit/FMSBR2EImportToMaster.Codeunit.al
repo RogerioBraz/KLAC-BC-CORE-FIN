@@ -698,40 +698,59 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Buffer: Record "FMSBR 2E Import Buffer";
         TempLine: Record "FMSBR 2E Import Buffer";
         FixedAsset: Record "Fixed Asset";
-        FALedgerEntry: Record "FA Ledger Entry";
         UpdatedEntries: Integer;
         AssetsWithEntries: Integer;
         UpdatedCount: Integer;
+        ErrorCount: Integer;
     begin
         Buffer.SetRange("Import No.", ImportNo);
         if not Buffer.FindSet() then
             exit(0);
 
         repeat
-            if not IsLatestLineForKey(Buffer, TempLine) then
-                continue;
-
-            if not FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
-                continue;
-            if not FixedAsset.Get(FixedAsset."No.") then
-                continue;
-
-            // O ativo precisa estar com os vinculos certos antes de propagar.
-            RefreshFixedAssetLinks(FixedAsset);
-
-            if (FixedAsset."FMSBR Contract No." = '') and
-               (FixedAsset."FMSBR Vehicle No." = '') then
-                continue;
-
-            UpdatedEntries := SyncEntriesOfAsset(FixedAsset);
-            if UpdatedEntries > 0 then begin
-                AssetsWithEntries += 1;
-                UpdatedCount += UpdatedEntries;
-            end;
+            // Isolado por ativo: um ativo que falhe (permissao, dado) nao
+            // aborta os outros 18 mil. A escrita fica fora do TryFunction.
+            if TrySyncAsset(Buffer, TempLine, UpdatedEntries) then begin
+                if UpdatedEntries > 0 then begin
+                    AssetsWithEntries += 1;
+                    UpdatedCount += UpdatedEntries;
+                end;
+            end
+            else
+                ErrorCount += 1;
         until Buffer.Next() = 0;
 
-        LastResultText := StrSubstNo(SyncEntriesTxt, ImportNo, AssetsWithEntries, UpdatedCount);
+        LastResultText := StrSubstNo(SyncEntriesTxt, ImportNo, AssetsWithEntries, UpdatedCount, ErrorCount);
         exit(UpdatedCount);
+    end;
+
+    [TryFunction]
+    local procedure TrySyncAsset(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer"; var UpdatedEntries: Integer)
+    begin
+        UpdatedEntries := SyncOneAsset(Buffer, TempLine);
+    end;
+
+    local procedure SyncOneAsset(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer"): Integer
+    var
+        FixedAsset: Record "Fixed Asset";
+    begin
+
+        if not IsLatestLineForKey(Buffer, TempLine) then
+            exit(0);
+
+        if not FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
+            exit(0);
+        if not FixedAsset.Get(FixedAsset."No.") then
+            exit(0);
+
+        // O ativo precisa estar com os vinculos certos antes de propagar.
+        RefreshFixedAssetLinks(FixedAsset);
+
+        if (FixedAsset."FMSBR Contract No." = '') and
+           (FixedAsset."FMSBR Vehicle No." = '') then
+            exit(0);
+
+        exit(SyncEntriesOfAsset(FixedAsset));
     end;
 
     /// Atualiza Contrato, Veiculo e Cliente do ativo a partir do veiculo
@@ -851,7 +870,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
         SyncResultTxt: Label 'Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.', Comment = '%1 = import no., %2 = created, %3 = updated, %4 = customers created, %5 = customers updated, %6 = fixed assets linked';
-        SyncEntriesTxt: Label 'Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed.', Comment = '%1 = import no., %2 = assets, %3 = entries';
+        SyncEntriesTxt: Label 'Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed, %4 with error.', Comment = '%1 = import no., %2 = assets, %3 = entries, %4 = errors';
         LinkResultTxt: Label 'Batch %1: %2 fixed asset(s) linked, %3 with error.', Comment = '%1 = import no., %2 = linked, %3 = errors';
         UpdateResultTxt: Label 'Batch %1: %2 line(s) updated, %3 with error.', Comment = '%1 = import no., %2 = updated, %3 = errors';
         ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';
