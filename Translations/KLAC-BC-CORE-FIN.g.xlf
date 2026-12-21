@@ -263,6 +263,11 @@
           <note from="Developer" annotates="general" priority="2">%1 = start date, %2 = end date</note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - NamedType EndDateBeforeStartDateErr</note>
         </trans-unit>
+        <trans-unit id="Table 387549046 - NamedType 950344170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Kinto Setup has not been configured. Open the Kinto Setup page, fill the No. Series and save it.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - NamedType SetupMissingErr</note>
+        </trans-unit>
         <trans-unit id="Table 387549046 - Field 1053613764 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>2E Contract Code</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -902,6 +907,11 @@
           <source>Specifies the contract created from this line.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 2852966117 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies why the line could not be processed.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR 2E Import Buffer - Control Error Message - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 3178330918 - Control 3411902486 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the row number in the Excel file.</source>

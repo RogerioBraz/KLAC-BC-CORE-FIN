@@ -22,9 +22,10 @@ codeunit 62211 "FMSBR 2E Import to Master"
         if Buffer.IsEmpty then
             Error(NoLinesErr, ImportNo);
 
-        Buffer.SetLoadFields("Contract No.", "Vehicle No.", Status, Processed,
-                             "2E Contract Code", "2E Item No.", "2E Plate", "2E Created At",
-                             "2E Customer Name", "2E Contract Opening Date", "2E Contract End Date");
+        // Sem SetLoadFields aqui: este laco grava (Modify) e passa a linha
+        // para as rotinas de escrita, que precisam de TODOS os campos do 2E.
+        // Partial records em laco de escrita arrisca JIT load e leitura
+        // inconsistente; 26 mil linhas nao justificam a micro-otimizacao.
         if not Buffer.FindSet() then
             exit(0);
 

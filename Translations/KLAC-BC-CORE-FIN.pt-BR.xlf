@@ -2499,6 +2499,18 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Table 387549046 - NamedType 950344170" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The Kinto Setup has not been configured. Open the Kinto Setup page, fill the No. Series and save it.</source>
+          <target>A Configuração Kinto não foi configurada. Abra a página Configuração Kinto, preencha as Séries Numéricas e grave.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 3178330918 - Control 2852966117 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies why the line could not be processed.</source>
+          <target>Especifica por que a linha não pôde ser processada.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

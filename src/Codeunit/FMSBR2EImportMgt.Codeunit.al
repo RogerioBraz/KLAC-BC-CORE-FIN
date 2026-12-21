@@ -143,6 +143,8 @@ codeunit 62210 "FMSBR 2E Import Mgt"
             CurrentRowNo := ExcelBuffer."Row No.";
 
             if CurrentRowNo > HeaderRowNo then begin
+                // "Cell Value as Text" ja devolve o texto da celula; a chave do
+                // ColMap e o nome do campo, entao o valor vai pelo Add certo.
                 CellText := ExcelBuffer."Cell Value as Text";
                 if CellText <> '' then
                     if ColMap.ContainsKey(ExcelBuffer."Column No.") then

@@ -76,7 +76,18 @@ table 62200 "FMSBR Contract"
     trigger OnInsert()
     begin
         if "No." = '' then
-            "No." := Setup.GetNextContractNo();
+            "No." := GetNextContractNo();
+    end;
+
+    /// O Setup e uma variavel de tabela: sem Get() ela esta vazia e o
+    /// GetNextContractNo lia "Contract Nos." em branco, estourando
+    /// "series not configured" em TODA insercao.
+    local procedure GetNextContractNo(): Code[20]
+    begin
+        if not Setup.Get() then
+            Error(SetupMissingErr);
+
+        exit(Setup.GetNextContractNo());
     end;
 
     trigger OnModify()
@@ -135,5 +146,6 @@ table 62200 "FMSBR Contract"
 
     var
         Setup: Record "FMSBR Kinto Setup";
+        SetupMissingErr: Label 'The Kinto Setup has not been configured. Open the Kinto Setup page, fill the No. Series and save it.';
         EndDateBeforeStartDateErr: Label 'The End Date (%2) cannot be earlier than the Start Date (%1).', Comment = '%1 = start date, %2 = end date';
 }

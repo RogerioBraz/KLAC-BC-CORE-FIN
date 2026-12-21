@@ -94,6 +94,13 @@ page 62210 "FMSBR 2E Import Buffer"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the vehicle created from this line.';
                 }
+                // O motivo da falha tem de ficar visivel na lista: antes so
+                // aparecia linha a linha pela acao Show Error.
+                field("Error Message"; Rec."Error Message")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies why the line could not be processed.';
+                }
             }
         }
     }
