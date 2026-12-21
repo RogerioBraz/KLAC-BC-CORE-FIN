@@ -81,6 +81,9 @@ codeunit 62211 "FMSBR 2E Import to Master"
         CustomersUpdated := UpdateCustomers(ImportNo);
         Updated := UpdateContractsAndVehicles(ImportNo);
         Linked := LinkFixedAssets(ImportNo);
+        // Depois de vincular, o ativo precisa do cliente e os lancamentos
+        // precisam dos tres campos para as somas por contrato funcionarem.
+        SyncLedgerLinks(ImportNo);
 
         LastResultText := StrSubstNo(SyncResultTxt,
             ImportNo, Created, Updated, CustomersCreated, CustomersUpdated, Linked);
@@ -553,11 +556,9 @@ codeunit 62211 "FMSBR 2E Import to Master"
         UpdatedCount := BackfillVehicleNativeFields(ImportNo);
 
         Buffer.SetRange("Import No.", ImportNo);
-        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Chassi", "2E Created At",
-                             "2E Customer Name", "2E Status", "2E Monthly Value",
-                             "2E Model", "2E Make", "2E Driver",
-                             "2E Return Date", "2E Status Change At", "2E Termination Type",
-                             "2E Pickup Date", "2E Contract Opening Date", "2E Contract End Date");
+        // Sem SetLoadFields: este laco GRAVA (contrato/veiculo) e le varios
+        // campos do 2E. Partial records em laco de escrita arrisca JIT load
+        // e leitura inconsistente.
         if not Buffer.FindSet() then
             exit(UpdatedCount);
 
@@ -671,8 +672,9 @@ codeunit 62211 "FMSBR 2E Import to Master"
 
         // Grava os vinculos direto: Validate aqui pode disparar o OnValidate
         // do Ativo e falhar por placa fora do padrao, derrubando o lote todo.
-        if FixedAsset."FMSBR Contract No." <> Contract."No." then
-            FixedAsset."FMSBR Contract No." := Contract."No.";
+        FixedAsset."FMSBR Contract No." := Contract."No.";
+        if Contract."Customer No." <> '' then
+            FixedAsset."FMSBR Customer No." := Contract."Customer No.";
 
         if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
             if Vehicle.Get(Vehicle."No.") then begin
@@ -685,6 +687,137 @@ codeunit 62211 "FMSBR 2E Import to Master"
             end;
 
         FixedAsset.Modify(true);
+    end;
+
+    /// Percorre os lancamentos do ativo e leva Contrato, Veiculo e Cliente
+    /// do Ativo para o movimento. Necessario porque lancamentos postados
+    /// antes desta versao nasceram sem esses campos: sem isso, somar por
+    /// contrato no Ativo nao acha nada.
+    procedure SyncLedgerLinks(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        TempLine: Record "FMSBR 2E Import Buffer";
+        FixedAsset: Record "Fixed Asset";
+        FALedgerEntry: Record "FA Ledger Entry";
+        UpdatedEntries: Integer;
+        AssetsWithEntries: Integer;
+        UpdatedCount: Integer;
+    begin
+        Buffer.SetRange("Import No.", ImportNo);
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            if not IsLatestLineForKey(Buffer, TempLine) then
+                continue;
+
+            if not FindFixedAsset(Buffer."2E Plate", Buffer."2E Chassi", FixedAsset) then
+                continue;
+            if not FixedAsset.Get(FixedAsset."No.") then
+                continue;
+
+            // O ativo precisa estar com os vinculos certos antes de propagar.
+            RefreshFixedAssetLinks(FixedAsset);
+
+            if (FixedAsset."FMSBR Contract No." = '') and
+               (FixedAsset."FMSBR Vehicle No." = '') then
+                continue;
+
+            UpdatedEntries := SyncEntriesOfAsset(FixedAsset);
+            if UpdatedEntries > 0 then begin
+                AssetsWithEntries += 1;
+                UpdatedCount += UpdatedEntries;
+            end;
+        until Buffer.Next() = 0;
+
+        LastResultText := StrSubstNo(SyncEntriesTxt, ImportNo, AssetsWithEntries, UpdatedCount);
+        exit(UpdatedCount);
+    end;
+
+    /// Atualiza Contrato, Veiculo e Cliente do ativo a partir do veiculo
+    /// (que aponta para o contrato) e do contrato (que tem o cliente).
+    procedure RefreshFixedAssetLinks(var FixedAsset: Record "Fixed Asset")
+    var
+        Vehicle: Record "FMSBR Vehicle";
+        Contract: Record "FMSBR Contract";
+        Changed: Boolean;
+    begin
+        // Veiculo pelo vinculo direto; se nao houver, pela placa/chassi.
+        if not (Vehicle.Get(FixedAsset."FMSBR Vehicle No.")) then
+            if not FindVehicleByPlateOrChassi(FixedAsset, Vehicle) then
+                Clear(Vehicle);
+
+        if Vehicle."No." <> '' then begin
+            if FixedAsset."FMSBR Vehicle No." <> Vehicle."No." then begin
+                FixedAsset."FMSBR Vehicle No." := Vehicle."No.";
+                Changed := true;
+            end;
+            if (FixedAsset."FMSBR Contract No." <> Vehicle."Contract No.") and
+               (Vehicle."Contract No." <> '') then begin
+                FixedAsset."FMSBR Contract No." := Vehicle."Contract No.";
+                Changed := true;
+            end;
+        end;
+
+        if (FixedAsset."FMSBR Contract No." <> '') and
+           Contract.Get(FixedAsset."FMSBR Contract No.") then
+            if (Contract."Customer No." <> '') and
+               (FixedAsset."FMSBR Customer No." <> Contract."Customer No.") then begin
+                FixedAsset."FMSBR Customer No." := Contract."Customer No.";
+                Changed := true;
+            end;
+
+        if Changed then
+            FixedAsset.Modify(true);
+    end;
+
+    local procedure FindVehicleByPlateOrChassi(FixedAsset: Record "Fixed Asset"; var Vehicle: Record "FMSBR Vehicle"): Boolean
+    begin
+        if FixedAsset."FMSBR Plate" <> '' then begin
+            Vehicle.SetRange("Plate", FixedAsset."FMSBR Plate");
+            Vehicle.SetLoadFields("No.");
+            if Vehicle.FindFirst() then begin
+                Vehicle.Get(Vehicle."No.");
+                exit(true);
+            end;
+        end;
+
+        Vehicle.Reset();
+        if FixedAsset."FMSBR Chassi" <> '' then begin
+            Vehicle.SetRange("Chassi", FixedAsset."FMSBR Chassi");
+            Vehicle.SetLoadFields("No.");
+            if Vehicle.FindFirst() then begin
+                Vehicle.Get(Vehicle."No.");
+                exit(true);
+            end;
+        end;
+
+        exit(false);
+    end;
+
+    /// Grava os tres campos nos lancamentos do ativo que estiverem diferentes.
+    local procedure SyncEntriesOfAsset(FixedAsset: Record "Fixed Asset"): Integer
+    var
+        FALedgerEntry: Record "FA Ledger Entry";
+        UpdatedCount: Integer;
+    begin
+        FALedgerEntry.SetRange("FA No.", FixedAsset."No.");
+        if not FALedgerEntry.FindSet() then
+            exit(0);
+
+        repeat
+            if (FALedgerEntry."FMSBR Contract No." <> FixedAsset."FMSBR Contract No.") or
+               (FALedgerEntry."FMSBR Vehicle No." <> FixedAsset."FMSBR Vehicle No.") or
+               (FALedgerEntry."FMSBR Customer No." <> FixedAsset."FMSBR Customer No.") then begin
+                FALedgerEntry."FMSBR Contract No." := FixedAsset."FMSBR Contract No.";
+                FALedgerEntry."FMSBR Vehicle No." := FixedAsset."FMSBR Vehicle No.";
+                FALedgerEntry."FMSBR Customer No." := FixedAsset."FMSBR Customer No.";
+                FALedgerEntry.Modify(true);
+                UpdatedCount += 1;
+            end;
+        until FALedgerEntry.Next() = 0;
+
+        exit(UpdatedCount);
     end;
 
     local procedure FindFixedAsset(Plate: Code[20]; Chassi: Code[30]; var FixedAsset: Record "Fixed Asset"): Boolean
@@ -718,6 +851,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
         SyncResultTxt: Label 'Batch %1: %2 created, %3 updated, %4 customer(s) created, %5 customer(s) updated, %6 fixed asset(s) linked.', Comment = '%1 = import no., %2 = created, %3 = updated, %4 = customers created, %5 = customers updated, %6 = fixed assets linked';
+        SyncEntriesTxt: Label 'Batch %1: %2 fixed asset(s) with entries updated, %3 ledger entry(ies) changed.', Comment = '%1 = import no., %2 = assets, %3 = entries';
         LinkResultTxt: Label 'Batch %1: %2 fixed asset(s) linked, %3 with error.', Comment = '%1 = import no., %2 = linked, %3 = errors';
         UpdateResultTxt: Label 'Batch %1: %2 line(s) updated, %3 with error.', Comment = '%1 = import no., %2 = updated, %3 = errors';
         ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';

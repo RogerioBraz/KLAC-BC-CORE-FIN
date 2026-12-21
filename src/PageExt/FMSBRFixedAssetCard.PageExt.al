@@ -120,6 +120,11 @@ pageextension 62000 "FMSBR Fixed Asset Card Ext" extends "Fixed Asset Card"
                     ToolTip = 'Specifies the vehicle linked to this fixed asset.';
                     Editable = false;
                 }
+                field("FMSBR Customer No."; Rec."FMSBR Customer No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the customer of the contract linked to this fixed asset.';
+                }
 
             }
             group("Kinto Status Dates")

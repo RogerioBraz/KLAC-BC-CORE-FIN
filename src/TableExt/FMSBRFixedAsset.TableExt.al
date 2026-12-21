@@ -158,6 +158,12 @@ TableExtension 62100 "FMSBR Fixed Asset" extends "Fixed Asset"
             Caption = 'Contract No.';
             TableRelation = "FMSBR Contract";
         }
+        field(62050; "FMSBR Customer No."; Code[20])
+        {
+            DataClassification = CustomerContent;
+            Caption = 'Customer No.';
+            TableRelation = Customer;
+        }
         field(62049; "FMSBR Vehicle No."; Code[20])
         {
             DataClassification = CustomerContent;

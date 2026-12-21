@@ -4,6 +4,21 @@ pageextension 62002 "FMSBR FA Ledger Entries Ext" extends "FA Ledger Entries"
     {
         addafter(Description)
         {
+            field("FMSBR Contract No."; Rec."FMSBR Contract No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the contract that was active when this movement was posted.';
+            }
+            field("FMSBR Vehicle No."; Rec."FMSBR Vehicle No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the vehicle linked to the fixed asset when this movement was posted.';
+            }
+            field("FMSBR Customer No."; Rec."FMSBR Customer No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the customer of the contract when this movement was posted.';
+            }
             field("FMSBR Vehicle Status"; Rec."FMSBR Vehicle Status")
             {
                 ApplicationArea = All;

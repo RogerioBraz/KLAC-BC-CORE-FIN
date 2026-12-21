@@ -40,6 +40,11 @@ pageextension 62001 "FMSBR Fixed Asset List Ext" extends "Fixed Asset List"
                 ApplicationArea = All;
                 ToolTip = 'Specifies the vehicle linked to this fixed asset.';
             }
+            field("FMSBR Customer No."; Rec."FMSBR Customer No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the customer of the contract linked to this fixed asset.';
+            }
             field("FMSBR Vehicle User"; Rec."FMSBR Vehicle User")
             {
                 ApplicationArea = All;

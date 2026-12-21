@@ -31,5 +31,6 @@ codeunit 62000 "FMSBR FA Movement History"
         // Item Ledger Entry.
         FALedgerEntry."FMSBR Contract No." := FixedAsset."FMSBR Contract No.";
         FALedgerEntry."FMSBR Vehicle No." := FixedAsset."FMSBR Vehicle No.";
+        FALedgerEntry."FMSBR Customer No." := FixedAsset."FMSBR Customer No.";
     end;
 }

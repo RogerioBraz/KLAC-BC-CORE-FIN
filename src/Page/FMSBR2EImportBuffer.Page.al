@@ -159,6 +159,30 @@ page 62210 "FMSBR 2E Import Buffer"
                     CurrPage.Update(false);
                 end;
             }
+            action(SyncLedgerLinks)
+            {
+                ApplicationArea = All;
+                Caption = 'Update Fixed Asset Entries';
+                ToolTip = 'Checks the fixed assets for ledger entries and writes the contract, vehicle and customer of the asset into those entries. Needed for the asset values summed by contract.';
+                Image = Refresh;
+                Promoted = true;
+                PromotedCategory = Process;
+
+                trigger OnAction()
+                var
+                    ToMaster: Codeunit "FMSBR 2E Import to Master";
+                begin
+                    if Rec."Import No." = 0 then
+                        exit;
+
+                    if not Confirm(SyncEntriesQst, false, Rec."Import No.") then
+                        exit;
+
+                    ToMaster.SyncLedgerLinks(Rec."Import No.");
+                    Message(ToMaster.GetLastResultText());
+                    CurrPage.Update(false);
+                end;
+            }
             action(ShowErrors)
             {
                 ApplicationArea = All;
@@ -180,5 +204,6 @@ page 62210 "FMSBR 2E Import Buffer"
     var
         ImportedMsg: Label 'Import batch %1 created with %2 line(s).', Comment = '%1 = import no., %2 = line count';
         NoErrorMsg: Label 'This line has no error.';
+        SyncEntriesQst: Label 'Check the fixed assets of import batch %1 for ledger entries and update the contract, vehicle and customer on them?', Comment = '%1 = import no.';
         SyncQst: Label 'Create and update the contracts, vehicles, customers and fixed asset links of import batch %1?', Comment = '%1 = import no.';
 }
