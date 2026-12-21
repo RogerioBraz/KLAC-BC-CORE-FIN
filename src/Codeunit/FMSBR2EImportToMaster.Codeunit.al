@@ -192,6 +192,67 @@ codeunit 62211 "FMSBR 2E Import to Master"
         exit(false);
     end;
 
+    /// Copia o espelho 2E para os campos nativos que as paginas mostram.
+    /// O espelho guarda a planilha crua; os nativos sao o dado de trabalho.
+    local procedure MapNativeFields(var Vehicle: Record "FMSBR Vehicle")
+    begin
+        CopyNativeFields(
+            Vehicle,
+            Vehicle."2E Plate", Vehicle."2E Chassi", Vehicle."2E Model",
+            Vehicle."2E Make", Vehicle."2E Driver", Vehicle."2E Status");
+    end;
+
+    /// Mesmo mapeamento, lendo do staging (usado no backfill, em que o
+    /// veiculo ja esta gravado e pode ter os campos 2E desatualizados).
+    local procedure MapNativeFields(SourceLine: Record "FMSBR 2E Import Buffer"; var Vehicle: Record "FMSBR Vehicle")
+    begin
+        CopyNativeFields(
+            Vehicle,
+            SourceLine."2E Plate", SourceLine."2E Chassi", SourceLine."2E Model",
+            SourceLine."2E Make", SourceLine."2E Driver", SourceLine."2E Status");
+    end;
+
+    local procedure CopyNativeFields(var Vehicle: Record "FMSBR Vehicle"; PlateIn: Code[20]; ChassiIn: Code[30]; ModelIn: Text[100]; MakeIn: Text[50]; DriverIn: Text[150]; StatusIn: Text[30])
+    var
+        Plate: Code[20];
+    begin
+        Plate := CopyStr(PlateIn, 1, 20);
+        VehicleMgt.NormalizePlateOnly(Plate);
+        Vehicle.Plate := Plate;
+
+        Vehicle.Chassi := ChassiIn;
+        Vehicle.Model := CopyStr(ModelIn, 1, 100);
+        if Vehicle.Model = '' then
+            Vehicle.Model := CopyStr(MakeIn, 1, 100);
+        Vehicle."Vehicle User" := CopyStr(DriverIn, 1, 150);
+        Vehicle."Vehicle Status" := MapStatus(StatusIn);
+    end;
+
+    /// O 2E tem status proprio; traduz para o enum de frota. Sem match,
+    /// mantem Available Vehicles (o default do OnInsert).
+    local procedure MapStatus(Status2E: Text[30]): Enum "FMSBR Fixed Asset Status"
+    begin
+        case UpperCase(CopyStr(Status2E, 1, 30)) of
+            'ATIVO':
+                exit(Enum::"FMSBR Fixed Asset Status"::Active);
+            'DEVOLVIDO':
+                exit(Enum::"FMSBR Fixed Asset Status"::"End Contract");
+            'CANCELADO':
+                exit(Enum::"FMSBR Fixed Asset Status"::Cancelled);
+            'VENDIDO':
+                exit(Enum::"FMSBR Fixed Asset Status"::Sold);
+            'ROUBADO', 'FURTADO':
+                exit(Enum::"FMSBR Fixed Asset Status"::Stolen);
+            'PERDATOTAL', 'PERDA TOTAL':
+                exit(Enum::"FMSBR Fixed Asset Status"::"Total Loss");
+            'EXCLUIDO', 'EXCLUÍDO':
+                exit(Enum::"FMSBR Fixed Asset Status"::Cancelled);
+            'CADASTRADO':
+                exit(Enum::"FMSBR Fixed Asset Status"::"Available Vehicles");
+        end;
+        exit(Enum::"FMSBR Fixed Asset Status"::"Available Vehicles");
+    end;
+
     local procedure GetOrCreateVehicle(SourceLine: Record "FMSBR 2E Import Buffer"; var Contract: Record "FMSBR Contract"; var Vehicle: Record "FMSBR Vehicle"): Code[20]
     var
         FoundNo: Code[20];
@@ -239,6 +300,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle."2E Branch CNPJ" := SourceLine."2E Branch CNPJ";
         Vehicle."2E Prospect Document" := SourceLine."2E Prospect Document";
         Vehicle."Contract No." := Contract."No.";
+        MapNativeFields(Vehicle);
         Vehicle.Insert(true);
 
         exit(Vehicle."No.");
@@ -255,6 +317,35 @@ codeunit 62211 "FMSBR 2E Import to Master"
             exit(true);
         end;
         exit(false);
+    end;
+
+    /// Leva o espelho 2E para os campos nativos de todo veiculo ja criado,
+    /// sem depender do contrato. Idempotente: so grava o que muda.
+    local procedure BackfillVehicleNativeFields(ImportNo: Integer): Integer
+    var
+        Buffer: Record "FMSBR 2E Import Buffer";
+        TempLine: Record "FMSBR 2E Import Buffer";
+        Vehicle: Record "FMSBR Vehicle";
+        UpdatedCount: Integer;
+    begin
+        Buffer.SetRange("Import No.", ImportNo);
+        // Sem SetLoadFields: o laco grava e MapNativeFields le varios campos.
+        if not Buffer.FindSet() then
+            exit(0);
+
+        repeat
+            if (Buffer."2E Plate" = '') or (not IsLatestLineForKey(Buffer, TempLine)) then
+                continue;
+
+            if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
+                if Vehicle.Get(Vehicle."No.") then begin
+                    MapNativeFields(Buffer, Vehicle);
+                    Vehicle.Modify(true);
+                    UpdatedCount += 1;
+                end;
+        until Buffer.Next() = 0;
+
+        exit(UpdatedCount);
     end;
 
     /// O mesmo veiculo pode servir a contratos consecutivos (931 placas no
@@ -281,6 +372,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle."Contract No." := Contract."No.";
         Vehicle.Validate("Contract Start Date", Contract."Start Date");
         Vehicle.Validate("Contract End Date", Contract."End Date");
+        MapNativeFields(Vehicle);
         Vehicle.Modify(true);
     end;
 
@@ -393,13 +485,18 @@ codeunit 62211 "FMSBR 2E Import to Master"
         UpdatedCount: Integer;
         CustomerNo: Code[20];
     begin
+        // Preenche Placa/Chassi/Modelo/Condutor/Status nos veiculos que ja
+        // existem (os criados antes deste mapeamento nasceram sem eles).
+        UpdatedCount := BackfillVehicleNativeFields(ImportNo);
+
         Buffer.SetRange("Import No.", ImportNo);
-        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Created At",
+        Buffer.SetLoadFields("2E Contract Code", "2E Item No.", "2E Plate", "2E Chassi", "2E Created At",
                              "2E Customer Name", "2E Status", "2E Monthly Value",
+                             "2E Model", "2E Make", "2E Driver",
                              "2E Return Date", "2E Status Change At", "2E Termination Type",
                              "2E Pickup Date", "2E Contract Opening Date", "2E Contract End Date");
         if not Buffer.FindSet() then
-            exit(0);
+            exit(UpdatedCount);
 
         repeat
             // So a linha vencedora de cada chave manda.
@@ -506,5 +603,6 @@ codeunit 62211 "FMSBR 2E Import to Master"
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
         ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';
         LastResultText: Text;
+        VehicleMgt: Codeunit "FMSBR Vehicle Mgt";
         CustomerNoSeriesErr: Label 'The Customer Nos. series is not set up in Sales & Receivables Setup.';
 }

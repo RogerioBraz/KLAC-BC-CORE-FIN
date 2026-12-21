@@ -201,6 +201,122 @@ page 62204 "FMSBR Vehicle Card"
                     ToolTip = 'Specifies the last date the vehicle status was Total Loss/Salvado.';
                 }
             }
+
+            group(Kinto2E)
+            {
+                Caption = 'Kinto (2E)';
+
+                field("2E Contract Code"; Rec."2E Contract Code")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the contract code in the 2E system.';
+                }
+                field("2E Item No."; Rec."2E Item No.")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the item number in the 2E system.';
+                }
+                field("2E Plate"; Rec."2E Plate")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the plate exactly as it came from the 2E system.';
+                }
+                field("2E Chassi"; Rec."2E Chassi")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the chassi exactly as it came from the 2E system.';
+                }
+                field("2E Renavam"; Rec."2E Renavam")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the Renavam code from the 2E system.';
+                }
+                field("2E Make"; Rec."2E Make")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the vehicle make from the 2E system.';
+                }
+                field("2E Model"; Rec."2E Model")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the vehicle model from the 2E system.';
+                }
+                field("2E Color"; Rec."2E Color")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the vehicle color from the 2E system.';
+                }
+                field("2E Status"; Rec."2E Status")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the status in the 2E system.';
+                }
+                field("2E Monthly Value"; Rec."2E Monthly Value")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the monthly value from the 2E system.';
+                }
+                field("2E Driver"; Rec."2E Driver")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the driver name from the 2E system.';
+                }
+                field("2E Driver Email"; Rec."2E Driver Email")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the driver e-mail from the 2E system.';
+                }
+                field("2E Registration State"; Rec."2E Registration State")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the registration state from the 2E system.';
+                }
+                field("2E Vehicle Branch"; Rec."2E Vehicle Branch")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the vehicle branch from the 2E system.';
+                }
+                field("2E Segment"; Rec."2E Segment")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the segment from the 2E system.';
+                }
+                field("2E Adjustment Frequency"; Rec."2E Adjustment Frequency")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the adjustment frequency from the 2E system.';
+                }
+                field("2E Sales Channel"; Rec."2E Sales Channel")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the sales channel from the 2E system.';
+                }
+                field("2E Termination Type"; Rec."2E Termination Type")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the termination type from the 2E system.';
+                }
+                field("2E Pickup Date"; Rec."2E Pickup Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the pickup date from the 2E system.';
+                }
+                field("2E Return Date"; Rec."2E Return Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the return date from the 2E system.';
+                }
+                field("2E Next Adjustment Date"; Rec."2E Next Adjustment Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the next adjustment date from the 2E system.';
+                }
+                field("2E Status Change At"; Rec."2E Status Change At")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies when the status last changed in the 2E system.';
+                }
+            }
         }
     }
 

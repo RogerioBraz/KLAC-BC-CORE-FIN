@@ -4,6 +4,13 @@ codeunit 62200 "FMSBR Vehicle Mgt"
     // table (per country) is not duplicated between the Fixed Asset and the
     // Vehicle tables.
 
+    /// Normaliza sem validar. A importacao usa esta versao: uma placa fora
+    /// do padrao nao pode derrubar o lote inteiro.
+    procedure NormalizePlateOnly(var Plate: Code[20])
+    begin
+        NormalizePlate(Plate);
+    end;
+
     procedure NormalizeAndValidatePlate(var Plate: Code[20])
     begin
         NormalizePlate(Plate);

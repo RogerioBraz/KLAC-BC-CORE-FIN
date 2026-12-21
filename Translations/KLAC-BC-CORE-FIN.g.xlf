@@ -1243,6 +1243,121 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Vehicle User - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 744766576 - Control 670858292 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto (2E)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Kinto2E - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3101188504 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the adjustment frequency from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Adjustment Frequency - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3676138360 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the chassi exactly as it came from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Chassi - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3716442414 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle color from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Color - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1053613764 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the contract code in the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Contract Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 644503635 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the driver name from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Driver - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1110792119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the driver e-mail from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Driver Email - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3500816151 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the item number in the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Item No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2970188711 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle make from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Make - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2405009564 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle model from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Model - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2960809611 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the monthly value from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Monthly Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2446024837 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the next adjustment date from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Next Adjustment Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3806037593 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the pickup date from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Pickup Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3680031013 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the plate exactly as it came from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Plate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 4116992819 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the registration state from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Registration State - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3823523775 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the Renavam code from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Renavam - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1283341699 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the return date from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Return Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3962961264 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the sales channel from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Sales Channel - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 1878331536 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the segment from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Segment - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 574143781 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the status in the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3512026156 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies when the status last changed in the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Status Change At - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2827578237 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the termination type from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Termination Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2213704421 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the vehicle branch from the 2E system.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control 2E Vehicle Branch - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 744766576 - Control 3155969405 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kinto - Status Dates</source>
           <note from="Developer" annotates="general" priority="2"></note>
