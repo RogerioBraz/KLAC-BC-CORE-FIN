@@ -48,7 +48,9 @@ table 62200 "FMSBR Contract"
             DataClassification = CustomerContent;
         }
         // --- Valor do ativo somado nos veiculos do contrato ---
-        // FlowFilter limitando ao livro; os FlowFields somam os veiculos.
+        // Somas em campo NORMAL, calculadas em CalcAssetValues. Nao podem ser
+        // FlowField: os campos de origem (do veiculo) sao calculados, e
+        // FlowField sobre FlowField estoura a pagina ao abrir.
         field(40; "Depreciation Book Filter"; Code[20])
         {
             Caption = 'Depreciation Book Filter';
@@ -59,22 +61,19 @@ table 62200 "FMSBR Contract"
         field(41; "Asset Acquisition Cost"; Decimal)
         {
             Caption = 'Asset Acquisition Cost';
-            FieldClass = FlowField;
-            CalcFormula = sum("FMSBR Vehicle"."Asset Acquisition Cost" where("Contract No." = field("No.")));
             AutoFormatType = 1;
+            DataClassification = CustomerContent;
         }
         field(42; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
-            FieldClass = FlowField;
-            CalcFormula = sum("FMSBR Vehicle"."Asset Book Value" where("Contract No." = field("No.")));
             AutoFormatType = 1;
+            DataClassification = CustomerContent;
         }
         field(43; "Vehicle Count"; Integer)
         {
             Caption = 'Vehicles';
-            FieldClass = FlowField;
-            CalcFormula = count("FMSBR Vehicle" where("Contract No." = field("No.")));
+            DataClassification = CustomerContent;
         }
         field(31; "End Date"; Date)
         {
@@ -136,6 +135,31 @@ table 62200 "FMSBR Contract"
             repeat
                 Vehicle.Validate("Contract No.", "No.");
                 Vehicle.Modify(true);
+            until Vehicle.Next() = 0;
+    end;
+
+    /// Soma o valor dos veiculos do contrato. O filtro de livro do contrato e
+    /// propagado para o filtro de cada veiculo antes de calcular.
+    procedure CalcAssetValues()
+    var
+        Vehicle: Record "FMSBR Vehicle";
+        BookFilter: Text;
+    begin
+        Clear("Asset Acquisition Cost");
+        Clear("Asset Book Value");
+        Clear("Vehicle Count");
+
+        BookFilter := GetFilter("Depreciation Book Filter");
+
+        Vehicle.SetRange("Contract No.", "No.");
+        if Vehicle.FindSet() then
+            repeat
+                if BookFilter <> '' then
+                    Vehicle.SetFilter("Depreciation Book Filter", BookFilter);
+                Vehicle.CalcAssetValue();
+                "Asset Acquisition Cost" += Vehicle."Asset Acquisition Cost";
+                "Asset Book Value" += Vehicle."Asset Book Value";
+                "Vehicle Count" += 1;
             until Vehicle.Next() = 0;
     end;
 

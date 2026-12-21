@@ -46,4 +46,9 @@ page 62200 "FMSBR Contracts"
             }
         }
     }
+
+    trigger OnAfterGetRecord()
+    begin
+        Rec.CalcAssetValues();
+    end;
 }

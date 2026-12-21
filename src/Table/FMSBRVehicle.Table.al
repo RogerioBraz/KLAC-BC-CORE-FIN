@@ -356,9 +356,11 @@ table 62202 "FMSBR Vehicle"
         }
 
         // --- Valor do ativo ---
-        // O LIVRO e um FlowFilter: filtra os FlowFields abaixo. Vazio = sem
-        // filtro, entao vale o primeiro livro do ativo. Assim os valores sao
-        // sempre lidos na hora, nunca ficam desatualizados.
+        // O livro e FlowFilter e os valores sao NORMAL, calculados em
+        // CalcAssetValue a partir do filtro. FlowField nao pode ser a fonte de
+        // outro FlowField (o Contrato soma estes campos), e lookups que
+        // dependem de FlowFilter estouram ao abrir a pagina:
+        // "A flow field is part of the query column list".
         field(140; "Depreciation Book Filter"; Code[20])
         {
             Caption = 'Depreciation Book Filter';
@@ -369,22 +371,19 @@ table 62202 "FMSBR Vehicle"
         field(141; "Asset Acquisition Cost"; Decimal)
         {
             Caption = 'Asset Acquisition Cost';
-            FieldClass = FlowField;
-            CalcFormula = lookup("FA Depreciation Book"."Acquisition Cost" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
             AutoFormatType = 1;
+            DataClassification = CustomerContent;
         }
         field(142; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
-            FieldClass = FlowField;
-            CalcFormula = lookup("FA Depreciation Book"."Book Value" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
             AutoFormatType = 1;
+            DataClassification = CustomerContent;
         }
         field(143; "Asset Value Date"; Date)
         {
             Caption = 'Asset Value Date';
-            FieldClass = FlowField;
-            CalcFormula = lookup("FA Depreciation Book"."Last Depreciation Date" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
+            DataClassification = CustomerContent;
         }
     }
 
@@ -424,6 +423,53 @@ table 62202 "FMSBR Vehicle"
     begin
         if "Vehicle Status" <> xRec."Vehicle Status" then
             UpdateVehicleStatusDate("Vehicle Status");
+    end;
+
+    /// Le o valor do livro de depreciacao do ativo, respeitando o FlowFilter.
+    /// Chamado pelas paginas (OnAfterGetRecord), nao e FlowField: um FlowField
+    /// que dependa de FlowFilter e que alimente outro FlowField estoura a
+    /// pagina com "A flow field is part of the query column list".
+    procedure CalcAssetValue()
+    var
+        FADeprBook: Record "FA Depreciation Book";
+        BookCode: Code[20];
+    begin
+        Clear("Asset Acquisition Cost");
+        Clear("Asset Book Value");
+        Clear("Asset Value Date");
+
+        if "FA No." = '' then
+            exit;
+
+        BookCode := GetAssetBookCode();
+        if BookCode = '' then
+            exit;
+
+        if not FADeprBook.Get("FA No.", BookCode) then
+            exit;
+
+        "Asset Acquisition Cost" := FADeprBook."Acquisition Cost";
+        "Asset Book Value" := FADeprBook."Book Value";
+        "Asset Value Date" := FADeprBook."Last Depreciation Date";
+    end;
+
+    /// Codigo do livro: o do filtro quando informado, senao o primeiro livro
+    /// do ativo em ordem de codigo (deterministico).
+    procedure GetAssetBookCode(): Code[20]
+    var
+        FADeprBook: Record "FA Depreciation Book";
+        BookFilter: Text;
+    begin
+        BookFilter := GetFilter("Depreciation Book Filter");
+        if BookFilter <> '' then
+            exit(CopyStr(BookFilter, 1, 20));
+
+        FADeprBook.SetRange("FA No.", "FA No.");
+        FADeprBook.SetLoadFields("Depreciation Book Code");
+        if FADeprBook.FindFirst() then
+            exit(FADeprBook."Depreciation Book Code");
+
+        exit('');
     end;
 
     procedure UpdateFromContract()

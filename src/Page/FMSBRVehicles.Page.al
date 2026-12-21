@@ -76,4 +76,9 @@ page 62203 "FMSBR Vehicles"
             }
         }
     }
+
+    trigger OnAfterGetRecord()
+    begin
+        Rec.CalcAssetValue();
+    end;
 }

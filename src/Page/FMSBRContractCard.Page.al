@@ -79,4 +79,9 @@ page 62201 "FMSBR Contract Card"
             }
         }
     }
+
+    trigger OnAfterGetRecord()
+    begin
+        Rec.CalcAssetValues();
+    end;
 }

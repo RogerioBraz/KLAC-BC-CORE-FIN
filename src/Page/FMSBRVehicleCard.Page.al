@@ -380,4 +380,9 @@ page 62204 "FMSBR Vehicle Card"
     var
         LoadedIntoFixedAssetMsg: Label 'The contract and the vehicle data have been sent to fixed asset %1.', Comment = '%1 = fixed asset no.';
         LinkedToNewFixedAssetMsg: Label 'Fixed asset %1 has been created and linked to this vehicle.', Comment = '%1 = fixed asset no.';
+
+    trigger OnAfterGetRecord()
+    begin
+        Rec.CalcAssetValue();
+    end;
 }
