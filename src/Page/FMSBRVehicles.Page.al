@@ -53,6 +53,16 @@ page 62203 "FMSBR Vehicles"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
+                field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the acquisition cost of the fixed asset, read from the depreciation book.';
+                }
+                field("Asset Book Value"; Rec."Asset Book Value")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the book value of the fixed asset, read from the depreciation book.';
+                }
                 field("Contract Start Date"; Rec."Contract Start Date")
                 {
                     ApplicationArea = All;

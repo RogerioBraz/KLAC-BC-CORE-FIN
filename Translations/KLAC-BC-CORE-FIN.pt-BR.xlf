@@ -2739,6 +2739,162 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 2223214263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Determines which depreciation book supplies the asset value used in the contract and vehicle control.</source>
+          <target>Define qual livro de depreciação fornece o valor do ativo usado no controle de contratos e veículos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 2223214263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation Book Code</source>
+          <target>Livro de Depreciação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 174973422 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Acquisition Cost</source>
+          <target>Custo de Aquisição do Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 3150050446 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Book Value</source>
+          <target>Valor Contábil do Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2200133164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation book used to read the asset value below.</source>
+          <target>Livro de depreciação usado para ler o valor do ativo abaixo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2200133164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation Book</source>
+          <target>Livro de Depreciação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2787131689 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Value Date</source>
+          <target>Data do Valor do Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1373603781 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Setup</source>
+          <target>Configuração de Clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1780135624 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers</source>
+          <target>Clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 339695856 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer Posting Groups</source>
+          <target>Grupos de Registro de Cliente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 2452291084 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gen. Business Posting Groups</source>
+          <target>Grupos de Registro de Negócio</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1588162707 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Asset Setup</source>
+          <target>Configuração de Ativos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3452917455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation Books</source>
+          <target>Livros de Depreciação</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 825250149 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA Classes</source>
+          <target>Classes de Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 4155192487 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA Locations</source>
+          <target>Localizações de Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3474356833 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA Posting Groups</source>
+          <target>Grupos de Registro de Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3103139104 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Asset Setup</source>
+          <target>Configuração de Ativos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1667604713 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>FA Subclasses</source>
+          <target>Subclasses de Ativo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2444622356 - Control 2223214263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies which depreciation book supplies the asset value used in the contract and vehicle control.</source>
+          <target>Especifica qual livro de depreciação fornece o valor do ativo usado no controle de contratos e veículos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 174973422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the acquisition cost of the fixed asset, read from the depreciation book.</source>
+          <target>Especifica o custo de aquisição do ativo, lido do livro de depreciação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 3150050446 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the book value of the fixed asset, read from the depreciation book.</source>
+          <target>Especifica o valor contábil do ativo, lido do livro de depreciação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2200133164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the depreciation book the asset value below was read from.</source>
+          <target>Especifica o livro de depreciação de onde o valor do ativo foi lido.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2787131689 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the date of the last depreciation posted on this book, which dates the value above.</source>
+          <target>Especifica a data da última depreciação lançada neste livro, que data o valor acima.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 174973422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the acquisition cost of the fixed asset, read from the depreciation book.</source>
+          <target>Especifica o custo de aquisição do ativo, lido do livro de depreciação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 912584869 - Control 3150050446 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the book value of the fixed asset, read from the depreciation book.</source>
+          <target>Especifica o valor contábil do ativo, lido do livro de depreciação.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3873903797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales &amp; Receivables Setup</source>
+          <target>Configuração de Vendas e Recebíveis</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

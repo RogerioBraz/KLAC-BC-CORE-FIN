@@ -27,6 +27,13 @@ table 62201 "FMSBR Kinto Setup"
             DataClassification = CustomerContent;
             TableRelation = "Customer Posting Group";
         }
+        field(22; "Depreciation Book Code"; Code[20])
+        {
+            Caption = 'Depreciation Book Code';
+            DataClassification = CustomerContent;
+            TableRelation = "Depreciation Book";
+            ToolTip = 'Determines which depreciation book supplies the asset value used in the contract and vehicle control.';
+        }
         field(21; "Gen. Bus. Posting Group"; Code[20])
         {
             Caption = 'Gen. Bus. Posting Group';

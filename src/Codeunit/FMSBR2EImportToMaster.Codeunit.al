@@ -216,6 +216,50 @@ codeunit 62211 "FMSBR 2E Import to Master"
         exit(false);
     end;
 
+    /// Le do LIVRO DE DEPRECIACAO escolhido no Setup o custo de aquisicao e o
+    /// valor contabil do ativo. Com mais de um livro no ativo, e o filtro que
+    /// decide qual valor vale para o contrato.
+    local procedure ApplyAssetValue(var Vehicle: Record "FMSBR Vehicle")
+    var
+        FADeprBook: Record "FA Depreciation Book";
+        Setup: Record "FMSBR Kinto Setup";
+        BookCode: Code[20];
+    begin
+        if Vehicle."FA No." = '' then
+            exit;
+
+        if Setup.Get() then
+            BookCode := Setup."Depreciation Book Code";
+        if BookCode = '' then
+            // Sem livro no Setup, vale o livro padrao do proprio ativo.
+            BookCode := GetDefaultDeprBook(Vehicle."FA No.");
+
+        Vehicle."Asset Depreciation Book" := BookCode;
+        if BookCode = '' then
+            exit;
+
+        if not FADeprBook.Get(Vehicle."FA No.", BookCode) then
+            exit;
+
+        Vehicle."Asset Acquisition Cost" := FADeprBook."Acquisition Cost";
+        Vehicle."Asset Book Value" := FADeprBook."Book Value";
+        Vehicle."Asset Value Date" := FADeprBook."Last Depreciation Date";
+    end;
+
+    /// O ativo nao guarda um "livro padrao" na tabela: o livro vive em
+    /// FA Depreciation Book. Sem livro escolhido no Setup, vale o primeiro
+    /// livro do ativo (ordem alfabetica do codigo, que e deterministica).
+    local procedure GetDefaultDeprBook(FANo: Code[20]): Code[20]
+    var
+        FADeprBook: Record "FA Depreciation Book";
+    begin
+        FADeprBook.SetRange("FA No.", FANo);
+        FADeprBook.SetLoadFields("Depreciation Book Code");
+        if FADeprBook.FindFirst() then
+            exit(FADeprBook."Depreciation Book Code");
+        exit('');
+    end;
+
     /// Copia o espelho 2E para os campos nativos que as paginas mostram.
     /// O espelho guarda a planilha crua; os nativos sao o dado de trabalho.
     local procedure MapNativeFields(var Vehicle: Record "FMSBR Vehicle")
@@ -329,6 +373,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle."Contract Start Date" := Contract."Start Date";
         Vehicle."Contract End Date" := Contract."End Date";
         MapNativeFields(Vehicle);
+        ApplyAssetValue(Vehicle);
         Vehicle.Insert(true);
 
         exit(Vehicle."No.");
@@ -368,6 +413,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
             if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
                 if Vehicle.Get(Vehicle."No.") then begin
                     MapNativeFields(Buffer, Vehicle);
+                    ApplyAssetValue(Vehicle);
                     Vehicle.Modify(true);
                     UpdatedCount += 1;
                 end;
@@ -682,6 +728,10 @@ codeunit 62211 "FMSBR 2E Import to Master"
                     Vehicle."FA No." := FixedAsset."No.";
                     Vehicle.Modify(true);
                 end;
+                // O ativo acabou de ser vinculado: traz o valor do livro.
+                ApplyAssetValue(Vehicle);
+                if Vehicle."Asset Depreciation Book" <> '' then
+                    Vehicle.Modify(true);
             end;
 
         FixedAsset.Modify(true);

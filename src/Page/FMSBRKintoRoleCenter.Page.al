@@ -85,6 +85,88 @@ page 62012 "FMSBR Kinto Role Center"
                     RunObject = page "FMSBR Kinto Setup";
                 }
             }
+
+            group(FixedAssetSetup)
+            {
+                Caption = 'Fixed Asset Setup';
+
+                action(OpenFASetup)
+                {
+                    Caption = 'Fixed Asset Setup';
+                    ApplicationArea = All;
+                    Image = Setup;
+                    RunObject = page "Fixed Asset Setup";
+                }
+                action(OpenFAClasses)
+                {
+                    Caption = 'FA Classes';
+                    ApplicationArea = All;
+                    Image = List;
+                    RunObject = page "FA Classes";
+                }
+                action(OpenFASubclasses)
+                {
+                    Caption = 'FA Subclasses';
+                    ApplicationArea = All;
+                    Image = List;
+                    RunObject = page "FA Subclasses";
+                }
+                action(OpenFAPostingGroups)
+                {
+                    Caption = 'FA Posting Groups';
+                    ApplicationArea = All;
+                    Image = Account;
+                    RunObject = page "FA Posting Groups";
+                }
+                action(OpenDeprBooks)
+                {
+                    Caption = 'Depreciation Books';
+                    ApplicationArea = All;
+                    Image = Account;
+                    RunObject = page "Depreciation Book List";
+                }
+                action(OpenFALocations)
+                {
+                    Caption = 'FA Locations';
+                    ApplicationArea = All;
+                    Image = Segment;
+                    RunObject = page "FA Locations";
+                }
+            }
+
+            group(CustomerSetup)
+            {
+                Caption = 'Customer Setup';
+
+                action(OpenSalesSetup)
+                {
+                    Caption = 'Sales & Receivables Setup';
+                    ApplicationArea = All;
+                    Image = Setup;
+                    RunObject = page "Sales & Receivables Setup";
+                }
+                action(OpenCustomerPostingGroups)
+                {
+                    Caption = 'Customer Posting Groups';
+                    ApplicationArea = All;
+                    Image = Customer;
+                    RunObject = page "Customer Posting Groups";
+                }
+                action(OpenGenBusPostingGroups)
+                {
+                    Caption = 'Gen. Business Posting Groups';
+                    ApplicationArea = All;
+                    Image = Account;
+                    RunObject = page "Gen. Business Posting Groups";
+                }
+                action(OpenCustomerCard)
+                {
+                    Caption = 'Customers';
+                    ApplicationArea = All;
+                    Image = Customer;
+                    RunObject = page "Customer List";
+                }
+            }
         }
 
         area(Processing)

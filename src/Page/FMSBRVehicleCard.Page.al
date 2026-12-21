@@ -34,6 +34,26 @@ page 62204 "FMSBR Vehicle Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
+                field("Asset Depreciation Book"; Rec."Asset Depreciation Book")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the depreciation book the asset value below was read from.';
+                }
+                field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the acquisition cost of the fixed asset, read from the depreciation book.';
+                }
+                field("Asset Book Value"; Rec."Asset Book Value")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the book value of the fixed asset, read from the depreciation book.';
+                }
+                field("Asset Value Date"; Rec."Asset Value Date")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the date of the last depreciation posted on this book, which dates the value above.';
+                }
                 field("Vehicle Status"; Rec."Vehicle Status")
                 {
                     ApplicationArea = All;

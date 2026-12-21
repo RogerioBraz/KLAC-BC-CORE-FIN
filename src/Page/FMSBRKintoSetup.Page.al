@@ -25,6 +25,11 @@ page 62202 "FMSBR Kinto Setup"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the general business posting group applied to the customers created by the 2E import.';
                 }
+                field("Depreciation Book Code"; Rec."Depreciation Book Code")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies which depreciation book supplies the asset value used in the contract and vehicle control.';
+                }
             }
 
             group(Numbering)
