@@ -26,6 +26,10 @@ permissionset 62200 "FMSBR Core Admin"
                   page "FMSBR Vehicle Card" = X,
                   page "FMSBR Vehicle ListPart" = X,
                   page "FMSBR 2E Import Buffer" = X,
+                  page "FMSBR Kinto Role Center" = X,
+                  page "FMSBR Kinto Activities" = X,
+                  page "FMSBR Kinto Headline" = X,
+                  page "Customer List" = X,
                   page "Fixed Asset Card" = X,
                   page "Fixed Asset List" = X,
                   page "FA Ledger Entries" = X;

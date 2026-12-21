@@ -30,6 +30,16 @@ pageextension 62001 "FMSBR Fixed Asset List Ext" extends "Fixed Asset List"
                 ApplicationArea = All;
                 ToolTip = 'Specifies the license plate of the fixed asset.';
             }
+            field("FMSBR Contract No."; Rec."FMSBR Contract No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the contract linked to this fixed asset.';
+            }
+            field("FMSBR Vehicle No."; Rec."FMSBR Vehicle No.")
+            {
+                ApplicationArea = All;
+                ToolTip = 'Specifies the vehicle linked to this fixed asset.';
+            }
             field("FMSBR Vehicle User"; Rec."FMSBR Vehicle User")
             {
                 ApplicationArea = All;

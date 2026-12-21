@@ -8,7 +8,6 @@ table 62201 "FMSBR Kinto Setup"
         field(1; "Primary Key"; Code[10])
         {
             Caption = 'Primary Key';
-            DataClassification = SystemMetadata;
         }
         field(10; "Contract Nos."; Code[20])
         {
@@ -33,6 +32,32 @@ table 62201 "FMSBR Kinto Setup"
             Caption = 'Gen. Bus. Posting Group';
             DataClassification = CustomerContent;
             TableRelation = "Gen. Business Posting Group";
+        }
+
+        // --- Indicadores da Role Center (FlowFields, sem armazenamento) ---
+        field(31; "Cue Contracts All"; Integer)
+        {
+            Caption = 'Contracts';
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Contract");
+        }
+        field(32; "Cue Vehicles Active"; Integer)
+        {
+            Caption = 'Active vehicles';
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Vehicle" where("Vehicle Status" = filter(2)));
+        }
+        field(33; "Cue Vehicles Available"; Integer)
+        {
+            Caption = 'Available vehicles';
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Vehicle" where("Vehicle Status" = filter(1)));
+        }
+        field(34; "Cue Vehicles All"; Integer)
+        {
+            Caption = 'Vehicles';
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Vehicle");
         }
     }
 

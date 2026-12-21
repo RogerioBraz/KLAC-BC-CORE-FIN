@@ -2583,6 +2583,162 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3"></note>
         </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 1933705853 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <target>Contratos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 1247970528 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active vehicles</source>
+          <target>Veículos ativos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 2570971603 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <target>Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 3901784395 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available vehicles</source>
+          <target>Veículos disponíveis</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Activities</source>
+          <target>Atividades Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Control 1222445574 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <target>Contratos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Control 3559760756 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <target>Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <target>Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 4112444282 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <target>Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 2163916938 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the no. series used for contracts.</source>
+          <target>Especifica a série numérica usada para contratos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 827970248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the no. series used for vehicles.</source>
+          <target>Especifica a série numérica usada para veículos.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <target>Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1195824138 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Contract</source>
+          <target>Novo Contrato</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3320336840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Vehicle</source>
+          <target>Novo Veículo</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1750571963 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Import</source>
+          <target>Importação 2E</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 2480443354 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fleet</source>
+          <target>Frota</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 4198570703 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <target>Contratos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 988821765 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers</source>
+          <target>Clientes</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1614460915 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets</source>
+          <target>Ativos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3438068593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <target>Veículos</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <target>Configuração</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 253718352 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Setup</source>
+          <target>Configuração Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3045903479 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the contract linked to this fixed asset.</source>
+          <target>Especifica o contrato vinculado a este ativo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 1025741961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the vehicle linked to this fixed asset.</source>
+          <target>Especifica o veículo vinculado a este ativo.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Profile 743429535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <target>Kinto</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
+        <trans-unit id="Profile 743429535 - Property 4111922599" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto fleet management.</source>
+          <target>Gestão de frota Kinto.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3"></note>
+        </trans-unit>
       </group>
     </body>
   </file>

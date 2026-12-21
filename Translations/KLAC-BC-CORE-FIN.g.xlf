@@ -323,6 +323,26 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Contract Nos. - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 1933705853 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Cue Contracts All - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 1247970528 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Active vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Cue Vehicles Active - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 2570971603 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Cue Vehicles All - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2444622356 - Field 3901784395 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Available vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Cue Vehicles Available - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2444622356 - Field 410940989 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer Posting Group</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1017,6 +1037,96 @@
           <source>Specifies the date the contract starts.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contracts - Control Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Activities</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Control 1222445574 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Activities - Control ContractCues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2586853832 - Control 3559760756 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Activities - Control VehicleCues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Headline - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 4112444282 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Headline - Control Headline - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 2163916938 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the no. series used for contracts.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Headline - Control Contract Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 207371635 - Control 827970248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the no. series used for vehicles.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Headline - Control Vehicle Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1195824138 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Contract</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action NewContract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3320336840 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>New Vehicle</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action NewVehicle - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1750571963 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>2E Import</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenImport - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 2480443354 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fleet</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action Fleet - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 4198570703 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contracts</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenContracts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 988821765 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customers</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenCustomers - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1614460915 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fixed Assets</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenFixedAssets - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 3438068593 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenVehicles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1208845916 - Action 253718352 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto Setup</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Role Center - Action OpenKintoSetup - Property Caption</note>
         </trans-unit>
         <trans-unit id="Page 2444622356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kinto Setup</source>
@@ -1798,6 +1908,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Comments - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 3045903479 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the contract linked to this fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Contract No. - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3438850935 - Control 2804299378 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
           <source>Specifies the date the vehicle was armored.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1842,6 +1957,11 @@
           <source>Specifies the last date the vehicle status was Total Loss.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Total Loss Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3438850935 - Control 1025741961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
+          <source>Specifies the vehicle linked to this fixed asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension FMSBR Fixed Asset List Ext - Control FMSBR Vehicle No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 3438850935 - Control 206891936 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 949348664">
           <source>Specifies the status of the vehicle.</source>
@@ -2077,6 +2197,16 @@
           <source>Years</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension FMSBR Fixed Asset - Field FMSBR Years - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Profile 743429535 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile FMSBR Kinto RC Profile - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Profile 743429535 - Property 4111922599" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Kinto fleet management.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile FMSBR Kinto RC Profile - Property ProfileDescription</note>
         </trans-unit>
         <trans-unit id="Enum 1280709794 - EnumValue 1371923692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source> </source>
