@@ -768,6 +768,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType SetupMissingErr</note>
         </trans-unit>
+        <trans-unit id="Codeunit 1740063495 - NamedType 2150534652" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Batch %1: %2 line(s) updated, %3 with error.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = import no., %2 = updated, %3 = errors</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit FMSBR 2E Import to Master - NamedType UpdateResultTxt</note>
+        </trans-unit>
         <trans-unit id="Codeunit 1740063495 - NamedType 233062666" size-unit="char" translate="yes" xml:space="preserve">
           <source>The Vehicle Nos. series is empty in the Kinto Setup page.</source>
           <note from="Developer" annotates="general" priority="2"></note>

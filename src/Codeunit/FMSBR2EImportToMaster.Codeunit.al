@@ -172,6 +172,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Contract.Init();
         Contract."2E Contract Code" := SourceLine."2E Contract Code";
         Contract.Description := CopyStr(SourceLine."2E Customer Name", 1, 100);
+        // Par de datas da mesma linha, gravado direto: sem Validate cruzado.
         Contract."Start Date" := SourceLine."2E Contract Opening Date";
         Contract."End Date" := SourceLine."2E Contract End Date";
         Contract.Insert(true);
@@ -299,7 +300,11 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle."2E Main CNPJ" := SourceLine."2E Main CNPJ";
         Vehicle."2E Branch CNPJ" := SourceLine."2E Branch CNPJ";
         Vehicle."2E Prospect Document" := SourceLine."2E Prospect Document";
+        // Contract No. direto (o OnValidate dele chamaria UpdateFromContract,
+        // mas o veiculo ainda nao existe); as datas vem do contrato ja gravado.
         Vehicle."Contract No." := Contract."No.";
+        Vehicle."Contract Start Date" := Contract."Start Date";
+        Vehicle."Contract End Date" := Contract."End Date";
         MapNativeFields(Vehicle);
         Vehicle.Insert(true);
 
@@ -370,8 +375,8 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Vehicle."2E Termination Type" := SourceLine."2E Termination Type";
         Vehicle."2E Pickup Date" := SourceLine."2E Pickup Date";
         Vehicle."Contract No." := Contract."No.";
-        Vehicle.Validate("Contract Start Date", Contract."Start Date");
-        Vehicle.Validate("Contract End Date", Contract."End Date");
+        Vehicle."Contract Start Date" := Contract."Start Date";
+        Vehicle."Contract End Date" := Contract."End Date";
         MapNativeFields(Vehicle);
         Vehicle.Modify(true);
     end;
@@ -483,7 +488,8 @@ codeunit 62211 "FMSBR 2E Import to Master"
         Contract: Record "FMSBR Contract";
         Vehicle: Record "FMSBR Vehicle";
         UpdatedCount: Integer;
-        CustomerNo: Code[20];
+        LineErrorCount: Integer;
+        LineError: Text;
     begin
         // Preenche Placa/Chassi/Modelo/Condutor/Status nos veiculos que ja
         // existem (os criados antes deste mapeamento nasceram sem eles).
@@ -499,32 +505,60 @@ codeunit 62211 "FMSBR 2E Import to Master"
             exit(UpdatedCount);
 
         repeat
-            // So a linha vencedora de cada chave manda.
-            if IsLatestLineForKey(Buffer, TempLine) then
-                if ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
-                    if Contract.Get(Contract."No.") then begin
-                        if Buffer."2E Customer Name" <> '' then
-                            Contract.Description := CopyStr(Buffer."2E Customer Name", 1, 100);
-
-                        CustomerNo := FindCustomerByName(Buffer."2E Customer Name");
-                        if CustomerNo <> '' then
-                            Contract.Validate("Customer No.", CustomerNo);
-
-                        if Buffer."2E Contract Opening Date" <> 0D then
-                            Contract.Validate("Start Date", Buffer."2E Contract Opening Date");
-                        if Buffer."2E Contract End Date" <> 0D then
-                            Contract.Validate("End Date", Buffer."2E Contract End Date");
-                        Contract.Modify(true);
-
-                        if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
-                            if Vehicle.Get(Vehicle."No.") then begin
-                                UpdateVehicleFromLine(Buffer, Contract, Vehicle);
-                                UpdatedCount += 1;
-                            end;
-                    end;
+            // Isolada: uma linha ruim nao pode abortar o lote. Antes, um par
+            // de datas inconsistente derrubava a atualizacao inteira.
+            Clear(LineError);
+            if TryUpdateLine(Buffer, TempLine) then
+                UpdatedCount += 1
+            else
+                LineErrorCount += 1;
         until Buffer.Next() = 0;
 
+        LastResultText := StrSubstNo(UpdateResultTxt, ImportNo, UpdatedCount, LineErrorCount);
         exit(UpdatedCount);
+    end;
+
+    /// Atualiza UMA linha (verificando antes se ela e a vencedora da chave).
+    [TryFunction]
+    local procedure TryUpdateLine(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer")
+    begin
+        UpdateLine(Buffer, TempLine);
+    end;
+
+    local procedure UpdateLine(Buffer: Record "FMSBR 2E Import Buffer"; var TempLine: Record "FMSBR 2E Import Buffer")
+    var
+        Contract: Record "FMSBR Contract";
+        Vehicle: Record "FMSBR Vehicle";
+        CustomerNo: Code[20];
+    begin
+        // So a linha vencedora de cada chave manda.
+        if not IsLatestLineForKey(Buffer, TempLine) then
+            exit;
+
+        if not ExternalContractNoExists(Buffer."2E Contract Code", Contract."No.") then
+            exit;
+        if not Contract.Get(Contract."No.") then
+            exit;
+
+        if Buffer."2E Customer Name" <> '' then
+            Contract.Description := CopyStr(Buffer."2E Customer Name", 1, 100);
+
+        CustomerNo := FindCustomerByName(Buffer."2E Customer Name");
+        if CustomerNo <> '' then
+            Contract.Validate("Customer No.", CustomerNo);
+
+        // A janela vem SEMPRE como par da mesma linha: validar uma data
+        // contra a outra ja gravada estoura quando o contrato tem datas
+        // diferentes entre linhas (1.472 dos 5.016 contratos da planilha).
+        if Buffer."2E Contract Opening Date" <> 0D then
+            Contract."Start Date" := Buffer."2E Contract Opening Date";
+        if Buffer."2E Contract End Date" <> 0D then
+            Contract."End Date" := Buffer."2E Contract End Date";
+        Contract.Modify(true);
+
+        if VehicleExists(Buffer."2E Plate", Vehicle."No.") then
+            if Vehicle.Get(Vehicle."No.") then
+                UpdateVehicleFromLine(Buffer, Contract, Vehicle);
     end;
 
     // ================= Ativo Fixo =================
@@ -601,6 +635,7 @@ codeunit 62211 "FMSBR 2E Import to Master"
         ContractSeriesNotFoundErr: Label 'The No. Series %1 (Contract Nos.) does not exist.', Comment = '%1 = no. series code';
         VehicleSeriesErr: Label 'The Vehicle Nos. series is empty in the Kinto Setup page.';
         VehicleSeriesNotFoundErr: Label 'The No. Series %1 (Vehicle Nos.) does not exist.', Comment = '%1 = no. series code';
+        UpdateResultTxt: Label 'Batch %1: %2 line(s) updated, %3 with error.', Comment = '%1 = import no., %2 = updated, %3 = errors';
         ResultTxt: Label 'Batch %1: %2 line(s) processed, %3 duplicate(s) skipped, %4 with error.', Comment = '%1 = import no., %2 = processed, %3 = duplicates, %4 = errors';
         LastResultText: Text;
         VehicleMgt: Codeunit "FMSBR Vehicle Mgt";

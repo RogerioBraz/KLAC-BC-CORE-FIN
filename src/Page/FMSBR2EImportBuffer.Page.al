@@ -209,7 +209,7 @@ page 62210 "FMSBR 2E Import Buffer"
                         exit;
 
                     Updated := ToMaster.UpdateContractsAndVehicles(Rec."Import No.");
-                    Message(UpdatedMsg, Updated);
+                    Message(ToMaster.GetLastResultText());
                     CurrPage.Update(false);
                 end;
             }
