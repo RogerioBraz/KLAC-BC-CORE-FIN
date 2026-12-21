@@ -355,30 +355,36 @@ table 62202 "FMSBR Vehicle"
             DataClassification = CustomerContent;
         }
 
-        // --- Valor do ativo, lido do livro de depreciacao escolhido no Setup ---
-        field(140; "Asset Depreciation Book"; Code[20])
+        // --- Valor do ativo ---
+        // O LIVRO e um FlowFilter: filtra os FlowFields abaixo. Vazio = sem
+        // filtro, entao vale o primeiro livro do ativo. Assim os valores sao
+        // sempre lidos na hora, nunca ficam desatualizados.
+        field(140; "Depreciation Book Filter"; Code[20])
         {
-            Caption = 'Depreciation Book';
-            DataClassification = CustomerContent;
+            Caption = 'Depreciation Book Filter';
+            FieldClass = FlowFilter;
             TableRelation = "Depreciation Book";
-            ToolTip = 'Depreciation book used to read the asset value below.';
+            ToolTip = 'Limits the asset value below to one depreciation book. Leave it empty to use the first book of the asset.';
         }
         field(141; "Asset Acquisition Cost"; Decimal)
         {
             Caption = 'Asset Acquisition Cost';
-            DataClassification = CustomerContent;
+            FieldClass = FlowField;
+            CalcFormula = lookup("FA Depreciation Book"."Acquisition Cost" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
             AutoFormatType = 1;
         }
         field(142; "Asset Book Value"; Decimal)
         {
             Caption = 'Asset Book Value';
-            DataClassification = CustomerContent;
+            FieldClass = FlowField;
+            CalcFormula = lookup("FA Depreciation Book"."Book Value" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
             AutoFormatType = 1;
         }
         field(143; "Asset Value Date"; Date)
         {
             Caption = 'Asset Value Date';
-            DataClassification = CustomerContent;
+            FieldClass = FlowField;
+            CalcFormula = lookup("FA Depreciation Book"."Last Depreciation Date" where("FA No." = field("FA No."), "Depreciation Book Code" = field("Depreciation Book Filter")));
         }
     }
 

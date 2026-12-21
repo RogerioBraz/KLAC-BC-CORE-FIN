@@ -34,10 +34,10 @@ page 62204 "FMSBR Vehicle Card"
                     ApplicationArea = All;
                     ToolTip = 'Specifies the fixed asset linked to the vehicle.';
                 }
-                field("Asset Depreciation Book"; Rec."Asset Depreciation Book")
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
                 {
                     ApplicationArea = All;
-                    ToolTip = 'Specifies the depreciation book the asset value below was read from.';
+                    ToolTip = 'Limits the asset value below to one depreciation book. Leave it empty to use the first book of the asset.';
                 }
                 field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
                 {

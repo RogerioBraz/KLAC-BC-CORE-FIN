@@ -273,6 +273,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field 2E Contract Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 387549046 - Field 174973422 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Acquisition Cost</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Asset Acquisition Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 3150050446 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Book Value</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Asset Book Value - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 387549046 - Field 1171137197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Customer Name</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -282,6 +292,16 @@
           <source>Customer No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset values below to one depreciation book. Leave it empty to use the first book of each asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Depreciation Book Filter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 2110940316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation Book Filter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Depreciation Book Filter - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 387549046 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Description</source>
@@ -302,6 +322,11 @@
           <source>Start Date</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 387549046 - Field 2115058341 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehicles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Contract - Field Vehicle Count - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2444622356 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Kinto Setup</source>
@@ -347,16 +372,6 @@
           <source>Customer Posting Group</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Customer Posting Group - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Table 2444622356 - Field 2223214263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Determines which depreciation book supplies the asset value used in the contract and vehicle control.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Depreciation Book Code - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 2444622356 - Field 2223214263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Depreciation Book Code</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Kinto Setup - Field Depreciation Book Code - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2444622356 - Field 633819257 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Gen. Bus. Posting Group</source>
@@ -603,16 +618,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Asset Book Value - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Table 1471240900 - Field 2200133164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Depreciation book used to read the asset value below.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Asset Depreciation Book - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Table 1471240900 - Field 2200133164 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Depreciation Book</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Asset Depreciation Book - Property Caption</note>
-        </trans-unit>
         <trans-unit id="Table 1471240900 - Field 2787131689 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Asset Value Date</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -662,6 +667,16 @@
           <source>Date Armored</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Date Armored - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset value below to one depreciation book. Leave it empty to use the first book of the asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Depreciation Book Filter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 1471240900 - Field 2110940316 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Depreciation Book Filter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table FMSBR Vehicle - Field Depreciation Book Filter - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1471240900 - Field 953167643 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Devolution Date</source>
@@ -1003,6 +1018,31 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 1296450012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Asset Values</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control AssetValues - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 174973422 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total acquisition cost of the assets of this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Asset Acquisition Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 3150050446 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total book value of the assets of this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Asset Book Value - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset values of this contract to one depreciation book.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Depreciation Book Filter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2087408434 - Control 2115058341 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies how many vehicles belong to this contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Vehicle Count - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="Page 2087408434 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>General</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1238,11 +1278,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Control Customer Posting Group - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 2444622356 - Control 2223214263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies which depreciation book supplies the asset value used in the contract and vehicle control.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Kinto Setup - Control Depreciation Book Code - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 2444622356 - Control 633819257 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the general business posting group applied to the customers created by the 2E import.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1348,11 +1383,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Asset Book Value - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 744766576 - Control 2200133164 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Specifies the depreciation book the asset value below was read from.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Asset Depreciation Book - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 744766576 - Control 2787131689 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the date of the last depreciation posted on this book, which dates the value above.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1367,6 +1397,11 @@
           <source>Specifies the contract the vehicle belongs to.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Contract No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 744766576 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Limits the asset value below to one depreciation book. Leave it empty to use the first book of the asset.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Depreciation Book Filter - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 744766576 - Control 1991001892 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the fixed asset linked to the vehicle.</source>

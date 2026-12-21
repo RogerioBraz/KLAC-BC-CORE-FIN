@@ -47,6 +47,35 @@ table 62200 "FMSBR Contract"
             Caption = '2E Contract Code';
             DataClassification = CustomerContent;
         }
+        // --- Valor do ativo somado nos veiculos do contrato ---
+        // FlowFilter limitando ao livro; os FlowFields somam os veiculos.
+        field(40; "Depreciation Book Filter"; Code[20])
+        {
+            Caption = 'Depreciation Book Filter';
+            FieldClass = FlowFilter;
+            TableRelation = "Depreciation Book";
+            ToolTip = 'Limits the asset values below to one depreciation book. Leave it empty to use the first book of each asset.';
+        }
+        field(41; "Asset Acquisition Cost"; Decimal)
+        {
+            Caption = 'Asset Acquisition Cost';
+            FieldClass = FlowField;
+            CalcFormula = sum("FMSBR Vehicle"."Asset Acquisition Cost" where("Contract No." = field("No.")));
+            AutoFormatType = 1;
+        }
+        field(42; "Asset Book Value"; Decimal)
+        {
+            Caption = 'Asset Book Value';
+            FieldClass = FlowField;
+            CalcFormula = sum("FMSBR Vehicle"."Asset Book Value" where("Contract No." = field("No.")));
+            AutoFormatType = 1;
+        }
+        field(43; "Vehicle Count"; Integer)
+        {
+            Caption = 'Vehicles';
+            FieldClass = FlowField;
+            CalcFormula = count("FMSBR Vehicle" where("Contract No." = field("No.")));
+        }
         field(31; "End Date"; Date)
         {
             Caption = 'End Date';

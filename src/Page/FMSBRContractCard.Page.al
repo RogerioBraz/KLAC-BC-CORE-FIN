@@ -46,6 +46,32 @@ page 62201 "FMSBR Contract Card"
                 }
             }
 
+            group(AssetValues)
+            {
+                Caption = 'Asset Values';
+
+                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Limits the asset values of this contract to one depreciation book.';
+                }
+                field("Vehicle Count"; Rec."Vehicle Count")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies how many vehicles belong to this contract.';
+                }
+                field("Asset Acquisition Cost"; Rec."Asset Acquisition Cost")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the total acquisition cost of the assets of this contract.';
+                }
+                field("Asset Book Value"; Rec."Asset Book Value")
+                {
+                    ApplicationArea = All;
+                    ToolTip = 'Specifies the total book value of the assets of this contract.';
+                }
+            }
+
             part(Vehicles; "FMSBR Vehicle ListPart")
             {
                 ApplicationArea = All;
