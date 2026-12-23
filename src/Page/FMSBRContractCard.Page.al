@@ -10,17 +10,6 @@ page 62201 "FMSBR Contract Card"
     {
         area(Content)
         {
-            // Igual ao Item: filtro no topo, valores calculados abaixo.
-            group(Filters)
-            {
-                Caption = 'Filters';
-
-                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Limits the asset values of this contract to one depreciation book.';
-                }
-            }
 
             group(General)
             {

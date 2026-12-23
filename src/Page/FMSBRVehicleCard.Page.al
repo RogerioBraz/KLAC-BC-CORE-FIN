@@ -11,16 +11,6 @@ page 62204 "FMSBR Vehicle Card"
         area(Content)
         {
             // Igual ao Item: o filtro e campo de topo, sempre visivel.
-            group(Filters)
-            {
-                Caption = 'Filters';
-
-                field("Depreciation Book Filter"; Rec."Depreciation Book Filter")
-                {
-                    ApplicationArea = All;
-                    ToolTip = 'Limits the asset values to one depreciation book. Leave it empty to consider every book of the asset.';
-                }
-            }
 
             group(General)
             {

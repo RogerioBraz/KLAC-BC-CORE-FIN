@@ -1068,16 +1068,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Vehicle Count - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="Page 2087408434 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Filters</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Filters - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 2087408434 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values of this contract to one depreciation book.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Contract Card - Control Depreciation Book Filter - Property ToolTip</note>
-        </trans-unit>
         <trans-unit id="Page 2087408434 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>General</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -1417,16 +1407,6 @@
           <source>Specifies the number of years.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Years - Property ToolTip</note>
-        </trans-unit>
-        <trans-unit id="Page 744766576 - Control 284195533 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Filters</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Filters - Property Caption</note>
-        </trans-unit>
-        <trans-unit id="Page 744766576 - Control 2110940316 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Limits the asset values to one depreciation book. Leave it empty to consider every book of the asset.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Page FMSBR Vehicle Card - Control Depreciation Book Filter - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 744766576 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>General</source>
